@@ -215,6 +215,16 @@ sidebar:
           url: "/fsx-eda/task-activate-overview-dashboard.html"
         - title: 개요 대시보드 사용
           url: "/fsx-eda/task-use-overview-dashboard.html"
+      - title: FSx for ONTAP 지연 시간 분석
+        entries:
+        - title: 지연 시간 모니터링에 대해 알아보십시오
+          url: "/fsx-eda/learn-latency-monitoring.html"
+        - title: 지연 시간 모니터링 구성
+          url: "/fsx-eda/task-configure-latency-monitoring.html"
+        - title: 지연 시간 문제 분석
+          url: "/fsx-eda/task-analyze-latency-issues.html"
+        - title: 지연 시간 추세 분석
+          url: "/fsx-eda/task-analyze-latency-trends.html"
       - title: 프로젝트 사용 분석
         entries:
         - title: 프로젝트 대시보드에 대해 알아보십시오

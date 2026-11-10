@@ -1833,11 +1833,6 @@
   <block id="8eb98f7a0459d22ab367426190a3fb48" category="admonition">FSx for ONTAP 파일 시스템에 링크가 연결된 경우에만 구성 요소 분석을 볼 수 있습니다. 링크가 없는 경우에도 지연 시간, IOPS 및 처리량 그래프는 볼 수 있습니다.</block>
   <block id="eb40849137a407e18ca35f8df5165003" category="admonition">ONTAP QoS 분석과 CloudWatch의 지연 시간 값은 데이터 수집 방식이 다르기 때문에 약간의 차이가 있을 수 있습니다. 기본 분석에서는 ONTAP 데이터를 사용하여 근본 원인을 파악합니다.</block>
   <block id="6373f94eea8c31352a32986b39528f84" category="section-title">AI 분석</block>
-  <block id="a0e9b8268d276ba4360cd030f4a16beb" category="paragraph">기본 분석을 통해 지연의 원인을 파악할 수 있지만, 데이터나 클러스터 구성 요소와 관련된 더 복잡한 상황에서는 심층적인 조사가 필요한 경우가 많습니다. AI 분석은 과부하된 볼륨, 잘못된 구성, 또는 용량 추가 필요성 등 기본 분석에서는 놓칠 수 있는 문제를 찾아내어 이러한 심층적인 문제 해결을 지원합니다.</block>
-  <block id="8aa7f64b5600149a4f1b16f3cd4cdf44" category="paragraph">AI 분석 기능 이용 가능 여부는 계정 설정에 따라 다릅니다.</block>
-  <block id="79280f8412f92a7b9f71d47cf17b93e8" category="list-text">*NetApp 관리형 AI 크레딧 활성화*: 추가 Bedrock 설정 없이 AI 분석을 실행할 수 있습니다.</block>
-  <block id="b22abc9ad9d115a1ead6c959afc1a6d3" category="list-text">*관리자가 비활성화함*: AI 옵션을 사용할 수 없습니다.</block>
-  <block id="10fe983c3658bd7369e2e51b32dd02b0" category="paragraph">NetApp에서 관리하는 AI 크레딧이 활성화되어 있지만 월별 예산이 소진된 경우 AI 분석을 사용할 수 없으며 메시지가 표시됩니다.</block>
   <block id="f7cc2329f80f5595e6165f0ae01f89d8" category="paragraph">AI 분석을 실행하면 시스템에서 다음과 같은 정보를 제공합니다.</block>
   <block id="f825ff4432099d6f44cdb5f8f4bfc6db" category="list-text">*잠재적 근본 원인*: 지연 문제의 원인에 대한 자세한 설명</block>
   <block id="102e5bfcdb00d2737ee47f8cfa62267e" category="list-text">*영향을 받는 클라이언트*: 지연 현상의 영향을 받는 EC2 인스턴스 이름 목록</block>
@@ -2047,29 +2042,23 @@
   <block id="2edaf9b54abbf5ae956607d1cce3419f" category="doc">EDA용 Workload Factory 빠른 시작</block>
   <block id="0595b103e9174c24b7fffa0491687cc5" category="paragraph">환경을 설정하고, 모니터링 대시보드를 활성화하고, 지연 시간 분석을 구성하여 EDA 워크로드에 대한 FSx for ONTAP 성능을 최적화함으로써 Workload Factory for EDA를 시작하십시오.</block>
   <block id="3d784fb83da69a092542ad97e84229a1" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block> Workload Factory에 로그인하십시오</block>
-  <block id="1283af7cc983573ed4713cdd57866991" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> EDA 워크로드에 대한 자격 증명 및 권한 추가</block>
   <block id="ccfaa839e768aad68d8df43945f3981f" category="inline-link-macro">필요한 권한에 대한 IAM 정책을 생성합니다</block>
   <block id="c4f56d16dd663e4eddc3092f24840c99" category="paragraph"><block ref="ba3df41527d282ff668fde47559ede13" category="inline-link-macro-rx"></block> EDA 워크로드 기능 선택이 포함되며, <block ref="130ddacc98dcbb955ac32d7d05051cd1" category="inline-link-macro-rx"></block>.</block>
-  <block id="9d416a07e693910e3f444835dcc86a81" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block> EDA 요구사항을 충족하도록 환경을 설정하십시오</block>
   <block id="fecfde27c537152de469ba41e82d7a28" category="paragraph">NFS 공유로 구성된 볼륨이 하나 이상 포함된, 배포 및 검색된 FSx for ONTAP 파일 시스템이 필요합니다.</block>
   <block id="7601729d359de4f5cd6af27402c9e70e" category="inline-link-macro">EDA 요구사항에 대해 자세히 알아보세요</block>
   <block id="5e94cb9cffa115d28cda939423c02585" category="paragraph"><block ref="633f3927c4cf021a7edd95ab9b5813a6" category="inline-link-macro-rx"></block>.</block>
-  <block id="76fe6a2921854a310876f2886d0744fa" category="paragraph-title"><block ref="beadfa85a2fdca06b91edc1131c603e6" category="inline-image-macro-rx" type="image"></block> 개요 대시보드 활성화</block>
   <block id="208586cd32a8a0d00042653ba4659b8e" category="paragraph">개요 대시보드를 활성화하여 FSx for ONTAP 클러스터의 상태, 용량 및 처리량을 모니터링하세요. Workload Factory가 CloudWatch 메트릭 수집을 시작하도록 허용하려면 동의 메시지를 수락하세요.</block>
   <block id="9c2a400f16596db71684b7bf853679f6" category="inline-link-macro">개요 대시보드를 활성화하는 방법을 알아보십시오</block>
   <block id="ba484746496fd986236ce05e4941b11e" category="paragraph"><block ref="b8ebfe6424e9d27bf3ad5b5b28bbc547" category="inline-link-macro-rx"></block>.</block>
-  <block id="6a95e8fe1af51766347f08a14a5010e7" category="paragraph-title"><block ref="99e8b2f00e172bfcff96afdce69907bc" category="inline-image-macro-rx" type="image"></block> 프로젝트 대시보드 구성</block>
   <block id="ac8c955f7158cbf6e26b2fe132a5da5a" category="paragraph">프로젝트 대시보드를 구성하여 시스템 상태, 성능 및 스토리지 사용량을 모니터링하고 EDA 환경을 효과적으로 최적화할 수 있습니다.</block>
   <block id="cdf7ca0f732e877c2df79adf8b2dec38" category="inline-link-macro">프로젝트 대시보드 구성 방법 알아보기</block>
   <block id="54aae42a8d9b94a669be4faf760989f4" category="paragraph"><block ref="df110d106150b671a1fd119c3817e75e" category="inline-link-macro-rx"></block>.</block>
   <block id="e6fbc0b9673f8c86726688d7607fc8f5" category="inline-image-macro">6</block>
-  <block id="47fc6ce38b51022ce7378bb818bcbdbc" category="paragraph-title"><block ref="ef78558f80439832e0f51cc22cee8b8c" category="inline-image-macro-rx" type="image"></block>ONTAP 지연 시간 분석을 위해 FSx를 구성합니다</block>
   <block id="eccc4e57aadb72693d5183af6a022273" category="paragraph">지연 시간 임계값을 설정하여 시뮬레이션 실행 시간에 영향을 미치기 전에 성능 문제를 사전에 파악하고 해결하십시오. 경고 및 중요 알림을 구성하고, 실시간 알림을 수신할 수 있도록 이메일 또는 SNS 알림을 설정하고, 자동화된 기본 분석을 활용하고, 복잡한 시나리오에는 선택적으로 AI 분석을 사용할 수 있습니다.</block>
   <block id="7a13522750dff612c4af95a525a5075b" category="inline-link-macro">지연 시간 모니터링을 구성하는 방법을 알아보십시오</block>
   <block id="e92f1fd565b0115330969e68f1df5c93" category="inline-link-macro">지연 시간 추세 분석</block>
   <block id="679aabdd1ec95ed7b75c71ce374528d5" category="paragraph"><block ref="fb26305f25ca1288ccacde22bbaccb07" category="inline-link-macro-rx"></block>. 이벤트가 감지되면 대화형 그래프를 사용하여 <block ref="17d96e1b2696eabecce662ae85cda8e7" category="inline-link-macro-rx"></block>할 수 있습니다.</block>
   <block id="12e67aac3e7f9227cc35f8f047d7dc74" category="inline-image-macro">일곱</block>
-  <block id="28d16b2155b937481f163959c1136c11" category="paragraph-title"><block ref="36915574c413876eaa75cbd48f69fd00" category="inline-image-macro-rx" type="image"></block> 다른 서비스와 통합</block>
   <block id="434c0bf5962496285865a6a2af2512b4" category="paragraph">Workload Factory REST API를 사용하여 EDA를 서비스 포털 또는 Perforce Helix Core와 같은 다른 서비스와 통합하십시오.</block>
   <block id="dce6d9a52d216801c96ea309acf6ac73" category="inline-link-macro">Perforce와 EDA를 통합하는 방법을 알아보세요</block>
   <block id="79d86c078f10e35b854431eab12b31a6" category="paragraph"><block ref="46b2e9ce515b7538a0db67e1aa1bc892" category="inline-link-macro-rx"></block>.</block>
@@ -2130,7 +2119,6 @@
   <block id="e83c229f37cf36a4d502c243dffb6c3d" category="list-text">최대 200개의 이벤트가 표시됩니다. 새로운 이벤트가 추가되면 오래된 이벤트는 삭제됩니다.</block>
   <block id="3378724912de6e334800d398b5316fcf" category="list-text">파일 시스템 링크가 없더라도 이벤트는 표시됩니다. 기본 분석 세부 정보를 보거나 AI 분석을 실행하려면 링크가 필요합니다.</block>
   <block id="85af8e40cac423345858be0210476d20" category="list-text">*지연 시간* 탭을 선택합니다.</block>
-  <block id="f06921222f3510361d45443110e72880" category="list-text">표에 있는 각 이벤트 정보를 검토하십시오.</block>
   <block id="391d5001f0e7f63a7def2cbcdfbf9795" category="list-text">지연 이벤트에 대한 세부 정보를 보려면 *심각도* 열에서 해당 이벤트를 선택하십시오. 그러면 해당 이벤트에 대한 지연 분석 패널이 열립니다.</block>
   <block id="256e5511799cf87e5ea3d5686def55a5" category="list-text">표를 정렬하려면 열 머리글을 선택합니다. 기본적으로 중요 이벤트가 시간별로 먼저 표시되고 그 다음 경고 이벤트가 시간별로 표시됩니다.</block>
   <block id="039dfdde9abd9ac1aa8a2a98cfb44323" category="inline-image-macro">작업 메뉴 아이콘</block>
@@ -2290,10 +2278,6 @@
   <block id="5626a4ecac9741d9b0e61d578ebf1561" category="list-text">필터 선택 항목을 업데이트하면 모든 정보가 새로 고쳐져 일치하는 파일 시스템만 표시됩니다.</block>
   <block id="fb3123e7d905f809c3bdf82e3ceca6af" category="section-title">클러스터 상태 보기</block>
   <block id="9a30a7ccabea3f518b310e693e0fc96d" category="paragraph">대시보드 상단에는 선택한 파일 시스템의 상태 및 활동 요약 정보가 표시됩니다. 이 정보는 FSx for ONTAP 링크가 파일 시스템에 하나 이상 연결된 경우에만 나타납니다.</block>
-  <block id="7da261fafbc98c685b2c0c780ccdbcf1" category="paragraph">클러스터 상태에는 다음과 같은 주요 영역이 포함됩니다.</block>
-  <block id="ac97fe213f96cc9db6b4ee38d70f798b" category="list-text">*지연 시간*: 감지된 지연 시간 이벤트 수</block>
-  <block id="3e245db3deb2fe7b566f9dfe8f122ad3" category="list-text">*파일 시스템 탄력성*:</block>
-  <block id="a51f6183fddbec434723cff9a6cb22f0" category="list-text">*ONTAP 이벤트*: 범주별 EMS 이벤트 수(용량, 가용성 및 보호, 보안 및 기타)</block>
   <block id="c569953f651916e8d6fb2a2e26996486" category="list-text">대시보드 상단에서 클러스터 상태를 검토합니다.</block>
   <block id="45cd3072594a40004f1648f957b11b4f" category="list-text">지연 시간 이벤트를 보려면 다음을 수행합니다.</block>
   <block id="9bab24fe4c951c13841b658922a21a8b" category="list-text">*검토*를 선택하여 *지연 시간* 탭으로 이동합니다</block>
@@ -2329,11 +2313,6 @@
   <block id="91455d18a42b79b1a34df0d97bfbaffd" category="list-text">*최소 지연 시간(밀리초)*: 처리량 증가를 판단하는 데 사용되는 지연 시간 임계값</block>
   <block id="0a2daf37cc4cac8c9a3da95290e9a399" category="list-text">*최대 처리량(SKUs)*: 허용되는 최대 처리량 SKU</block>
   <block id="6b482ace535080820ca5dea3bb557cb6" category="paragraph">선택된 파일 시스템은 즉시 새로운 처리량 모드로 전환됩니다.</block>
-  <block id="84a7874f129070a914f70dd3d70a6716" category="section-title">용량 추세 및 의사 결정 지점 분석</block>
-  <block id="65bd457971cf8d44b2a0e065d040b668" category="paragraph">SSD 사용량 그래프를 사용하여 시간 경과에 따른 스토리지 사용량 변화와 패턴을 확인하십시오.</block>
-  <block id="4dbca2bab9fb0222adee0d079e0d2127" category="paragraph">그래프의 결정 지점은 다음과 같은 시점을 나타냅니다.</block>
-  <block id="232af3ec8ca37d39f0b49ddb6c81830a" category="list-text">*권장 결정 시점*: 용량 권장 알고리즘이 추가 SSD 용량이 필요하다고 판단했습니다.</block>
-  <block id="adcae559988943cef6bf4b9ce78904b2" category="list-text">*자동화 결정 지점*: 자동화 시스템이 SSD 용량을 늘리려고 시도했습니다. 이 지점들은 해당 작업이 성공했는지 실패했는지를 보여줍니다.</block>
   <block id="e307894bdae8efc4f4fdacf666cf2573" category="section-title">클러스터 테이블 사용</block>
   <block id="27e86a81d2f78cd7f4181479163bbbeb" category="paragraph">클러스터 테이블은 성능 및 사용량 지표와 함께 각 FSx for ONTAP 파일 시스템에 대한 자세한 보기를 제공합니다.</block>
   <block id="88dc1144edaa697995919551780b6e93" category="list-text">*개요* 탭에서 클러스터 표를 검토하십시오.</block>
@@ -6497,11 +6476,8 @@
   <block id="e920df7cb27871af178ff85a428a8b4e" category="list-text">*고급 구성*에서 처리량 관리 매개변수를 구성하십시오.</block>
   <block id="39122245b5363dc3871538d2ef59784e" category="list-text">*연속 침해 기간(시간)*: 조치 전 연속 침해 발생 기간</block>
   <block id="a9d111294543c201d767519d991c1b8d" category="list-text">*연속 침해 지표(%)*: 연속 침해 여부를 판단하는 데 사용되는 백분율 임계값</block>
-  <block id="d385fd0ac858ff17553d407851f64c48" category="paragraph">SSD 용량 관리가 꺼져 있으면 그래프에는 과거 사용량만 표시되고 권장 사항이나 자동화된 결정 사항은 표시되지 않습니다.</block>
-  <block id="1de4de358ec9c3a1cd36180e2c13a443" category="list-text">*개요* 탭에서 표에서 파일 시스템 이름을 선택합니다. 클러스터 세부 정보 보기에서 *처리량* 또는 *SSD 용량* 옵션을 선택하여 그래프 표시 방식을 전환합니다.</block>
   <block id="a01346bc61a98c025144199b0893e264" category="paragraph">*처리량*을 선택하면 그래프에 클라이언트 처리량과 활용률이 표시되어 구성된 처리량 수준 및 임계값과 수요를 비교할 수 있습니다.</block>
   <block id="e56ecd5b4053d7385c23bb7c3422bdd5" category="paragraph">*SSD 용량*을 선택하면 그래프에 SSD 사용량, 과거 용량 추세 및 용량 결정 시점 등이 표시됩니다.</block>
-  <block id="d73906b15c9fc84c1806084ce8720a42" category="paragraph">다양한 기간별 처리량 또는 용량 추세를 보려면 서로 다른 시간 범위를 선택하십시오. . 그래프의 결정 지점에 마우스를 올리면 특정 시점의 권장 사항 또는 자동화 작업에 대한 세부 정보를 볼 수 있습니다. . 그래프에서 얻은 인사이트를 활용하여 다음을 수행할 수 있습니다. * 용량 조정이 필요한 빈도 파악 * 자동화 모드와 권장 모드 중 어느 모드가 워크로드 패턴에 더 적합한지 평가 * 반복되는 용량 제약 조건 식별 * 성장 추세를 기반으로 향후 용량 요구 사항 계획 * 자동화 시도 실패 문제 해결</block>
   <block id="d84848ea25e8f980ed30c066f0e2cab7" category="list-text"><block ref="d84848ea25e8f980ed30c066f0e2cab7" category="inline-link-macro-rx"></block></block>
   <block id="3784e1d30d90c571998c16706c434e4f" category="list-text"><block ref="3784e1d30d90c571998c16706c434e4f" category="inline-link-macro-rx"></block></block>
   <block id="274d09f174202ef30839bc1b86c8644b" category="list-text"><block ref="274d09f174202ef30839bc1b86c8644b" category="inline-link-macro-rx"></block></block>
@@ -7079,4 +7055,54 @@
   <block id="8ffb616052b2a6d32c605e71b735673b" category="list-text"><block ref="8ffb616052b2a6d32c605e71b735673b" category="inline-link-macro-rx"></block></block>
   <block id="58ff05ec25b45f54f79eb1afc9e31b9c" category="list-text">S3 액세스 포인트의 네트워크 구성을 *Internet*으로 설정합니다. <block ref="f5b1c6fb53ebc8db45e1c55bd4e00f01" category="inline-link-macro-rx"></block>.</block>
   <block id="97ae532f4c2d5ecc574a56c593c13125" category="list-text">OCI 계정에 <block ref="87275d1fa5a6199604efc8de3f9418ba" category="inline-link-macro-rx"></block>해야 합니다.</block>
+  <block id="da3e6d90947db5a87778a986ff1db5ba" category="section-title">Workload Factory for EDA 개선 사항</block>
+  <block id="0c8274ed6d395bfacc0daf3070e64c0c" category="paragraph">이러한 개선 사항에는 지연 시간 분석의 볼륨 세부 정보, 파일 시스템 부하 검사, 처리량 결정 지점 및 지연 시간 분석 재실행이 포함됩니다.</block>
+  <block id="f65838a0505e6828c4b2c1ae8ce1218d" category="section-title">지연 시간 분석 중 볼륨 세부 정보를 확인합니다</block>
+  <block id="34649924d5b9e1477b2428d04da725a3" category="paragraph">지연 시간 이벤트를 분석하는 동안 Workload Factory에서 볼륨 세부 정보를 추가로 확인하여 볼륨이 어떻게 구성되어 있는지 파악할 수 있습니다. 상세 지연 시간 분석 페이지에는 *볼륨 유형*(RW 또는 DP) 및 *볼륨 스타일*(FlexVol 또는 FlexGroup)이 표시됩니다.</block>
+  <block id="7d36db06649fc95af5dde34418ae17ae" category="inline-link-macro">지연 시간 추세를 분석하는 방법을 알아보십시오</block>
+  <block id="10686b705e0e365002c272bd2719b69a" category="paragraph"><block ref="10686b705e0e365002c272bd2719b69a" category="inline-link-macro-rx"></block></block>
+  <block id="59d6e00f849e1dd27d91bb4c786299b8" category="section-title">지연 이벤트 발생 시 파일 시스템 부하를 확인하십시오</block>
+  <block id="6f204454acf5d87a64a6daf9900777eb" category="paragraph">워크로드 팩토리에서는 지연 이벤트 발생 시 파일 시스템 부하가 성능에 영향을 미쳤는지 확인하여 파일 시스템 조사 여부를 결정할 수 있습니다. 지연 알림이 발생한 볼륨의 경우, 이벤트 발생 40분 전부터의 CloudWatch 데이터를 확인하고 파일 시스템을 열어 추가 조사를 진행할 수 있습니다.</block>
+  <block id="dfa004f6c9736368068fe71bacbee74e" category="inline-link-macro">파일 시스템 압력 검사에 대해 알아보세요</block>
+  <block id="c6351fb1f8b9c7124503e2dd773f4a6f" category="paragraph"><block ref="c6351fb1f8b9c7124503e2dd773f4a6f" category="inline-link-macro-rx"></block></block>
+  <block id="f8240ccc3d3033d0a4d027c0acb6a2fd" category="section-title">EDA에 대한 처리량 결정 지점을 검토합니다</block>
+  <block id="8591045ae6ed3a89acd6e3756c7561dc" category="paragraph">Workload Factory가 처리량 변경을 권장하거나 적용한 시점을 확인할 수 있도록 EDA Overview 대시보드에서 클라이언트 처리량 결정 지점을 검토할 수 있습니다. 결정 지점에 마우스를 올리면 현재 및 권장 SKU 또는 해당 기간 동안 위반된 지표 등 세부 정보를 볼 수 있습니다.</block>
+  <block id="8f60994adbdba3c89dc164460dbd5fe7" category="inline-link-macro">처리량 결정 지점을 검토하는 방법을 알아보십시오</block>
+  <block id="08935aa85ac8d6983a754c391dc22299" category="paragraph"><block ref="08935aa85ac8d6983a754c391dc22299" category="inline-link-macro-rx"></block></block>
+  <block id="afaff13c48c5bdfb3e3a3820005ef966" category="section-title">지연 시간 분석을 다시 실행하십시오</block>
+  <block id="b70ddd63a19670949b4be40fd2900e16" category="paragraph">조사 또는 변경 후 결과를 새로 고치려면 Workload Factory에서 볼륨에 대한 지연 시간 분석을 다시 실행할 수 있습니다. 새 분석을 시작하고 결과를 업데이트하려면 *분석 다시 실행*을 선택하십시오.</block>
+  <block id="fcd2af0b46a1f067a85293a63ec8e674" category="inline-link-macro">지연 시간 문제를 분석하는 방법을 알아보세요</block>
+  <block id="5e2edfccf304d8ab47ad0fd4e7d469b9" category="paragraph"><block ref="5e2edfccf304d8ab47ad0fd4e7d469b9" category="inline-link-macro-rx"></block></block>
+  <block id="224009967bde255805cbcd6d65368b81" category="paragraph">기본 분석을 통해 지연의 원인을 파악할 수 있지만, 데이터나 클러스터 구성 요소와 관련된 더 복잡한 상황에서는 심층적인 조사가 필요한 경우가 많습니다. AI 분석은 과부하된 볼륨, 잘못된 구성 또는 용량 증설 필요성 등 기본 분석으로는 놓칠 수 있는 문제를 찾아내어 이러한 심층적인 문제 해결을 지원합니다.</block>
+  <block id="faffdafc286086cc0dbf1bbb1be9ad24" category="section-title">파일 시스템 압력</block>
+  <block id="b174f2d4d910ae1039afecd55cf7605d" category="paragraph">지연 시간 경고가 있는 볼륨의 경우, 이벤트 발생 시 파일 시스템에 성능에 영향을 줄 정도의 부하가 있었는지 확인하기 위해 온디맨드 검사를 실행할 수 있습니다. 이 검사는 이벤트 발생 전 40분 동안의 CloudWatch 데이터를 검토하여 *Pressured* 또는 *Not pressured*를 반환합니다. Pressured 결과는 파일 시스템 부하가 성능 및 지연 시간에 영향을 미쳤을 가능성이 80% 이상임을 의미합니다. 또한 이 검사에는 관련 메트릭을 검토할 수 있도록 FSx for ONTAP 리소스에 대한 링크가 포함되어 있습니다.</block>
+  <block id="e886df54588d52e0380fc881467880b0" category="section-title">처리량 결정 지점 이해하기</block>
+  <block id="d5b00b16ab6db83fdf23282158c24ffc" category="paragraph">클라이언트 처리량 그래프는 시스템에서 권장하는 처리량 변경 또는 자동으로 조정된 처리량 시점을 보여줍니다. 이러한 표시는 그래프 범례에도 나타납니다. 처리량 관리가 비활성화된 경우, 그래프에는 과거 처리량만 표시되고 권장 사항이나 자동 변경 사항은 표시되지 않습니다.</block>
+  <block id="1478d9dba08b46cdbef08e98cdb80335" category="list-text">시스템에서 처리량 증가가 필요하다고 감지되면 표시됩니다. 결정 지점에 마우스를 올리면 자세한 내용을 볼 수 있습니다. 동일한 시점에 여러 권장 사항이 발생하는 경우, 해당 지점에는 권장 사항의 개수와 가장 최근 권장 사항에 대한 세부 정보가 표시됩니다.</block>
+  <block id="0c990789e7c8c34746cdf8245924ae90" category="list-text">자동화 시스템이 처리량 증가를 시도할 때 표시됩니다. 결정 지점에 마우스를 올리면 자세한 내용을 볼 수 있습니다. 증가가 성공하면 새로운 SKU도 표시됩니다. 실패하면 대신 간단한 설명이 표시됩니다. 여러 건의 실패가 동시에 발생할 경우, 해당 지점에는 실패 횟수와 가장 최근 실패에 대한 세부 정보가 표시됩니다.</block>
+  <block id="c6f02cbeb83957a98e034aa44ac8d06b" category="paragraph">클라이언트 처리량 그래프를 사용하여 다음을 수행하십시오:</block>
+  <block id="bcc32ea0c2c748a56864977ad681aae4" category="list-text">처리량 증가가 얼마나 자주 필요한지 확인해 보세요</block>
+  <block id="627aca367632fb159e4a6c08e87b8226" category="list-text">필요에 따라 자동화 모드와 추천 모드 중 어느 모드가 더 적합한지 선택하세요</block>
+  <block id="c44c2990e89eee02f130dbf8adf9df07" category="list-text">반복되는 처리량 제한을 파악합니다.</block>
+  <block id="47c3141ddd1f9f9483f34cdb8af8ae43" category="list-text">시간이 지남에 따라 사용량이 증가함에 맞춰 향후 필요한 처리량을 계획하십시오.</block>
+  <block id="2825d743c065d395cd4879e2dfe972bd" category="paragraph-title"><block ref="b89db254b5f489dc0a965897dd00fa63" category="inline-image-macro-rx" type="image"></block> EDA 워크로드에 대한 자격 증명 및 권한 추가</block>
+  <block id="c5da6783663d36c551b7323656ca0692" category="paragraph-title"><block ref="4b6bbaeae9b6799ee02ea5158d279251" category="inline-image-macro-rx" type="image"></block> EDA 요구사항을 충족하도록 환경을 설정하십시오</block>
+  <block id="017f2723eafcf7cc580b9fe943460a85" category="paragraph-title"><block ref="569b2be0fb2eea776857d64ee5106536" category="inline-image-macro-rx" type="image"></block> 개요 대시보드 활성화</block>
+  <block id="02ce3aa38a5f2efb9553af62a0a5e716" category="paragraph-title"><block ref="f610d23a86677ccfb4c33a40915b9811" category="inline-image-macro-rx" type="image"></block> 프로젝트 대시보드 구성</block>
+  <block id="b64c4174569364d10f20f68eab56a270" category="paragraph-title"><block ref="f09591425c0f3fd757475086b083ff7d" category="inline-image-macro-rx" type="image"></block>ONTAP 지연 시간 분석을 위해 FSx를 구성합니다</block>
+  <block id="f5b334c5b74f89dabdc34df73fc51042" category="paragraph-title"><block ref="16098bde15117a589097874ab29ed657" category="inline-image-macro-rx" type="image"></block> 다른 서비스와 통합</block>
+  <block id="77940ad0aaabd15b52dda5e8a86f480b" category="list-text">결과를 업데이트하려면 *분석 다시 실행*을 선택하십시오. 해당 볼륨에 대한 새로운 분석이 시작되고 분석이 완료되면 패널이 업데이트됩니다.</block>
+  <block id="6f751f6512545197043d490e308e9992" category="section-title">용량 및 처리량 추세와 의사 결정 지점을 분석합니다</block>
+  <block id="67033c99fa50f0a89f11f15d3c03c253" category="paragraph">시간 경과에 따른 용량 및 처리량 추세를 검토하여 패턴을 파악하고 용량 또는 처리량 변경을 계획하십시오.</block>
+  <block id="322cceacdd52c951c88a1d93df7f0dd8" category="list-text">*개요* 탭에서 표에서 파일 시스템 이름을 선택합니다.</block>
+  <block id="ddbda74454b43f792ee3816b12e08af9" category="list-text">클러스터 세부 정보 보기에서 *처리량* 또는 *SSD 용량* 옵션을 선택하여 그래프 표시를 전환하십시오.</block>
+  <block id="d92136d041599b752e93710c829f0583" category="list-text">다양한 기간별 처리량 또는 용량 추세를 보려면 서로 다른 시간 범위를 선택하십시오.</block>
+  <block id="8d33ce28efafbfe7600930c556bcfd55" category="list-text">그래프의 결정 지점에 마우스를 올리면 특정 시점의 권장 사항 또는 자동화 작업에 대한 세부 정보를 볼 수 있습니다.</block>
+  <block id="4d43a6d1e695bf0a99e5bc33d3ca3fda" category="list-text">그래프의 인사이트를 사용하여 다음을 수행하십시오.</block>
+  <block id="8aa0b0a22cf225f503177c8f1de7df3c" category="list-text">용량 조정이 얼마나 자주 필요한지 파악하십시오</block>
+  <block id="dc036d0aefd6c43f7e0e90f879128e16" category="list-text">자동화 또는 권장 사항 모드가 워크로드 패턴에 더 적합한지 평가</block>
+  <block id="274e06045627d8934cd9bb52e8c64f53" category="list-text">반복적으로 발생하는 용량 제약을 파악합니다</block>
+  <block id="38e979158d55ae25a36aba4d97b0a8b4" category="list-text">성장 추세를 바탕으로 미래 용량 수요를 계획하십시오.</block>
+  <block id="2814ccd9bf1ef1faffa5931e29ee7f74" category="list-text">자동화 시도 실패 문제 해결</block>
+  <block id="f2abe5914eba19478c3b813d9def8548" category="sidebar">FSx for ONTAP 지연 시간 분석</block>
 </blocks>
