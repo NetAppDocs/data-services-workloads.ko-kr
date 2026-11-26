@@ -6897,7 +6897,6 @@
   <block id="9744964a1ca6fbce3b75a4f5042f9597" category="section-title">스토리지 VM 마이그레이션 개선 사항</block>
   <block id="e6567f9c034c2cedd4efbe2f207f9b2a" category="paragraph">Workload Factory는 스토리지 VM 마이그레이션을 위한 향상된 안내 기능을 사용자 인터페이스 내에서 제공합니다. 여기에는 단계별 지침과 프로덕션 환경에 마이그레이션을 적용하기 전에 실행할 수 있는 테스트 실행 기능이 포함됩니다.</block>
   <block id="5d9883007f4bc5361c0311ad3ad7cfd1" category="inline-link-macro">스토리지 VM 마이그레이션에 대해 자세히 알아보세요</block>
-  <block id="f9aacc67b23285dcf36836993d0a0240" category="paragraph"><block ref="f9aacc67b23285dcf36836993d0a0240" category="inline-link-macro-rx"></block></block>
   <block id="f96336c52a88a7b30c68866854b7e3f2" category="section-title">복제 지연 이메일 알림 개선</block>
   <block id="1e403f6a94558e4fb3362faed8f74a9b" category="paragraph">관련 복제 지연 이벤트가 대량으로 발생할 경우, Workload Factory는 이러한 이벤트를 자동으로 하나의 이메일 알림으로 통합하여 사용자가 알림으로 인해 부담을 느끼지 않도록 합니다.</block>
   <block id="f45963c176c2d5c66e1ddbfab6e6a59e" category="section-title">자동 용량 관리 향상</block>
@@ -7112,4 +7111,5 @@
   <block id="e50148793a31ae443693925cfda40d91" category="paragraph">이 계산기는 모든 인스턴스 유형을 비교하여 가장 저렴한 옵션을 자동으로 선택합니다. 새로운 비교 섹션에서는 EVS 호스트 구성을 나란히 표시하여 필요에 맞는 최적의 설정을 더 쉽게 선택할 수 있습니다.</block>
   <block id="0665cdd8950328e06e0db9b1e16938d3" category="inline-link-macro">EVS의 예상 절감액 계산</block>
   <block id="536315c4cd9e40b477f48fcc8b1863a7" category="paragraph"><block ref="536315c4cd9e40b477f48fcc8b1863a7" category="inline-link-macro-rx"></block></block>
+  <block id="d708ba996885d5ea1c1b9727bc557415" category="paragraph"><block ref="d708ba996885d5ea1c1b9727bc557415" category="inline-link-macro-rx"></block></block>
 </blocks>
