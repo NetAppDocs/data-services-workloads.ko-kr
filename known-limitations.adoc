@@ -319,3 +319,10 @@ SUSE Linux Enterprise Server 12에 Oracle Database를 등록할 때 Workload Fac
 === 운영자 권한이 필요합니다
 
 NetApp Workload Factory for EDA가 정상적으로 작동하려면 운영자 권한이 필요합니다.
+
+
+
+[[latency-breakdown-for-dp-volumes]]
+=== DP 볼륨에 대한 지연 시간 분석
+
+데이터 보호(DP) 볼륨의 경우 기본 지연 시간 분석에서 구성 요소별 분석 결과를 확인할 수 없습니다.

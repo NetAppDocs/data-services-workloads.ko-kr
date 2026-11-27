@@ -1,0 +1,43 @@
+---
+sidebar: sidebar 
+permalink: gcnv/delete-storage-pool.html 
+keywords: delete storage pool, remove storage pool, storage pool 
+summary: NetApp Workload Factory에서 볼륨이 없는 Google Cloud NetApp Volumes 스토리지 풀을 삭제합니다. 
+---
+= Google Cloud NetApp Volumes 스토리지 풀을 NetApp Workload Factory에서 삭제합니다.
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Google Cloud 콘솔을 사용하지 않고 더 이상 볼륨이 포함되지 않은 스토리지 풀을 삭제합니다.
+
+
+
+[[before-you-begin]]
+== 시작하기 전에
+
+필요할 때 삭제 옵션을 사용할 수 있도록 스토리지 풀과 사용자 역할에 삭제 권한이 있는지 확인하십시오.
+
+* 스토리지 풀에 볼륨이 없어야 합니다.
+* 스토리지 풀은 준비(Ready) 또는 오류(Error) 상태여야 합니다.
+* Google Cloud NetApp Volumes 관리자 역할이 있어야 합니다.
+
+
+
+
+[[delete-a-storage-pool]]
+== 스토리지 풀 삭제
+
+이 작업은 되돌릴 수 없으므로, 스토리지 풀에 의존하는 항목이 없다고 확신할 때만 스토리지 풀을 삭제하십시오.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *스토리지* > *Google Cloud NetApp Volumes*를 선택합니다.
+. 스토리지 풀 테이블에서 해당 스토리지 풀에 대해 image:screenshot_gallery_options.gif["점 세 개가 있는 아이콘입니다."]을(를) 선택한 다음 *삭제*를 선택합니다.
+. 확인 대화 상자에서 *delete*를 입력하여 확인한 다음 *삭제*를 선택합니다.
+
+
+.결과
+스토리지 풀 상태가 '삭제 중'으로 변경됩니다. 삭제가 완료되면 Workload Factory는 테이블에서 스토리지 풀을 제거합니다. 삭제에 실패하면 스토리지 풀이 테이블에 남아 있고 link:../admin/monitor-operations.html["트래커"]에 오류 메시지가 표시됩니다.

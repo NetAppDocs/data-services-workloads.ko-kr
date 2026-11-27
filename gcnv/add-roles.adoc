@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: gcnv/add-roles.html 
-keywords: setup, set up, add role, requirements, permissions, google cloud netapp volumes, gcnv, bluexp. netapp console,assign 
+keywords: setup, set up, add role, requirements, permissions, google cloud netapp volumes, netapp console,assign 
 summary: NetApp Console은 멤버에게 올바른 역할이 할당되어야 합니다. 
 ---
 = Google Cloud NetApp Volumes 역할 할당

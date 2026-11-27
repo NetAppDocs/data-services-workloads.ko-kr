@@ -2134,7 +2134,6 @@
   <block id="38eacd6054dad756b607d4c8329eee03" category="section-title">지연 시간 분석 패널</block>
   <block id="0665519f24690502dfcb8f5913d6b056" category="paragraph">*심각도* 열에서 지연 이벤트를 선택하면 해당 이벤트에 대한 지연 분석 패널이 열립니다. 패널에는 지연 이벤트에 대한 다양한 보기를 제공하는 탭이 포함되어 있습니다.</block>
   <block id="d4aa2b3d15c42ad4fd480c90a0dd2ff0" category="paragraph">AI 분석 사용 가능 여부는 계정 설정에 따라 다릅니다. NetApp 관리형 AI가 활성화된 경우 Bedrock을 설정하지 않고도 AI 분석을 실행할 수 있습니다. 월별 크레딧 한도에 도달했거나 관리자가 AI 기능을 비활성화한 경우 AI 분석을 사용할 수 없습니다.</block>
-  <block id="749a48c0317fe3f2ef0a45565b6d5eaa" category="list-text">*기본*: 자동 분석 결과를 보여줍니다. 파일 시스템에 연결된 경우 구성 요소별 분석 결과를 표시하고 지연을 유발하는 요소를 보여줍니다. 연결이 없는 경우 연결을 추가하라는 메시지가 표시됩니다.</block>
   <block id="15cd7052e1d93c893bde34b56ad0d78f" category="paragraph">영향을 받는 볼륨에 대한 CloudWatch 메트릭의 대화형 지연 시간 그래프가 표시됩니다. 이벤트 발생 원인에 따라 읽기 또는 쓰기 메트릭이 표시됩니다. 다양한 시간 범위를 선택하고 필터를 사용하여 전체, 읽기, 쓰기 또는 메타데이터 작업을 볼 수 있습니다.</block>
   <block id="56dacd4284bdced92c0b004472a11758" category="list-text">*AI 분석*: 보다 심층적인 조사를 통해 구체적인 근본 원인과 잠재적인 해결 방안을 제시합니다.</block>
   <block id="633009349fd0d4ddd69254b14ddb614b" category="list-text">*상세 지연 시간 분석*: 영향을 받는 볼륨에 대한 CloudWatch 메트릭의 대화형 그래프를 표시합니다. 이 그래프는 시간 경과에 따른 지연 시간, IOPS 및 처리량을 보여줍니다. 이벤트 발생 원인에 따라 읽기 또는 쓰기 메트릭이 표시됩니다. 다양한 시간 범위를 선택하고 필터를 사용하여 전체, 읽기, 쓰기 또는 메타데이터 작업을 볼 수 있습니다.</block>
@@ -2144,7 +2143,6 @@
   <block id="b40f6683a1eb1ae3afa3737db2b06397" category="list-text">*기본* 탭을 검토하세요. 링크가 연결되어 있으면 구성 요소 분석을 열어 지연 원인을 확인하세요. 링크가 연결되어 있지 않으면 구성 요소를 분석할 수 있도록 링크를 연결하라는 메시지를 선택하세요.</block>
   <block id="d8f181efec7f7692ea2986c04f76ad86" category="list-text">*AI 분석* 탭에서 (사용 가능한 경우) *분석*을 선택하여 가능한 데이터 또는 클러스터 문제 등 심층 조사 결과를 확인하세요. 이를 통해 구체적인 근본 원인과 잠재적인 해결 방안을 파악할 수 있습니다.</block>
   <block id="988f6f9e1ca459bc23b17e74878baf18" category="paragraph">결과를 검토하세요. 여기에는 다음 사항이 포함됩니다.</block>
-  <block id="d5f97a1cb8e0382743f28559f0c6ace7" category="list-text">잠재적 근본 원인 설명</block>
   <block id="a9e75b44526a7c3342bd86bfb6079dcc" category="list-text">영향을 받는 EC2 클라이언트 목록</block>
   <block id="0a3d11a9c21fb1f2a4dc021dc4a83aad" category="list-text">권장 해결 단계</block>
   <block id="92ffa2df9924192cd277aff197d336a5" category="list-text">AI 분석의 전체 결과를 보려면 *전체 분석 보기*를 선택하세요. 여기에는 선택한 기간 동안 CloudWatch 지표를 기반으로 한 볼륨 지연 시간, IOPS 및 처리량을 보여주는 성능 차트가 포함됩니다.</block>
@@ -2690,7 +2688,6 @@
   <block id="3583e4a3e4e2e122cff65b8ad9045348" category="list-text">사전 예방적 관찰 가능성</block>
   <block id="16fcd85dc9469370b62b4b46381f8e2a" category="list-text">인사이트를 실행으로</block>
   <block id="7a3fc3cf12e9da54628c7311398bee5c" category="list-text">AWS Well-Architected Framework 어드바이저</block>
-  <block id="8779c6393df05e1705b311d9e0f13958" category="paragraph">또한 일반 언어로 사용자 지정 규칙을 만들어 조직 표준 및 NetApp 모범 사례에 따라 환경의 유효성을 검사할 수 있습니다. 모의 실행을 통해 규칙을 테스트한 다음, 모든 환경에서 실행되도록 예약할 수 있습니다. <block ref="02fcf2ffb8ce0690b17b03c9491ef999" category="inline-link-macro-rx"></block>.</block>
   <block id="8feb6c8d13e912657481adbe0cafebb3" category="paragraph">Workload Factory는 지속적인 평가와 권장 사항 및 문제 해결을 결합하여 대규모 스토리지, 데이터베이스 및 VMware 환경에 최적의 솔루션을 적용합니다. 자동화된 수정 기능은 인적 오류를 줄이고, 일관된 관리를 보장하며, 워크로드 인프라 전반의 성능과 안정성을 유지합니다.</block>
   <block id="3f6f8b4e204fd3aa39cac35661de164d" category="section-title">분석 요구 사항</block>
   <block id="ccfc2060f8f316d0ccd33b0289111a38" category="paragraph">완벽한 파일 시스템 분석을 위해서는 다음 단계를 수행해야 합니다.</block>
@@ -2742,7 +2739,6 @@
   <block id="a39ae09f8be4327fc176cfeb76a0e366" category="section-title">비용 최적화</block>
   <block id="394c926099d3d2cf7e0d7477f17faf38" category="paragraph">비용 최적화는 비용을 낮게 유지하면서 비즈니스에 가장 큰 가치를 얻을 수 있도록 도와줍니다.</block>
   <block id="01fd10a8e7ac161e328da4eaf6292046" category="list-text">*콜드 데이터 티어링*</block>
-  <block id="fdc181efad43392a7f4edba311fccf94" category="paragraph">콜드 데이터 티어링을 활성화하여 SSD 스토리지 티어 사용률을 줄이십시오. 일반 데이터 스토리지를 중심으로 모든 볼륨에 티어링 정책을 적용하십시오. 데이터베이스 볼륨의 경우, 필요에 따라 콜드 데이터 티어링을 활성화하십시오. FSx for ONTAP는 콜드 데이터를 지속적으로 스캔하여 중단 없이 용량 풀 티어로 이동합니다.</block>
   <block id="1642a3ac22d754ea2e3215648c2ca8a7" category="list-text">*스토리지 효율성*</block>
   <block id="a97dffed0cf7eab28dd24e64546425b8" category="paragraph">스토리지 효율성(컴팩션, 압축, 중복 제거)을 활성화하여 스토리지 활용도를 최적화하고 SSD 계층 비용을 절감하십시오.</block>
   <block id="4839729f2857a14e606b9472d85de0c1" category="list-text">*백업 만료*</block>
@@ -2823,7 +2819,6 @@
   <block id="aa5bf59269969e22f1e91f0116790d69" category="paragraph">사용자 지정 규칙을 만들고 실행하기 전에 다음 사항을 확인하십시오.</block>
   <block id="fadf874162a190084750a51220f07180" category="list-text">사용자 지정 규칙 생성에는 NetApp의 Bedrock AI 서비스가 사용된다는 점을 이해하고 계십니다.</block>
   <block id="536d32f8526dd0faea40f78af4cad034" category="section-title">규칙 만들기</block>
-  <block id="3f87c61ee7c070ec896e14d55b132e25" category="paragraph">규칙 작성기를 열면 사용자 지정 규칙을 작성하는 데 도움이 되는 샘플 프롬프트가 표시됩니다. *프롬프트 복사*를 선택하면 샘플 프롬프트를 AI 대화 상자의 텍스트 상자에 복사할 수 있습니다.</block>
   <block id="ab99baf0da39867076eea6e470865275" category="list-text">*규칙 생성* 필드에 자연어로 규칙 설명을 입력하세요. 다음 사항을 최대한 구체적으로 설명해 주세요.</block>
   <block id="d8eefaf38d3f8455541df01bc5d6831b" category="list-text">확인 중인 리소스 유형(파일 시스템, 볼륨 또는 캐시)</block>
   <block id="4e86c5f58eeed68b966c1b5f2cf16853" category="list-text">검증하려는 조건.</block>
@@ -2833,7 +2828,6 @@
   <block id="448a77fdd0ab1119d70eda7dfad65fa7" category="list-text"><block ref="9bf5747e0eee12d0fcc488bd415a8bc3" category="inline-image-macro-rx" type="image"></block>를 선택합니다.</block>
   <block id="15fc6fdd1dd9d66889237c7e8a75d290" category="paragraph">AI는 사용자의 입력 내용을 분석하여 규칙 정의를 생성합니다.</block>
   <block id="1c88936123899b4423b51efeb098f008" category="section-title">AI 해석을 검토합니다</block>
-  <block id="28ea3f4811ef4cb7fc2b7f08d6fce5a7" category="paragraph">규칙 생성기에는 다음이 표시됩니다.</block>
   <block id="f89784f298e9f6255c6acd2f32b4051a" category="list-text">해석 내용을 검토하여 의도한 바와 일치하는지 확인하십시오.</block>
   <block id="f7dd96479a94850934674d003fe54f52" category="list-text">모든 질문에 답변한 후 *계속*을 선택하여 규칙을 만드십시오.</block>
   <block id="66178252f08edeeeeda7bfc5ebf5227b" category="section-title">규칙을 테스트합니다</block>
@@ -3519,9 +3513,7 @@
   <block id="dc782d3e46ef3bd4b9ae294af16366b0" category="paragraph">SMB/CIFS 공유를 삭제하면 해당 공유를 마운트하려는 모든 사용자가 사용할 수 없고 접근할 수 없게 됩니다.</block>
   <block id="73d6e57b628ed920f4ce69e52d8df9d7" category="list-text">SMB/CIFS 공유 삭제 대화 상자에서 *삭제*를 선택하여 삭제를 확인합니다.</block>
   <block id="d8bb2214730133a5475bf68bf933cdeb" category="section-title">규칙 카탈로그 보기</block>
-  <block id="12dc6c12cd959eea202fab9d01a2ef04" category="paragraph">규칙 카탈로그에는 사용자가 생성한 모든 규칙, 해당 규칙의 상태, 일정 및 최신 결과가 표시됩니다.</block>
   <block id="e1cf2ece0db166d8b4c6b87f20794e11" category="inline-image-macro">햄버거 메뉴 아이콘</block>
-  <block id="dd5177b4ae0935729bdc02652d8232ff" category="list-text">메뉴 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 *규칙 작성기*를 선택합니다.</block>
   <block id="2dbbd81185e2ce12dca0c0137a343a42" category="list-text">*View your rules* 를 클릭하여 규칙 카탈로그를 엽니다.</block>
   <block id="5890f83979745a0ed0d6d680fbcc1638" category="section-title">규칙 결과 보기</block>
   <block id="eeed19c5f7da7509abad8a01045710dc" category="paragraph">결과는 어떤 리소스가 규칙을 따르고 어떤 리소스가 따르지 않는지 보여줍니다.</block>
@@ -3831,16 +3823,13 @@
   <block id="9e37c13416b5ae00943c0a3e0a5515e1" category="list-text">리밸런싱 작업을 시작한 후, 볼륨 밸런싱 페이지에서 *리밸런싱 중지*를 선택하십시오.</block>
   <block id="e1c8bb61c19d6ae0db6ae5e69616299c" category="list-text">리밸런싱 중지 대화 상자에서 *중지*를 선택합니다.</block>
   <block id="dacae3a3d22c24a7e5e2a28664e1043d" category="paragraph">볼륨 재조정 작업이 중지되고 활성 볼륨 이동이 중단됩니다.</block>
-  <block id="2e4be9b0e28ca3065b74b93bd25ca696" category="doc">NetApp Workload Factory에서 볼륨 설정을 관리합니다.</block>
   <block id="d151342d67a639e871ca8c57524ca7f8" category="section-title">볼륨 태그 관리</block>
   <block id="693a8f663c39ae53134101e5d974fda8" category="paragraph">태그를 사용하면 리소스를 분류할 수 있습니다. NetApp Workload Factory에서 FSx for ONTAP 볼륨에 대한 볼륨 태그를 언제든지 추가, 편집 및 제거할 수 있습니다.</block>
   <block id="1111cc43d23839eef53ada84488c133d" category="list-text">태그를 수정할 볼륨의 작업 메뉴를 선택합니다.</block>
-  <block id="c966edae1d484c4f3e557d47709e08a1" category="list-text">*기본 작업*을 선택한 다음 *볼륨 태그 편집*을 선택하세요.</block>
   <block id="9724e2d67a8b8dacb5f774fbf0309b44" category="list-text">볼륨 태그 편집 페이지에서 태그를 추가, 편집 또는 삭제하십시오.</block>
   <block id="88ba83269635947653a5d84b3d1da8be" category="paragraph">한 볼륨에 적용할 수 있는 최대 태그 수는 50개입니다.</block>
   <block id="70db812201935aaccc5a6c48663fbbd9" category="section-title">볼륨 스토리지 효율성 업데이트</block>
   <block id="5315e58af0e826259e6ff3250a45d68c" category="paragraph">볼륨 생성 후 스토리지 효율성 설정을 업데이트하십시오.</block>
-  <block id="07834469705cb1cae603dc37fac50539" category="paragraph">스토리지 효율성 기능에는 FlexVol 볼륨에서 최적의 공간 절약을 달성하기 위한 데이터 중복 제거, 데이터 압축 및 데이터 컴팩션이 포함됩니다. 데이터 중복 제거는 중복 데이터 블록을 제거합니다. 데이터 압축은 데이터 블록을 압축하여 필요한 물리적 스토리지의 양을 줄입니다. 데이터 컴팩션은 더 적은 공간에 더 많은 데이터를 저장하여 스토리지 효율성을 높입니다.</block>
   <block id="6949ed855da826654fa3e3a2e2a18279" category="paragraph">볼륨을 생성할 때 스토리지 효율성 기능을 활성화하지 않도록 선택했더라도, 언제든지 해당 설정을 활성화하여 공간 및 비용을 절감할 수 있습니다.</block>
   <block id="3561512c31eaec9705db4d98de971d93" category="paragraph">볼륨은 스토리지 효율성을 활성화 또는 비활성화하는지 여부와 관계없이 씬 프로비저닝을 사용합니다.</block>
   <block id="3b4ba83afa209df4541afdb1c96a15f9" category="list-text">스토리지 효율성 설정을 업데이트할 볼륨의 작업 메뉴를 선택합니다.</block>
@@ -3848,17 +3837,11 @@
   <block id="fc86913f9636c03cbcbb4e3e03d4b332" category="list-text">볼륨 스토리지 효율성을 활성화 또는 비활성화할지 선택하십시오.</block>
   <block id="b755b7c9e5db773b9578d24d7b40b61d" category="list-text">변경 사항을 저장하려면 *적용*을 선택하십시오.</block>
   <block id="0b83e178116e79ce2a76377c2fe4e4ed" category="section-title">NetApp Workload Factory에서 볼륨에 대한 변경 불가능한 파일을 관리합니다.</block>
-  <block id="64a89a3651290ba9a03fd440b6a0ebf1" category="paragraph">이 기능을 활성화하면 보존 정책 및 기간, 자동 커밋 기간, 볼륨 추가 모드 등 볼륨에 대한 특정 변경 불가능 파일 설정을 업데이트할 수 있습니다.</block>
   <block id="b492e06a3b3ad8340a18b513da6d700b" category="inline-link-macro">볼륨 생성</block>
   <block id="0178234ce599b2e6182625dc7a986f96" category="list-text">업데이트할 볼륨의 작업 메뉴를 선택합니다.</block>
   <block id="93e46e1a97b77571f38fbf3e149f1774" category="list-text">*데이터 보호 작업*을 선택한 다음 *변경 불가능한 파일 관리*를 선택합니다.</block>
-  <block id="ad020fe684b765118a2055b344aee93d" category="list-text">변경 불가능한 파일 관리 페이지에서 다음 항목을 업데이트할 수 있습니다:</block>
-  <block id="41aead073b18e72c83b214fa747bdba7" category="list-text">*보존 기간*: *지정 안 함* 또는 *기간 지정*을 선택하세요.</block>
-  <block id="bdc86b1b59114d960fddc6510ce5b5aa" category="list-text">*기간 지정*: 보존 정책, 최소 및 최대 기간, 자동 커밋 기능, 볼륨 추가 모드 기능을 정의하는 옵션입니다. 다음 세부 정보를 제공하십시오.</block>
   <block id="f8acb56e7fdfc40573cdcf902933cf6b" category="list-text">*보존 정책*: 이 기간은 최소 보존 기간 이상이어야 하며 최대 보존 기간 이하이어야 합니다.</block>
   <block id="5e014a6c33a86633de2b837f04c25093" category="list-text">*최소 및 최대 기간*: 이 볼륨의 파일을 변경 불가능한 WORM 상태로 커밋할 최소 및 최대 기간을 설정합니다.</block>
-  <block id="25c4d2e22e431bb231ebfacb000ad26c" category="list-text">*자동 커밋*: 자동 커밋 기간 동안 수정되지 않은 파일을 WORM에 자동으로 커밋하는 기능을 활성화 또는 비활성화합니다.</block>
-  <block id="6dc7abcdf6f4b84a36a87f40f2787a33" category="list-text">*권한 있는 삭제*: 이 기능을 활성화 또는 비활성화합니다. 이 기능을 활성화하면 SnapLock 관리자가 만료되지 않은 WORM 볼륨을 삭제할 수 있습니다. 이 기능은 엔터프라이즈 보존 모드에서만 지원됩니다.</block>
   <block id="866b1ecefa63336519b427710ec4d496" category="inline-link-macro">Workload Factory에서 볼륨 생성</block>
   <block id="f2b9c933540bfeebed06160c6e39c4ba" category="list-text"><block ref="f2b9c933540bfeebed06160c6e39c4ba" category="inline-link-macro-rx"></block></block>
   <block id="db99231f6dff7de5950fdeb11214939f" category="inline-link-macro">Workload Factory에서 볼륨 용량 관리</block>
@@ -5519,10 +5502,7 @@
   <block id="7ac5667c1b90b6524fde9817118effea" category="paragraph">Workload Factory는 공간 부족 위험을 줄이기 위해 볼륨 사용량을 80% 미만으로 유지할 것을 권장합니다. 볼륨이 예상보다 빠르게 증가하는 경우 신속하게 확장해야 할 수 있습니다. 특히 갑작스럽거나 급격한 증가는 애플리케이션에 영향을 미칠 위험을 증가시킬 수 있습니다. 씬 프로비저닝 및 자동 용량 관리를 사용하면 이 위험이 줄어듭니다. 하나 이상의 볼륨에 대해 이 기능을 비활성화했다가 필요에 따라 나중에 다시 활성화할 수 있습니다.</block>
   <block id="f793fba5432b14d544dc9553f3dba075" category="inline-link-macro">잘 설계된 Google Cloud NetApp Volumes 구성을 구현합니다</block>
   <block id="97b454b609a0aa059f0ee5086b4e833b" category="paragraph"><block ref="97b454b609a0aa059f0ee5086b4e833b" category="inline-link-macro-rx"></block></block>
-  <block id="e59d726fcfb88c6055be1c3faacbdade" category="doc">NetApp Console에서 Google Cloud NetApp Volumes 시스템을 생성하거나 검색합니다.</block>
-  <block id="50ee01defb15abd93bc6b3404bcb087d" category="paragraph">Google Cloud NetApp Volumes 시스템을 검색하고 NetApp Console에서 볼륨 및 추가 데이터 서비스를 관리하십시오.</block>
   <block id="8145d004afbc2327122adddf556de278" category="paragraph">Discoverable systems 페이지에서 스토리지 시스템을 검색하십시오.</block>
-  <block id="932a709702b0fabe39c59febfaaa5b36" category="paragraph">Workload Factory에서 Google Cloud NetApp Volumes에 대한 자격 증명을 제공하십시오.</block>
   <block id="1fbc6d00faf337e60116deb7a9436737" category="summary">워크로드 팩토리는 Google Cloud NetApp Volumes 구성을 스캔하여 운영 효율성을 높이는 데 도움이 되는 인사이트와 권장 사항을 제공합니다.</block>
   <block id="5bf39b6df69484117b7a94f73c047bec" category="paragraph">구성 분석 인사이트 및 권장 사항을 활용하여 NetApp을 통해 Google Cloud 스토리지에서 실행되는 Google Cloud NetApp Volumes 스토리지 풀에 대한 모범 사례를 구현하세요. 아키텍처가 잘 설계된 상태를 쉽게 검토하고, 구성 관련 문제를 파악하고, 안정성, 보안, 성능 및 비용 측면에서 최적화되지 않은 스토리지 풀의 아키텍처를 개선하기 위한 권장 사항을 받아볼 수 있습니다.</block>
   <block id="7d1ff00602d5a32748c6468a1bf8908e" category="paragraph">NetApp은 Google Cloud의 NetApp Volumes 스토리지 풀 배포를 매일 분석합니다. 일일 분석을 통해 아키텍처가 올바른 상태는 물론, 구성 문제를 이해하고 스토리지 풀이 모범 사례를 준수하도록 돕는 인사이트와 권장 사항을 제공합니다.</block>
@@ -6310,7 +6290,6 @@
   <block id="5027902eb321e29c02f1b29693c38975" category="list-text">*콘솔 사용자 인터페이스*: _빠른 생성_ 및 _고급 생성_ 배포 모드 옵션을 제공합니다. 빠른 생성에는 스토리지 구성을 위한 AWS, NetApp 및 업계 표준 모범 사례가 포함됩니다. 또한 이 인터페이스는 SSD 스토리지 용량 및 처리량 사용 추세, 워크로드 요약, 그리고 확장할 수 있는 상세 구성 설정을 보여줍니다.</block>
   <block id="4add18b12df10bcbce425a63ffca5e83" category="paragraph">NetApp Workload Factory에서 FSx for ONTAP 파일 시스템의 설정을 관리하여 파일 시스템을 체계적이고 안전하게 유지하고 워크로드에 적합한 크기로 조정할 수 있습니다. 태그를 추가 또는 편집하고, ONTAP 자격 증명을 관리하고, fsxadmin 암호를 재설정하고, 처리량 용량을 언제든지 업데이트할 수 있습니다.</block>
   <block id="e5887c2efb1d1c33ac1d1a94c80a271f" category="section-title">ONTAP 자격 증명 관리</block>
-  <block id="cb024049d5ea2ff7afa317a6714dc5e2" category="paragraph">NetApp Workload Factory에서 FSx for ONTAP 파일 시스템의 ONTAP 자격 증명을 관리합니다. Workload Factory에는 기본 및 제한됨의 두 가지 유형의 자격 증명이 있습니다. 기본적으로 파일 시스템은 기본 ONTAP 자격 증명을 사용합니다. 제한된 자격 증명은 Ask Me, Rule builder 및 Custom 대시보드와 같은 AI 작업(AIOps)에만 사용됩니다. 선택적으로 제한된 자격 증명 세트를 추가할 수 있으며, 언제든지 두 자격 증명 세트를 모두 업데이트할 수 있습니다.</block>
   <block id="8d1d531715a92e9a9357a3f3a1c54f69" category="paragraph">다음 작업을 수행할 수 있습니다.</block>
   <block id="fa4aa5fb5750ccbf7f29962d66653d6a" category="list-text">사용자 이름과 비밀번호 또는 비밀 ARN을 사용하여 제한된 자격 증명 세트를 추가하도록 선택하십시오.</block>
   <block id="1f6972d3f9f44512acd184a7af564248" category="list-text">사용자 이름 및 암호, 암호만 또는 비밀 ARN을 포함하여 기존 자격 증명을 변경합니다.</block>
@@ -6325,10 +6304,7 @@
   <block id="5baa98427cdf9e7fa18b25794f917fd6" category="list-text">기본 또는 제한된 ONTAP 자격 증명을 업데이트하십시오.</block>
   <block id="3f723254bac88a4b39c3650549be282a" category="section-title">볼륨 워크로드 변경</block>
   <block id="87ab4fb0ad018565836567d164671f73" category="paragraph">볼륨의 워크로드를 의도된 사용 사례에 맞게 업데이트하십시오.</block>
-  <block id="757a7ffb20a279d7239febb013141ad5" category="list-text">메뉴 <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 *Storage*를 선택합니다.</block>
-  <block id="48392de7f44d75a05d38a8c1a399d8ac" category="list-text">저장소 메뉴에서 *볼륨 탐색기*를 선택합니다.</block>
   <block id="17ec06b9eaa321300fab59fd56971e66" category="list-text">워크로드를 업데이트할 볼륨의 작업 메뉴를 선택합니다.</block>
-  <block id="ed2541738b61ca0c7584cd62bf74b27d" category="list-text">*고급 작업*을 선택한 다음 *작업 부하 변경*을 선택합니다.</block>
   <block id="cd9e2d546766552cd75de00b7717f0cf" category="list-text">워크로드 변경 대화 상자에서 볼륨에 맞는 올바른 워크로드를 선택합니다.</block>
   <block id="0ecf72bcc13fb55d0aa28c82a90ab6f4" category="paragraph">고유한 리소스의 경우, NetApp Workload Factory는 실제 성능 계층 사용량, 프로비저닝되었지만 사용되지 않은 공간에 할당된 성능 계층 비용의 비례 배분, 용량별로 분배된 성능 할당량, 그리고 용량 풀 사용량을 종합하여 비용을 계산합니다. NetApp Workload Factory는 각 구성 요소에 해당 차원의 단위당 가격을 곱하고 결과를 합산하여 각 리소스의 총비용을 결정합니다.</block>
   <block id="e291c5603b49506d01779471f77ce7c8" category="paragraph">다음 요건을 충족하는지 확인하십시오.</block>
@@ -6451,8 +6427,6 @@
   <block id="89806ea6a9ed9b0bb6cb322f912aff65" category="paragraph">대시보드에 변경 사항이 반영되어 업데이트됩니다. 최종 수정 날짜도 함께 업데이트됩니다.</block>
   <block id="665b56adc96ec0ae170583f2c939549f" category="list-text"><block ref="665b56adc96ec0ae170583f2c939549f" category="inline-link-macro-rx"></block></block>
   <block id="dbc831d32bec483a9698bd8ffbae773b" category="doc">NetApp Workload Factory에서 AI 기능 관리</block>
-  <block id="17f306dd010c4f9182635b5f5e336fa1" category="paragraph">Workload Factory에는 Ask Me, AI 에이전트, 맞춤형 대시보드, 규칙 빌더, EMS, 데이터베이스 로그 및 지연 시간 분석기 등 사용자 경험을 향상시키는 여러 AI 기반 기능이 포함되어 있습니다.</block>
-  <block id="cbdbc1bacc2d0ff55d93219e225f857a" category="list-text">모든 AI 기능을 비활성화합니다. 사용자는 더 이상 Ask Me, AI 에이전트, 분석기, 사용자 지정 대시보드, 규칙 빌더 또는 기타 AI 기반 툴을 사용할 수 없습니다.</block>
   <block id="d558bf5c801444e8a41fb205b6481939" category="list-text"><block ref="d558bf5c801444e8a41fb205b6481939" category="inline-link-macro-rx"></block></block>
   <block id="7822184101da98dc9a2f973bcc0b1e57" category="list-text"><block ref="e353446964aabeb4012c8f3074fb20a4" category="inline-link-macro-rx"></block>에 있는 샘플 프롬프트 중 하나로 시작하세요.</block>
   <block id="1d66ae30886d42b24d56159b752d6ad9" category="inline-link-macro">권한 요구 사항</block>
@@ -6482,13 +6456,11 @@
   <block id="3784e1d30d90c571998c16706c434e4f" category="list-text"><block ref="3784e1d30d90c571998c16706c434e4f" category="inline-link-macro-rx"></block></block>
   <block id="274d09f174202ef30839bc1b86c8644b" category="list-text"><block ref="274d09f174202ef30839bc1b86c8644b" category="inline-link-macro-rx"></block></block>
   <block id="a8f76ad42c3df15f6fbe9addd47ffe36" category="doc">NetApp Console에서 Workload Factory에 대한 사용자 지정 규칙을 생성합니다</block>
-  <block id="f4014ae984242fefc2f0569e68611a2e" category="paragraph">Workload Factory에서 FSx for ONTAP 리소스를 확인하는 사용자 지정 규칙을 생성하십시오. 규칙을 이해하기 쉬운 언어로 설명하면 AI 규칙 빌더가 요청을 검증된 규칙으로 변환해 줍니다.</block>
   <block id="4995e76cedbca110dbb7cefe85e61d77" category="paragraph">규칙 설정 과정은 규칙 생성, AI가 규칙을 어떻게 이해했는지 검토, 정기 검토 예약 전 결과 확인 등 각 단계를 안내합니다. 모든 과정에서 사용자가 직접 제어할 수 있습니다. 시스템은 사용자의 프롬프트에 따라 규칙을 제안하지만, 사용자가 승인하기 전까지는 아무런 작업도 진행되지 않습니다.</block>
   <block id="d87385efd143a7a589ef7be597c50809" category="admonition">계정 관리자가 AI 기능을 비활성화한 경우 메시지가 표시되며 사용자 지정 규칙을 만들거나 편집할 수 없습니다. 관리자 또는 <block ref="ba4e701e567767978f2b4fc32c409de8" category="inline-link-macro-rx"></block>에 문의하십시오.</block>
   <block id="5d9b02c1296ee6f0b859a2db7ccf523b" category="list-text">AWS 자격 증명에 읽기 전용 액세스 권한이 설정되어 있습니다.</block>
   <block id="0876642abf2aedd4eb3ae76dd87f7586" category="list-text">뷰어 권한이 있는 ONTAP 자격 증명을 보유하고 있습니다.</block>
   <block id="0e8e25fe832310f010ce2950b2110974" category="list-text">FSx for ONTAP 연결을 위한 링크 또는 에이전트가 구성되어 있습니다.</block>
-  <block id="be31b56e3ba8f8ceee6d9deed7f5c112" category="list-text">메뉴 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 워크로드 &gt; 잘 설계된 아키텍처 &gt; 규칙 빌더를 선택합니다.</block>
   <block id="0cd216375fd6782b45d9f84efb6f3e84" category="list-text">구문 분석된 해석</block>
   <block id="9d009657b96c5aad9fa21f1828b73bcf" category="list-text">AI가 사용자의 프롬프트를 쉬운 언어로 이해한 방식.</block>
   <block id="e35d59c335e26445eed5e3cf4fc88047" category="list-text">규칙 정의</block>
@@ -6510,10 +6482,8 @@
   <block id="39a7241c7fb2f38f3a304dc5a7ddd33e" category="list-text">정기적인 평가를 예약하려면 평가 빈도를 설정하고 *예약*을 선택하십시오. 규칙이 활성화되고 정의된 일정에 따라 실행됩니다.</block>
   <block id="9c85906f54c1b8a93d6470f07300ddfa" category="list-text">유효성 검사 후 일정을 잡지 않고 저장하려면 *초안으로 저장*을 선택합니다. 규칙은 저장되지만 일정을 예약하기 전까지는 평가되지 않습니다.</block>
   <block id="4a5aaf656967e8a439bf519ae6b59880" category="list-text">규칙을 삭제하려면 *삭제*를 선택합니다.</block>
-  <block id="ac896c02d18100750fc4d290b272e808" category="paragraph">사용자 지정 규칙이 생성되어 규칙 카탈로그에 나열됩니다. 일정을 설정하면 지정된 빈도로 FSx for ONTAP 리소스를 확인합니다. 나중에 규칙을 편집하는 경우, 업데이트된 버전을 저장하기 전에 시스템에서 채팅, 검토, 승인, 유효성 검사 등 동일한 단계를 안내합니다.</block>
   <block id="8bc0878ae35d7f3c225b4bac0e907504" category="paragraph"><block ref="8bc0878ae35d7f3c225b4bac0e907504" category="inline-link-macro-rx"></block></block>
   <block id="0ef70b60892b97d12c2eebf7686872ca" category="paragraph">사용자 지정 규칙을 사용하면 잘 설계된 대시보드에서 NetApp 모범 사례와 함께 자체 아키텍처 표준을 설정, 확인 및 적용할 수 있습니다.</block>
-  <block id="91b90f08c0d07c5aa66b502a1d12c868" category="paragraph">규칙 작성기를 사용하면 일반 언어로 사용자 지정 규칙을 만들 수 있습니다. 이러한 규칙은 모든 리소스에 대해 검사됩니다. 사용자 지정 규칙을 통해 기본 규칙에서 다루지 못할 수 있는 조직의 표준, 위험 한도 및 운영 요구 사항을 적용할 수 있습니다.</block>
   <block id="4edc72502b9f9929e41bae938a7490c1" category="paragraph">사용자 지정 규칙은 AI를 사용하여 일반 언어로 된 지침을 명확하고 구조화된 규칙으로 변환합니다. AI는 사용자의 요청을 번역하고, 규칙을 제안하고, 지침을 어떻게 이해했는지 설명하고, 규칙을 저장하거나 예약하기 전에 승인을 요청합니다. 이 프로세스를 통해 다음과 같은 사항을 보장할 수 있습니다.</block>
   <block id="0465277e228b6cf7f37c1fab3872f9cd" category="list-text">규칙은 명확하게 정의되어 있으며 오류 여부를 검사합니다</block>
   <block id="f2b92cb195f44b1f57205f66b9c1c992" category="list-text">사용자 정의 코드는 실행되지 않습니다</block>
@@ -6546,7 +6516,6 @@
   <block id="ccf414cfce06645c55d0bcfd5f41608b" category="list-text">파일 시스템 명명 표준</block>
   <block id="71d671c8e1cf2aa5cf976dd7ff9d340b" category="summary">규칙 카탈로그에서 사용자 지정 아키텍처 규칙을 보고, 편집, 활성화, 비활성화 및 삭제합니다.</block>
   <block id="1cf051440b9604c5c57c4c6cab344202" category="doc">NetApp Console에서 Workload Factory에 대한 사용자 지정 규칙 관리</block>
-  <block id="8ef292d4be46fbc351d35b26b3ce8720" category="paragraph">규칙 카탈로그는 모든 사용자 지정 규칙을 관리할 수 있는 단일 공간입니다. 규칙 세부 정보를 검토하고, 규칙을 편집하고, 결과를 확인하고, 규칙이 일정에 따라 실행될지 여부를 제어할 수 있습니다.</block>
   <block id="dbea8da43ac90f4152565d880d18e30e" category="paragraph">규칙 이름은 언제든지 변경할 수 있습니다. 또한 규칙의 설명, 리소스 유형, 일정, 심각도, 조건 논리, 평가 범위 및 해결 지침을 편집할 수 있습니다.</block>
   <block id="8473633d69dc94d27429c2a37902fe75" category="paragraph">규칙 카탈로그나 규칙 세부 정보 카드에서 규칙 이름을 변경할 수 있습니다. 다른 규칙 설정을 편집하려면 규칙 카탈로그에서 시작하십시오.</block>
   <block id="2dc19156fac0f6096a2db17a78fe0da8" category="list-text">규칙 이름을 변경하려면 카탈로그 또는 규칙 세부 정보 카드에서 규칙 이름을 업데이트하십시오.</block>
@@ -6559,9 +6528,7 @@
   <block id="023ad31a6b18fc538747a36ab488e65c" category="list-text">규칙이 초안 모드인 경우, *규칙 유효성 검사*를 선택하여 업데이트된 로직을 테스트하십시오.</block>
   <block id="58b17236d18d0245f7322e360753f322" category="list-text">변경 사항을 유지하려면 *저장*을 클릭하여 현재 규칙을 대체하십시오. 일정을 변경한 경우 업데이트된 일정을 저장하십시오. 일정을 변경하지 않은 경우 일정은 그대로 유지됩니다.</block>
   <block id="a91166998826b450f2fb807ba450dbc4" category="list-text">변경 내용을 취소하려면 *변경 내용 취소*를 클릭하십시오. 규칙이 이전 버전으로 되돌아가고 편집 모드가 종료됩니다.</block>
-  <block id="053ebf33b65f60110cd8e776b413ed79" category="paragraph">규칙을 편집하는 동안에는 해당 규칙이 *편집 중*으로 표시됩니다. 다른 사용자는 현재 예약된 규칙을 계속 볼 수 있으며, 변경 사항을 저장할 때까지 예약된 실행은 정상적으로 계속됩니다.</block>
   <block id="8c5fb02c595607ff2d6a7bffe64be464" category="section-title">규칙 일시 중지</block>
-  <block id="ad91e5fff3b8c62296713afbb3628a85" category="paragraph">규칙을 일시 중지하면 규칙을 삭제하지 않고 평가를 중지할 수 있습니다. 일시 중지된 규칙은 카탈로그에 유지되며 언제든지 다시 시작할 수 있습니다.</block>
   <block id="6128c344ce68ca2256885ace5b47ff93" category="list-text">규칙 카탈로그에서 일시 중지하려는 규칙을 클릭합니다.</block>
   <block id="082d380473aced66fdfe341c99cda5a8" category="list-text">예약된 규칙을 일시 중지하려면 *일시 중지*를 클릭한 다음 확인하세요. 규칙이 예약된 시간에 실행되지 않습니다.</block>
   <block id="45967b1be5307f4c7a1110294cadcd04" category="list-text">일시 중지된 규칙을 다시 시작하려면 *다시 시작*을 클릭한 다음 확인하세요. 규칙이 정기적인 평가를 다시 시작합니다.</block>
@@ -6572,28 +6539,23 @@
   <block id="a611c28af3d155e736c074bd926dc51b" category="list-text">규칙을 영구적으로 삭제하시겠습니까?</block>
   <block id="f36dd1b2731552458a4d8983a8bec074" category="paragraph">해당 규칙이 카탈로그에서 제거됩니다. 모든 평가 기록이 삭제됩니다.</block>
   <block id="ee46de54fef48d3ea00b2c8fc06cb58b" category="section-title">간단한 테스트 실행</block>
-  <block id="bd472ca28321d77d062059272b456804" category="paragraph">다음 예정된 실행을 기다릴 필요 없이 언제든지 빠른 테스트를 실행하여 현재 규정 준수 여부를 확인할 수 있습니다.</block>
   <block id="5edd65680f750fa6f32b6e445f24fd27" category="list-text">규칙 카탈로그에서 평가하려는 규칙을 클릭합니다.</block>
   <block id="ae7b417afa23cb538530e43e4b08cfff" category="list-text">*검증*을 클릭합니다.</block>
   <block id="b4b7ad5dbb1a5d746e0ac8936e3f4798" category="paragraph">이 시스템은 범위 내의 모든 리소스를 규칙 논리에 따라 평가합니다.</block>
   <block id="5cb57852939f164731c4f61fcca33dac" category="list-text">결과를 검토하여 현재 규정 준수 상태를 확인하십시오.</block>
   <block id="2cc894218e78a9699920859cc698e5d7" category="paragraph">테스트는 감사되어 규칙의 평가 이력에 표시됩니다.</block>
   <block id="26a1c27f638f5372654511db0a450638" category="paragraph"><block ref="26a1c27f638f5372654511db0a450638" category="inline-link-macro-rx"></block></block>
-  <block id="9a8fccbd850aa8643a89826b7a8fb208" category="summary">NetApp Console 역할을 할당하고, 자격 증명을 추가하고, 시스템을 검색하여 Google Cloud NetApp Volumes를 시작하십시오.</block>
-  <block id="2999755d1730c0395dc6d69c2e4175da" category="paragraph">NetApp Console 역할을 할당하고, 자격 증명을 추가하고, 시스템을 검색하여 Google Cloud NetApp Volumes를 시작하십시오.</block>
   <block id="aa0b2ca9fbe37ff46d33ea907e58b677" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block> <block ref="4db55a1c8076378b257ee9e0511dd2d4" category="inline-link-macro-rx"></block></block>
   <block id="0f391d5482822722d86585c248878517" category="inline-link-macro">자격 증명 추가</block>
   <block id="6f2763cd3e02476cb119778797369b0f" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> <block ref="2fd3a5be9d6b1b1b584f1ac1aa0e2f8e" category="inline-link-macro-rx"></block></block>
   <block id="77d5ddb0fb660aaf755b6ed1f614b0c5" category="paragraph">NetApp Console에서 Google Cloud NetApp Volumes 자격 증명을 추가합니다.</block>
   <block id="66db479b9f5558108a119367246238d1" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block> <block ref="8b88ff7d74af8bb26ccc5fa950b51632" category="inline-link-macro-rx"></block></block>
-  <block id="3d5dcea171c7a77f7cb0efa8c9a0cd1a" category="paragraph">NetApp Console에서 자격 증명, Google Cloud 프로젝트 및 지원되는 지역을 사용하여 시스템을 검색합니다.</block>
   <block id="c04236280596e42d063458cddb934506" category="sidebar">AI 에이전트</block>
   <block id="737f86fc6a3bb3563670dac4c0b49585" category="sidebar">Workload Factory AIOps</block>
   <block id="ff2cb9e669640d8f287be7fc339c4d78" category="sidebar">AI 에이전트에 대해 알아보기</block>
   <block id="64f2f595f7dd037774e1dbd99cb2ab7b" category="sidebar">AI 에이전트 설정 관리</block>
   <block id="3fba0171e458258e875a2f8013e395b8" category="cell">SQL Server 2025</block>
   <block id="9e5f96378bed43aac0d5d94368775263" category="cell">Windows Server 2025</block>
-  <block id="084b022f1511ba8dda542f70832d22e4" category="paragraph">NAS 볼륨을 31일 동안 사용하지 않으면 비용 절감을 위해 해당 볼륨을 보관하거나 삭제하십시오.</block>
   <block id="6d4d9f3d79904b627f6aca8246717bca" category="list-text">*캐시 볼륨*: 캐시 볼륨이 포함된 소스 스토리지 VM은 전환이 지원되지 않습니다. 마이그레이션 실패를 방지하려면 전환 전에 ONTAP FlexCache 관계를 제거하십시오.</block>
   <block id="179ab629584266b78c7a691ade72de63" category="admonition">계정 관리자가 AI 기능을 비활성화한 경우 새 규칙을 만들거나 기존 규칙을 수정할 수 없습니다. 이미 예약된 규칙은 계속 실행됩니다. <block ref="646cadbb9cfc9d23560c447c51098225" category="inline-link-macro-rx"></block>.</block>
   <block id="22941004ec8c49f5d8a764461a973801" category="list-text">AWS 환경에 대한 읽기 전용 액세스 권한입니다. 사용자 지정 규칙은 보안 경계로 읽기 전용 권한을 요구합니다. <block ref="8e1e3c879b9dae9bf3456eb51959b906" category="inline-link-macro-rx"></block>.</block>
@@ -6603,7 +6565,6 @@
   <block id="fdb1959aef23285e43fe2cdcd4f28fee" category="paragraph">Workload Factory에서 AI 기능에 대한 액세스를 제어합니다. AI 기능을 비활성화하거나 NetApp 또는 조직에서 관리하는 AWS Bedrock을 사용할 수 있습니다.</block>
   <block id="6f5403c75b81b8b52cd43cae97fcf772" category="list-text">고객 관리형 Bedrock</block>
   <block id="c18ad30e2ef4050c256483f9a51ad2de" category="list-text">자체 AWS Bedrock 구성을 사용하십시오.</block>
-  <block id="edf60b9bc6b08bdb2aa52c67c9ff0924" category="list-text">최상의 결과를 얻으려면 NetApp은 Amazon Bedrock 구성에 Anthropic Claude Sonnet 4.5 또는 4.6을 사용할 것을 권장합니다.</block>
   <block id="4580e55cbed2076f7b001c4793810627" category="list-text">고객 관리형 Bedrock을 사용하는 경우 Workload Factory IAM 역할에 연결된 자격 증명에 대한 AWS 정책을 업데이트하십시오.</block>
   <block id="42f8e0cc53973b95fb8c5ab1b1940d45" category="admonition">Workload Factory IAM 역할에 연결된 자격 증명에 필요한 권한을 AWS 정책에 추가합니다.</block>
   <block id="d8180f5e900b1f6f9e24a34bcc5df784" category="list-text">메뉴에서 *관리* &gt; *설정* &gt; *AI 툴*을 선택합니다.</block>
@@ -6792,11 +6753,8 @@
   <block id="060a56ccfbd9aaaf478d6c32ef40a68c" category="paragraph">FlexGroup 볼륨 용량 균형을 확인하려면 현재 구성 요소 레이아웃을 평가해야 합니다. 볼륨 용량을 재조정할 때 NetApp Workload Factory는 모든 HA 쌍에 데이터를 고르게 분산하기 위해 짝수 개의 구성 요소로 구성된 새로운 구성 요소 레이아웃을 설계합니다. 서비스가 재조정 계획을 실행하면 읽기 및 쓰기 작업 속도가 향상됩니다.</block>
   <block id="574713587eaf140dc0962f46a1bb8717" category="list-text">재균형을 조정하는 볼륨의 기존 스냅샷은 부분 스냅샷이 되어 볼륨 데이터를 복원하는 데 사용할 수 없지만, 재균형 조정 후 생성된 새 스냅샷은 볼륨 데이터를 복원하는 데 사용할 수 있습니다.</block>
   <block id="7629ffb115c5fb010968b91584235adb" category="paragraph">FSx for ONTAP 파일 시스템의 한 노드 내에서 FlexVol 볼륨은 다른 FlexVol 볼륨과 균형을 맞출 수 있습니다. 파일 시스템에 노드당 두 개 이상의 FlexVol 볼륨이 있고 단일 FlexVol 볼륨이 선택된 경우, 해당 FlexVol 볼륨은 모든 FlexVols의 컨텍스트에서 균형이 맞춰지지만 선택된 볼륨만 이동할 수 있습니다.</block>
-  <block id="289d7f526b2620360ec3a8225eff44c1" category="summary">NetApp Workload Factory에서 FSx for ONTAP 볼륨의 볼륨 워크로드를 변경하고, 볼륨 태그를 편집하고, 스토리지 효율성을 업데이트하고, 변경 불가능한 파일 설정을 관리할 수 있습니다.</block>
-  <block id="2c2e0e41bc65a4d0ede842474cb0f079" category="paragraph">NetApp Workload Factory에서 조직의 요구 사항에 맞게 FSx for ONTAP 볼륨 설정을 사용자 지정합니다. 볼륨 워크로드 및 태그를 설정하여 리소스를 분류하고, 스토리지 효율성 설정을 업데이트하여 공간 및 비용 절감을 최적화하며, 변경 불가능한 파일 설정을 관리하여 데이터 보존을 제어하고 무단 변경으로부터 보호할 수 있습니다.</block>
   <block id="ba6f9ccf967e3f23548f30ca0ff52a0e" category="paragraph"><block ref="c2ed7675c4babbb461c62976097c066d" category="inline-link-macro-rx"></block> 중에만 변경 불가능한 파일을 활성화할 수 있습니다.</block>
   <block id="8e3414aa969732768a412e56c4c391ae" category="list-text">*미지정*: 기본 최소 기간은 0년이고 기본 최대 기간은 30년입니다.</block>
-  <block id="67c59fac0ecc7a902fc194915c0bf14a" category="list-text">*볼륨 추가 모드*: 이 기능을 활성화 또는 비활성화합니다. 볼륨 추가 모드를 활성화하면 WORM 파일에 새 콘텐츠를 추가할 수 있습니다.</block>
   <block id="9e1079689569db62524b04b9ccafce93" category="summary">AWS 성능 설명서 링크를 포함하여 NetApp Workload Factory의 FSx for ONTAP 파일 시스템에 대한 성능 참조 정보를 검토하십시오.</block>
   <block id="69530f7b3bdbd4ad588c0c148d8e48b7" category="paragraph">FSx for ONTAP 파일 시스템의 성능을 이해하려면 <block ref="a572b0e55a3a15b7b3460602e8714ba1" category="inline-link-macro-rx"></block> 설명서를 검토하십시오.</block>
   <block id="ebeea727f6d2829701bdab0749b8b789" category="summary">Workload Factory에서 FSx for ONTAP 파일 시스템에 대해 자동 SSD IOPS 프로비저닝을 활성화하거나 사용자 프로비저닝 IOPS 값을 설정하십시오.</block>
@@ -6950,20 +6908,10 @@
   <block id="abff96b75117f320254f372b6518244b" category="paragraph">대시보드에 업데이트된 지표가 표시됩니다.</block>
   <block id="6347309ad07af7266241819bb2af76d1" category="list-text">*호스트를 페일오버 노드에 연결*</block>
   <block id="e89cb70f69260bd0359dad1d58cb94de" category="paragraph">Workload Factory는 장애 조치 중 연결을 유지하고 중단을 방지하기 위해 호스트를 장애 조치 노드에 연결하는 것을 권장합니다.</block>
-  <block id="d8f7d6931c10571f6b09ab824fb1eb68" category="list-text">*SAP HANA 스냅샷 정책*</block>
-  <block id="5430bb473a033ac7ca3cf168ada8eef0" category="paragraph">활성 데이터베이스 데이터의 스토리지 비용을 절감하고 성능을 향상시키려면 SAP HANA 볼륨의 스냅샷 정책을 "없음"으로 설정하십시오.</block>
-  <block id="bed53786c7f97a0d4610c92e2155c179" category="list-text">*MySQL 스냅샷 정책*</block>
-  <block id="2cfa406a51ef73bbf2e8700e3f414fba" category="paragraph">활성 데이터베이스 데이터의 스토리지 비용을 절감하고 성능을 향상시키려면 MySQL 볼륨의 스냅샷 정책을 "None"으로 설정하십시오.</block>
-  <block id="277b9300260dd55ca64290333450ba59" category="list-text">*PostgreSQL 스냅샷 정책*</block>
-  <block id="2a902e0c93222642481e7829b61f6885" category="paragraph">스토리지 비용을 절감하고 활성 데이터베이스 데이터의 성능을 향상시키려면 PostgreSQL 볼륨의 스냅샷 정책을 "없음"으로 설정하십시오.</block>
   <block id="f6713ad974e1c45e6ae6f336e05e1acb" category="list-text">*ARP/AI 다중 기기 감지 격차*</block>
   <block id="99585e92af9e1ad2380aa522d6753d7a" category="paragraph">ARP/AI는 볼륨에 블록 장치가 하나만 연결되어 있을 때 완벽한 보호 기능을 제공합니다. 볼륨에 블록 장치가 여러 개 연결되어 있는 경우, Workload Factory는 각 볼륨에 블록 장치가 하나만 연결되도록 블록 장치를 새 볼륨으로 이동합니다.</block>
-  <block id="94252ec3a780f58314c91e97ef4e34dd" category="list-text">*Kubernetes iSCSI 백엔드를 위한 양방향 CHAP*</block>
-  <block id="33abb23bb89c7fd6e6403f57410fd19d" category="paragraph">Trident iSCSI 백엔드에 양방향 CHAP 인증을 사용하여 iSCSI 이니시에이터와 타겟 간의 상호 인증을 보장하십시오. 이를 통해 권한이 없는 호스트가 스토리지 VM에 대한 iSCSI 세션을 설정하는 것을 방지할 수 있습니다.</block>
   <block id="6afaedca049edca8b26b3afcc63112c5" category="list-text">*애플리케이션 스토리지 VM에서 비활성화<block ref="d51321f13693d09d4a9cbb2758b42d12" prefix=" " category="inline-code"></block>*</block>
   <block id="bfd8d5ee3b60e71cb8f894bb8d7d7f01" category="paragraph">클라이언트가 액세스할 수 없는 내보내기 목록을 볼 수 없도록 애플리케이션 스토리지 VM에서 <block ref="d51321f13693d09d4a9cbb2758b42d12" prefix=" " category="inline-code"></block>을(를) 비활성화하십시오.</block>
-  <block id="17a183ee5c2a455937989091c69ca48d" category="list-text">*전용 쿠버네티스 스토리지 VM*</block>
-  <block id="aeb9ac6a931deb0972004e13a0b50cbd" category="paragraph">Kubernetes 워크로드에는 전용 스토리지 VM을 사용하십시오. Kubernetes 스토리지를 분리하면 관리가 쉬워지고 정책 설정이 간소화되며 스토리지 설정의 일관성을 유지하는 데 도움이 됩니다.</block>
   <block id="dd54a6cc471e0bb15a8807c9b04d608a" category="list-text">*igroup OS를 호스트에 맞게 설정하십시오*</block>
   <block id="9b4b32350b17fe80d09c863ee9493bc1" category="paragraph">I/O 또는 성능 문제를 방지하려면 이니시에이터 그룹(igroup)의 운영 체제를 호스트의 운영 체제와 일치시켜야 합니다.</block>
   <block id="e2521a2a2f696d450620b08167cf1c24" category="list-text">*클론 정리*</block>
@@ -7112,4 +7060,168 @@
   <block id="0665cdd8950328e06e0db9b1e16938d3" category="inline-link-macro">EVS의 예상 절감액 계산</block>
   <block id="536315c4cd9e40b477f48fcc8b1863a7" category="paragraph"><block ref="536315c4cd9e40b477f48fcc8b1863a7" category="inline-link-macro-rx"></block></block>
   <block id="d708ba996885d5ea1c1b9727bc557415" category="paragraph"><block ref="d708ba996885d5ea1c1b9727bc557415" category="inline-link-macro-rx"></block></block>
+  <block id="e84199af3f0a22cf508c7275319c9d81" category="section-title">여러 FSx for ONTAP 파일 시스템을 링크에 연결</block>
+  <block id="9618a351b6032a7e1eee8e331d0dc5d5" category="paragraph">이제 각 파일 시스템에 대해 연결을 반복할 필요 없이 하나의 워크플로에서 여러 FSx for ONTAP 파일 시스템을 새 링크 또는 기존 링크에 연결할 수 있습니다. 각 파일 시스템에 대해 ONTAP 자격 증명을 입력하거나 여러 파일 시스템에 동일한 자격 증명을 적용하여 링크를 인증할 수 있습니다.</block>
+  <block id="e726e73c171e193dfab137a6f5ae9729" category="paragraph"><block ref="e726e73c171e193dfab137a6f5ae9729" category="inline-link-macro-rx"></block></block>
+  <block id="3ccacb3236a6f36f11b2ec0009544b17" category="section-title">스토리지 VM 네임 서비스에 대한 새로운 권장 사항</block>
+  <block id="fbdd6100f23f5a660b5abe28fcb2b09f" category="paragraph">Workload Factory는 이제 잘 설계된 아키텍처 분석에서 스토리지 VM 이름 서비스에 대해 다음과 같은 권장 사항을 포함합니다:</block>
+  <block id="d64be06adb6d10ab66b9f6b94ca50fcf" category="paragraph">*DNS 및 LDAP 서버 이중화*: DNS를 사용하는 스토리지 VM에는 최소 2개의 DNS 서버를, LDAP를 사용하는 스토리지 VM에는 최소 2개의 LDAP 서버를 권장합니다. 단일 서버 장애로 인해 이름 확인, 도메인 인증 또는 NFS 액세스가 차단될 수 있습니다.</block>
+  <block id="7f937176bc96624307a21211c6e363b9" category="section-title">볼륨 탐색기 개선 사항</block>
+  <block id="82f9746d20f9c112b999254d96f68c35" category="section-title">새 볼륨 탐색기 테이블 열</block>
+  <block id="429fbe2106af89a7f2c8096eed7d6005" category="paragraph">볼륨 탐색기 테이블에 다음과 같은 새 열이 추가되었습니다.</block>
+  <block id="4bfa3a7e5aa20511dfdbd772b20d7cad" category="list-text">*논리적 사용 크기*: 스토리지 효율성 절감 전, 클라이언트가 사용 중인 것으로 인식하는 공간을 보여줍니다. 이 열은 기본적으로 표시됩니다.</block>
+  <block id="1ebe3707797c8e132ba981865e779a06" category="list-text">*접합 경로*: 볼륨의 접합 경로를 보여줍니다.</block>
+  <block id="2313bb4965c4cdefc333eae5dc9f873b" category="section-title">마운트 지점 관리</block>
+  <block id="c8974a5aa184bb4bdb929cece2bd9485" category="paragraph">이제 Volumes explorer에서 직접 스토리지 VM 네임스페이스의 볼륨 마운트 위치를 관리할 수 있습니다. 볼륨의 *Advanced* 메뉴에서 *Manage mount points*를 선택하여 스토리지 VM 네임스페이스를 트리로 확인한 다음, 볼륨을 마운트, 마운트 해제하거나 접합 경로를 변경할 수 있습니다. Workload Factory는 볼륨을 마운트 해제하기 전에 종속성을 확인합니다. 다른 볼륨이 하위에 마운트된 볼륨은 마운트 해제할 수 없으며, 볼륨에 SMB 공유가 있는 경우 경고가 표시됩니다.</block>
+  <block id="fc67722d0e110f79ff44ed37368e589c" category="section-title">새 볼륨에 대한 중첩된 접합 경로</block>
+  <block id="69fc90af1c9281568bdf45e9799d57d6" category="paragraph">볼륨을 생성할 때 이제 *고급 구성* 섹션에서 <block ref="6ec7d50bc22104cd5628a14f3ea325a4" prefix=" " category="inline-code"></block> 등과 같은 중첩 정션 경로를 입력할 수 있습니다.</block>
+  <block id="7fbf47e0030156e11689a191784df599" category="inline-link-macro">볼륨을 만드는 방법을 알아보세요</block>
+  <block id="456a99e04a7966867f92671f26d5cae0" category="paragraph"><block ref="456a99e04a7966867f92671f26d5cae0" category="inline-link-macro-rx"></block></block>
+  <block id="5faee5c8e33b5f0b156646e83f976d83" category="section-title">잘 설계된 구성을 사용자 지정 규칙으로 맞춤 설정하십시오.</block>
+  <block id="995825c99ed4c299f1660557f6451c42" category="paragraph">원래의 모범 사례를 그대로 유지하면서 자체 임계값이나 범위를 적용할 수 있도록 잘 설계된 구성에서 사용자 지정 규칙을 시작할 수 있습니다. Workload Factory는 해당 구성을 기반으로 편집 가능한 프롬프트와 함께 사용자 지정 규칙을 엽니다. 규칙은 초안으로 시작되며, 설명에는 어떤 구성을 기반으로 하는지 명시됩니다.</block>
+  <block id="257f9926a8593f0cf9caa117626fcd6f" category="inline-link-macro">잘 설계된 구성을 사용자 지정하는 방법을 알아보십시오</block>
+  <block id="0a6fec7ae9e3a960c14178276b4396d1" category="paragraph"><block ref="0a6fec7ae9e3a960c14178276b4396d1" category="inline-link-macro-rx"></block></block>
+  <block id="4fa9c0bce2f1b45a04656d29fbfbb564" category="section-title">예약된 사용자 지정 규칙 실행에 대한 알림 수신</block>
+  <block id="2235dc711ef4c2f3e5167506ffcef41c" category="paragraph">Workload Factory에 로그인하지 않고도 결과를 확인하려면 예약된 사용자 지정 규칙에 대한 알림을 켜십시오. 예약된 실행 후 매번 알림을 받거나 실행이 실패하거나 부분적으로 성공했을 때만 알림을 받을 수 있습니다. 알림은 이미 설정한 채널을 통해 전송됩니다. 수동 테스트는 알림을 보내지 않습니다.</block>
+  <block id="a57798fee8a8f5fabef775d76f9c1531" category="inline-link-macro">예약된 사용자 지정 규칙에 대한 알림을 받는 방법을 알아보세요</block>
+  <block id="1aefdba9453f7e3a411594f57b9b7cef" category="paragraph"><block ref="1aefdba9453f7e3a411594f57b9b7cef" category="inline-link-macro-rx"></block></block>
+  <block id="1d5dc0231f3cc52e6923384e6e4e293e" category="paragraph">이러한 개선 사항은 Workload Factory의 사용자 지정 대시보드 및 기타 관리 작업에 적용됩니다.</block>
+  <block id="81a9f96e5c919c4cddd5e8baf33bc31f" category="section-title">사용자 지정 대시보드 제목 및 설명 편집</block>
+  <block id="e2c2437b93fb3b379ae799b9c5ec87b7" category="paragraph">사용자 지정 대시보드의 제목과 설명을 대시보드 카탈로그 또는 대시보드 보기에서 편집하여 대시보드 변경 시에도 정확하게 유지할 수 있습니다. 두 필드 모두 필수 항목이며, 두 개의 대시보드가 동일한 제목을 가질 수 있습니다.</block>
+  <block id="d030448981400ac2939566a8b11f10ec" category="inline-link-macro">사용자 지정 대시보드를 관리하는 방법을 알아보세요</block>
+  <block id="db4eac5f22ce7e5cbfc31bd6ca4ed7e8" category="paragraph"><block ref="db4eac5f22ce7e5cbfc31bd6ca4ed7e8" category="inline-link-macro-rx"></block></block>
+  <block id="dda69a53945d5e78eb0be6205ad77948" category="paragraph">이러한 개선 사항에는 추적된 볼륨에 대한 자동 AI 분석, AI 분석에서 더욱 명확한 근본 원인 설명, 그리고 지연 시간 분석 결과의 보존 기간이 포함됩니다.</block>
+  <block id="d27242d4c09d8c87514da12ce13686cf" category="section-title">자동 AI 분석을 위한 볼륨 추적</block>
+  <block id="68eb2bcf977ad1777848c2763968bf76" category="paragraph">지연 문제가 감지되면 볼륨을 자동 AI 분석 대상으로 지정할 수 있습니다. 분석 결과는 72시간 동안 저장되며 알림 이메일에 포함되므로 직접 분석을 실행하지 않고도 원인을 확인할 수 있습니다.</block>
+  <block id="1e2beb43d53ce6e7e78ce598ad680f34" category="inline-link-macro">지연 문제 분석에 대해 알아보십시오</block>
+  <block id="7ab17ff19aa466bc8531cc7568dea5a6" category="paragraph"><block ref="13291cb64cb4778475d22fb041bce2e0" category="inline-link-macro-rx"></block>.</block>
+  <block id="7c957c99db335692d391818317e98469" category="section-title">AI 분석의 근본 원인에 대한 더 명확한 설명</block>
+  <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">AI 분석을 활용하여 지연 현상의 원인을 더 명확하게 파악하십시오. 이 분석은 FlexCache, 용량 풀, 파일 시스템 관련 문제뿐만 아니라 처리량 및 IOPS 제한, 높은 SSD 사용량, 쓰기 포화 상태, 동일한 리소스를 사용하는 다른 볼륨과 관련된 문제도 점검합니다.</block>
+  <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">지연 시간 분석 결과는 72시간 동안 보관됩니다</block>
+  <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">이제 지연 시간 분석 결과를 인터페이스에서 24시간이 아닌 72시간 동안 확인할 수 있으므로 볼륨에 대한 이전 분석 결과를 검토할 수 있습니다.</block>
+  <block id="8c93aeeae4ab46e42ef19364a7dbaa6c" category="paragraph">이러한 개선 사항에는 스토리지 풀 삭제, 시스템에서 스토리지 풀 인벤토리 열기, 여러 지역에 걸쳐 시스템 추가, 오른쪽 패널에서 시스템 관리 등이 포함됩니다.</block>
+  <block id="69e1bc44aa452878b78f550b1157f17f" category="section-title">스토리지 풀 삭제</block>
+  <block id="8f7df204e470ff814e16ada222cfd4fa" category="paragraph">볼륨이 없고 상태가 준비됨 또는 오류인 Google Cloud NetApp Volumes 스토리지 풀을 삭제할 수 있습니다. 삭제는 되돌릴 수 없습니다. 삭제에 실패하면 풀은 인벤토리에 남아 있고 오류는 Tracker에 기록됩니다.</block>
+  <block id="cf1fecfd25a257b4ef20c0ed95f07e3c" category="inline-link-macro">스토리지 풀을 삭제하는 방법을 알아보십시오.</block>
+  <block id="9398f8b40217b965231fdcd4332786c7" category="paragraph"><block ref="9398f8b40217b965231fdcd4332786c7" category="inline-link-macro-rx"></block></block>
+  <block id="f414c370e39e4064ccb2c0276e677ef1" category="section-title">시스템에서 스토리지 풀 인벤토리를 엽니다.</block>
+  <block id="fb042f4fef17c0635a4ffba674613c27" category="paragraph">Google Cloud NetApp Volumes 시스템에서 *시스템 입력*을 클릭하면 Workload Factory에서 스토리지 풀 인벤토리가 열리고 해당 시스템의 프로젝트, 자격 증명 및 지역이 이미 선택됩니다. 모든 지역을 포함하는 시스템의 경우 모든 지역이 선택된 상태로 열립니다.</block>
+  <block id="4462344106e22700fb8a40d1f2d42478" category="inline-link-macro">스토리지 풀을 보는 방법을 알아보세요</block>
+  <block id="87d8c8b6b1b6d61f129dd9175c8964a9" category="paragraph"><block ref="87d8c8b6b1b6d61f129dd9175c8964a9" category="inline-link-macro-rx"></block></block>
+  <block id="9dc46a144f1a0e6482d6121e2e30f08d" category="section-title">모든 지역에 걸쳐 시스템을 추가하십시오</block>
+  <block id="faa635f68227860e333316c339d2a5c6" category="paragraph">Google Cloud NetApp Volumes 시스템을 추가할 때 리전은 선택 사항이며 기본값은 모든 리전입니다. Workload Factory는 선택한 자격 증명에 대해 모든 리전에서 스토리지 풀을 검색합니다. 선택한 리전은 시스템이 캔버스에 표시하는 내용과 Compliance 및 DRaaS가 사용하는 내용을 설정합니다. 검색을 제한하지는 않습니다.</block>
+  <block id="0dd4224dfebbf9a0e09ca374f38a0ee8" category="inline-link-macro">시스템을 추가하는 방법을 알아보십시오</block>
+  <block id="8192d65972817c5c908ef9d3d21cee6f" category="paragraph"><block ref="8192d65972817c5c908ef9d3d21cee6f" category="inline-link-macro-rx"></block></block>
+  <block id="31e995fabcf8533b601702a3403d2a1c" category="section-title">오른쪽 패널에서 시스템 관리</block>
+  <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">Google Cloud NetApp Volumes 시스템의 오른쪽 패널을 사용하면 볼륨을 보고 NetApp Console에서 시스템에 들어갈 수 있습니다.</block>
+  <block id="4a9f7350b8d8500b00182c8cc25bdd54" category="paragraph">Workload Factory에는 Ask Me, AI 에이전트, 사용자 지정 대시보드, 사용자 지정 규칙, EMS, 데이터베이스 로그 및 지연 시간 분석기 등 사용자 경험을 향상시키는 여러 AI 기반 기능이 포함되어 있습니다.</block>
+  <block id="6347580b91437dcd5e409f814f3c41b2" category="list-text">최상의 결과를 얻으려면 NetApp은 Amazon Bedrock 구성에 최신 Anthropic Claude Sonnet 모델을 사용할 것을 권장합니다.</block>
+  <block id="d9b0d76580a14f1511949cb896fee3b9" category="list-text">모든 AI 기능을 비활성화합니다. 사용자는 더 이상 Ask Me, AI Agent, 분석기, 사용자 지정 대시보드, 사용자 지정 규칙 또는 기타 AI 기반 툴을 사용할 수 없습니다.</block>
+  <block id="fbf7c59bcc60e696e716c2a2edf9aa79" category="list-text">*기본*: 자동 분석 결과를 보여줍니다. 파일 시스템에 연결된 경우 구성 요소별 분석 결과를 표시하고 지연을 유발하는 구성 요소를 보여줍니다. 연결이 없는 경우 연결을 추가하라는 메시지가 표시됩니다. 데이터 보호(DP) 볼륨의 경우 구성 요소별 분석은 제공되지 않습니다.</block>
+  <block id="c6c30df2997883eea8c8f301f7a599ac" category="list-text">FlexCache, 용량 풀, 파일 시스템 원인, 처리량 및 IOPS 제한, 높은 SSD 사용량, 쓰기 포화 상태, 동일한 리소스를 사용하는 다른 볼륨 등을 확인하는 잠재적인 근본 원인 설명입니다.</block>
+  <block id="f28679041ebdc639726306886c3536d4" category="section-title">자동 분석을 위한 볼륨 추적</block>
+  <block id="5cc00eaaa4ee3f52f70cedfb04df2a66" category="paragraph">추적된 볼륨은 지연 이벤트가 감지되면 자동으로 AI 분석이 수행되므로 분석을 시작하지 않고도 원인을 검토할 수 있습니다.</block>
+  <block id="be8385142d03432caa2702e8fa2ff77d" category="list-text">볼륨을 추적하려면 하나 이상의 볼륨을 선택하고 추적 대상으로 표시하십시오. 추적을 중지하려면 선택을 해제하십시오.</block>
+  <block id="2d589364448aa47e5d0c3915699388c3" category="list-text">추적된 볼륨은 AI 분석 지표 옆에 추적 지표를 표시합니다. 테이블을 필터링하여 추적된 볼륨만 표시할 수 있습니다.</block>
+  <block id="65263ccaebb6988b3467ecddae578d0d" category="list-text">분석 결과는 수동 분석을 포함하여 72시간 동안 보관됩니다. 자동 분석 결과는 타임스탬프와 함께 오른쪽 패널의 *AI 분석* 섹션과 상세 분석 페이지에 표시됩니다.</block>
+  <block id="6729823054470da17caf1edccc7bd348" category="list-text">자동 분석은 새로운 지연 이벤트가 발생하거나 마지막 분석 후 24시간이 경과했을 때만 다시 실행됩니다.</block>
+  <block id="0ce9ecf0ee56adb4193e9b9818ce529c" category="list-text">수동으로 분석을 실행하면 현재 결과를 대체합니다.</block>
+  <block id="9d421cf9cf97c7b1555ec3673f553a82" category="list-text">추적 대상 볼륨은 30일 후 자동으로 선택 해제됩니다.</block>
+  <block id="c555be87e5b227321ac7fe2dedfa27aa" category="list-text">알림 이메일에는 자동 분석 결과가 포함되어 있습니다.</block>
+  <block id="024fa8efda81fb5efac8ac629e905d49" category="paragraph">또한 일반 언어로 사용자 지정 규칙을 만들어 조직 표준 및 NetApp 모범 사례에 따라 환경의 유효성을 검사할 수 있습니다. 지원되는 잘 설계된 구성에서 규칙을 시작하거나 자체 프롬프트를 작성할 수 있습니다. 모의 실행으로 규칙을 테스트한 다음 환경 전체에서 실행되도록 예약할 수 있습니다. <block ref="02fcf2ffb8ce0690b17b03c9491ef999" category="inline-link-macro-rx"></block>.</block>
+  <block id="d53c6928d91e05727a68237a23178943" category="list-text">*데이터베이스 스냅샷 정책*</block>
+  <block id="258c750e44ac929e2d433849160bcaa4" category="paragraph">활성 데이터베이스 데이터의 스토리지 비용을 절감하고 성능을 향상시키려면 SAP HANA, MySQL 및 PostgreSQL 볼륨에 대한 스냅샷 정책을 "없음"으로 설정하십시오.</block>
+  <block id="6eff047f2b112eb2738cd183d41bd8cb" category="paragraph">콜드 데이터 티어링을 활성화하여 SSD 스토리지 티어 사용률을 줄이십시오. 일반 데이터 스토리지를 중심으로 모든 볼륨에 티어링 정책을 적용하십시오. SAP HANA 기본 볼륨 이외의 데이터베이스 볼륨의 경우, 적절한 경우 콜드 데이터 티어링을 활성화하십시오. FSx for ONTAP은 콜드 데이터를 지속적으로 스캔하여 중단 없이 용량 풀 티어로 이동합니다.</block>
+  <block id="e3cbbd9e3a19a7a63306cf078173c55e" category="paragraph">NAS 볼륨이 31일 동안 사용되지 않으면 데이터를 용량 풀 계층으로 아카이빙하거나 사용하지 않는 NAS 볼륨을 삭제하여 비용을 절감하십시오.</block>
+  <block id="acbf2aa964e3e50f3723295891ba8528" category="paragraph">Workload Factory에서 FSx for ONTAP 리소스를 확인하는 사용자 지정 규칙을 생성하십시오. 규칙을 일반 언어로 설명하면 Workload Factory에서 요청을 검증된 규칙으로 변환합니다.</block>
+  <block id="3b428fb12c8fcf790f776e900ea4e763" category="paragraph">리소스에서 실행되기 전에 규칙을 검토할 수 있도록 원하는 검사 내용을 설명하십시오.</block>
+  <block id="72293eecdb4ed34791f93e4595a99b82" category="list-text">메뉴 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 워크로드 &gt; 잘 설계된 아키텍처 &gt; 사용자 지정 규칙을 선택합니다.</block>
+  <block id="281068ca5fe3f31e0714c68d7ab15edf" category="paragraph">사용자 지정 규칙을 열면 사용자 지정 규칙을 작성하는 데 도움이 되는 샘플 프롬프트가 표시됩니다. *프롬프트 복사*를 선택하여 샘플 프롬프트를 AI 대화 텍스트 상자에 복사할 수 있습니다.</block>
+  <block id="0109f2f11bde34f5f95d6375af5b565d" category="paragraph">잘 설계된 구성에서 사용자 지정 규칙을 연 경우 프롬프트가 이미 채워져 있으며 제출되지 않은 상태입니다. 계속하기 전에 프롬프트를 편집하십시오.</block>
+  <block id="3d56eda2da1dcba2001b730ff7b47463" category="paragraph">페이지에는 다음 내용이 표시됩니다:</block>
+  <block id="89ed58bdee6f83ea45c59b698295bd76" category="paragraph">사용자 지정 규칙이 생성되어 규칙 카탈로그에 나열됩니다. 일정을 설정하면 지정된 빈도로 FSx for ONTAP 리소스를 확인합니다. 잘 설계된 구성에서 시작한 경우, 규칙 설명에 규칙이 해당 구성을 기반으로 한다고 명시됩니다. 원래 구성은 변경되거나 삭제되지 않습니다. 나중에 규칙을 편집하는 경우, 업데이트된 버전을 저장하기 전에 시스템에서 채팅, 검토, 승인, 유효성 검사 등 동일한 단계를 안내합니다.</block>
+  <block id="6548d80fe8acb07c5119f468a30cd2b1" category="section-title">사용자 지정 규칙으로 구성을 사용자 지정합니다</block>
+  <block id="65ffa589e19def1b77341b26414218b3" category="paragraph">아키텍처 점검을 조직의 표준에 맞춰 원래 권장 사항을 계속 사용할 수 있도록 하십시오.</block>
+  <block id="06662f11a4d517ed4c43dff59de4377f" category="paragraph">*규칙으로 사용자 지정* 옵션을 사용할 수 있는 경우 해당 구성에서 사용자 지정 규칙을 생성할 수 있습니다. 프롬프트는 구성에서 미리 채워지며 사용자가 전송할 때까지 제출되지 않습니다.</block>
+  <block id="397312d35d189b1ca8dd9c5e781db1d7" category="list-text">조정하려는 구성을 선택하십시오.</block>
+  <block id="77cdd33e121f416984cfff47fa017003" category="list-text">*규칙으로 사용자 지정* 옵션이 있으면 선택합니다.</block>
+  <block id="ce41b5656479e047228c34d4c08a6491" category="paragraph">사용자 지정 규칙은 구성에 기반한 프롬프트와 함께 열립니다. 프롬프트는 제출되지 않습니다. 다른 리소스, 임계값 또는 검사를 사용하려면 프롬프트를 편집하십시오.</block>
+  <block id="a0fcf6704fe8fb215938bb9bc5569f71" category="list-text">프롬프트를 검토하고, 규칙을 검증하고, 저장하거나 예약하는 단계를 완료하십시오. 규칙은 예약하기 전까지 초안 상태로 유지됩니다.</block>
+  <block id="385442535e80145b437f6d2ceb94114a" category="paragraph"><block ref="385442535e80145b437f6d2ceb94114a" category="inline-link-macro-rx"></block></block>
+  <block id="cdd8029c485f2576c1ad77aef7b775ac" category="paragraph">원래 구성은 잘 설계된 대시보드에 유지되며 삭제되지 않습니다. 규칙 설명은 규칙이 이 구성을 기반으로 한다는 것을 설명합니다. 사용자 지정 규칙은 사용자의 환경만 읽습니다. 권장 사항을 적용하려면 대시보드에서 구성을 업데이트하십시오.</block>
+  <block id="be755af1154fd568af3ecda71d9f19cd" category="paragraph">사용자 지정 규칙을 사용하면 일반적인 언어로 검사를 생성할 수 있습니다. 이러한 규칙은 모든 리소스에 대해 검사됩니다. 사용자 지정 규칙은 기본 규칙에서 다루지 못할 수 있는 조직의 표준, 위험 한도 및 운영 요구 사항을 적용하는 데 도움이 됩니다. 지원되는 잘 설계된 구성에서 사용자 지정 규칙을 시작할 수 있습니다. 원래 구성은 그대로 유지되며, 새 규칙은 예약할 때까지 초안으로 시작됩니다. 예약된 규칙이 완료되면 알림을 받을 수 있습니다. <block ref="f571cd95e32f7c421382198bc0dd0eae" category="inline-link-macro-rx"></block></block>
+  <block id="10c0ca1430e4a23a3776a347bb89c301" category="list-text">잘 설계된 구성에서 생성된 사용자 지정 규칙은 해당 구성을 변경하거나 무시하지 않습니다.</block>
+  <block id="f0f0722cab25b84bbc45bdfb9ac3e3f9" category="paragraph">규칙 카탈로그는 모든 사용자 지정 규칙을 관리할 수 있는 단일 공간입니다. 규칙 세부 정보를 검토하고, 규칙을 편집하고, 결과를 확인하고, 예약 실행에 대한 알림을 켜고, 규칙의 예약 실행 여부를 제어할 수 있습니다.</block>
+  <block id="dc0328108097de375d63033fb6ad9299" category="paragraph">규칙 카탈로그에는 사용자가 생성한 모든 규칙, 규칙의 상태, 일정, 최신 결과 및 알림 설정 여부가 표시됩니다.</block>
+  <block id="5ccce28fe65cf17b314491d667074b11" category="list-text">메뉴 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 *잘 설계된 아키텍처* &gt; *사용자 지정 규칙*을 선택합니다.</block>
+  <block id="a7f39d6a61d28a05a69517eea5d21afa" category="section-title">예약된 사용자 지정 규칙에 대한 알림 수신</block>
+  <block id="8890f52a94249930a08e1261acbcdcd9" category="paragraph">예약된 사용자 지정 규칙이 완료되면 알림을 받아 로그인 없이 결과를 확인할 수 있습니다.</block>
+  <block id="e219f1f5b3109521d68cf6df03bd46a7" category="paragraph">알림은 기본적으로 꺼져 있으며 각 규칙에 대해 켜야 합니다. 각 예약된 실행 후 Workload Factory는 계정에 이미 설정된 채널을 사용하여 하나의 알림을 보냅니다. 계정의 모든 사용자는 알림을 켜거나 끌 수 있습니다. 수동 테스트는 알림을 보내지 않습니다.</block>
+  <block id="279d9f1187f318e1ad59faa5af465a27" category="paragraph">해당 규칙이 예약된 시간에 실행될 수 있는지, 그리고 계정에서 알림을 보낼 수 있는지 확인하십시오.</block>
+  <block id="57ec21795cfab00ff87c73b22767762b" category="list-text">이 설정은 규칙이 예약된 경우에만 변경할 수 있습니다.</block>
+  <block id="3c02a9446ece23038345c900f0bc775a" category="inline-link-macro">Workload Factory에서 알림 구성</block>
+  <block id="aba7d6e728a37bdce74d692d5d6df340" category="list-text">Workload Factory 알림 서비스가 활성화되었습니다. <block ref="9268d07bd0991b2d1d3e66266d6d2bc8" category="inline-link-macro-rx"></block>.</block>
+  <block id="700b5359baa639c4c843f6dd44c28f93" category="list-text">규칙 카탈로그에서 해당 규칙을 선택합니다.</block>
+  <block id="32e1b2d68d805112c1234e6706614b38" category="list-text">규칙이 예약되지 않아 *알림 받기*를 사용할 수 없는 경우, 규칙을 예약한 후 다시 여십시오.</block>
+  <block id="8a029fee577177f5fbc4ddd6bd0c34dc" category="list-text">알림 설정이 되어 있지 않아 *알림 받기*를 사용할 수 없는 경우, 계정에 대한 알림을 구성한 다음 규칙을 다시 여십시오.</block>
+  <block id="8e908dde0685fe63d1f8f6cf7072015f" category="list-text">*알림 받기*를 켜고, 예약된 모든 실행에 대한 알림을 받을지, 아니면 실패하거나 부분적으로만 성공한 실행에 대한 알림을 받을지 선택하세요.</block>
+  <block id="7380189d27cdf2604f8f82438bb46fa8" category="paragraph">규칙을 편집하는 동안에는 해당 규칙이 *편집 중*으로 표시됩니다. 다른 사용자는 현재 예약된 규칙을 계속 볼 수 있으며, 변경 사항을 저장하기 전까지 예약된 실행은 정상적으로 계속됩니다. 규칙을 편집해도 알림은 켜지거나 꺼지지 않습니다.</block>
+  <block id="6997a56fa011d6a492ccb057a62c0e06" category="paragraph">규칙을 일시 중지하면 규칙을 삭제하지 않고 평가를 중지할 수 있습니다. 일시 중지된 규칙은 카탈로그에 유지되며 언제든지 다시 시작할 수 있습니다. 규칙을 일시 중지해도 알림은 켜지거나 꺼지지 않습니다.</block>
+  <block id="25e4e83ab80d16b8437ac0964a2bf891" category="paragraph">다음 예약 실행을 기다리지 않고 언제든지 빠른 테스트를 실행하여 현재 규정 준수 여부를 확인할 수 있습니다. 빠른 테스트는 알림을 보내지 않습니다.</block>
+  <block id="4806727e3496e0c57e2084f24f41da75" category="paragraph">NetApp Workload Factory에서 FSx for ONTAP 파일 시스템에 대한 ONTAP 자격 증명을 관리합니다. Workload Factory에는 기본 자격 증명과 제한된 자격 증명, 두 가지 유형의 자격 증명이 있습니다. 기본적으로 파일 시스템은 기본 ONTAP 자격 증명을 사용합니다. 제한된 자격 증명은 Ask Me, 사용자 지정 규칙, 사용자 지정 대시보드 등 AI 작업(AIOps)에만 사용됩니다. 필요에 따라 제한된 자격 증명 세트를 추가할 수 있으며, 언제든지 어느 자격 증명 세트든 업데이트할 수 있습니다.</block>
+  <block id="5de3a26d1928fa2d7566c2b1b6c48dec" category="summary">NetApp Workload Factory에서 FSx for ONTAP 볼륨의 볼륨 워크로드를 변경하고, 마운트 포인트를 관리하고, 볼륨 태그를 편집하고, 스토리지 효율성을 업데이트하고, 변경 불가능한 파일 설정을 관리할 수 있습니다.</block>
+  <block id="7b087eeecae864e2c9d9d93db2a48db0" category="doc">NetApp Workload Factory에서 ONTAP용 FSx 볼륨 설정을 관리합니다.</block>
+  <block id="4b2b58ee39226862707af9b9e7a481de" category="paragraph">조직의 요구 사항에 맞게 NetApp Workload Factory에서 FSx for ONTAP 볼륨 설정을 사용자 지정하십시오. 볼륨 워크로드 및 태그를 설정하여 리소스를 분류하고, 스토리지 효율성 설정을 업데이트하여 공간 및 비용 절감을 최적화하고, 마운트 지점(접합 경로)을 관리하여 볼륨 마운트 위치를 제어하고, 변경 불가능 파일 설정을 관리하여 데이터 보존을 제어하고 무단 변경으로부터 보호할 수 있습니다.</block>
+  <block id="b66bce0291b5350e67b733af8e8dfeea" category="list-text">*고급 작업*을 선택한 다음 *워크로드 변경*을 선택합니다.</block>
+  <block id="ec2af5efe7b0693062973380659bfb01" category="section-title">마운트 지점(접합 경로) 관리</block>
+  <block id="3b8aace37fda8495ba1d97e86b4933b8" category="paragraph">스토리지 VM 네임스페이스에서 볼륨이 마운트되는 위치를 관리합니다. Workload Factory는 볼륨을 마운트 해제하기 전에 종속성을 확인합니다. 다른 볼륨이 마운트된 볼륨은 마운트 해제할 수 없으며, 해당 볼륨에 SMB 공유가 있는 경우 경고가 표시됩니다.</block>
+  <block id="7e207070dba32bc2d9db91d9a3decdb5" category="list-text">마운트 지점을 관리할 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="21babbf03bfdb4d3555d622a4a317326" category="list-text">*고급 작업*을 선택한 다음 *마운트 지점 관리*를 선택하세요.</block>
+  <block id="869ef23c31ab0b150a1fbe65bb87f9af" category="list-text">마운트 지점 관리 페이지에서 볼륨의 마운트 지점(접합 경로)을 마운트, 마운트 해제 또는 변경하십시오.</block>
+  <block id="254644a810bbe7a3fb027082524206ee" category="list-text">*기본 작업*을 선택한 다음 *볼륨 태그 편집*을 선택합니다.</block>
+  <block id="d7e929397f13e43caeab387a1498a691" category="paragraph">스토리지 효율성 기능에는 FlexVol 볼륨에서 최적의 공간 절약을 달성하기 위한 중복 제거, 데이터 압축 및 데이터 컴팩션이 포함됩니다. 중복 제거는 중복 데이터 블록을 제거합니다. 데이터 압축은 데이터 블록을 압축하여 필요한 물리적 스토리지의 양을 줄입니다. 데이터 컴팩션은 더 적은 공간에 더 많은 데이터를 저장하여 스토리지 효율성을 높입니다.</block>
+  <block id="10ec8702d6349905e781244561a65beb" category="paragraph">볼륨에 대해 변경 불가능 파일 기능이 활성화되면 보존 정책 및 기간, 자동 커밋 기간, 볼륨 추가 모드 등의 설정을 업데이트할 수 있습니다.</block>
+  <block id="bcfbe24418aa1748995a29c2c1e3d3a4" category="list-text">변경 불가능한 파일 관리 페이지에서 다음 내용을 업데이트하세요:</block>
+  <block id="23528654d11ac6810e0b45a50ee6ccdb" category="list-text">*보관 기간*: *지정 안 함* 또는 *기간 지정*을 선택하십시오.</block>
+  <block id="10800b7f5af598341a73b31f9c89b023" category="list-text">*기간 지정*: 보존 정책, 최소 및 최대 기간, 자동 커밋 기능, 볼륨 추가 모드 기능을 정의합니다. 다음 세부 정보를 제공하십시오.</block>
+  <block id="3fff6881c6375df52a3382a1c28d3c27" category="list-text">*자동 커밋*: 자동 커밋 기간 동안 수정되지 않은 파일을 WORM에 자동으로 커밋하는 기능을 활성화 또는 비활성화합니다.</block>
+  <block id="b96145a118f5f22d5671016368e91049" category="list-text">*관리자 권한 삭제*: 이 기능을 활성화 또는 비활성화합니다. 이 기능을 활성화하면 SnapLock 관리자가 만료되지 않은 WORM 볼륨을 삭제할 수 있습니다. 이 기능은 엔터프라이즈 보존 모드에서만 지원됩니다.</block>
+  <block id="984d3b6784a4e9d6d1595f3476df9311" category="list-text">*볼륨 추가 모드*: 이 기능을 활성화 또는 비활성화합니다. 볼륨 추가 모드를 활성화하면 WORM 파일에 새 콘텐츠를 추가할 수 있습니다.</block>
+  <block id="1bdf57aea148d81edd2bba7f717f7726" category="summary">스토리지 풀, 볼륨 및 데이터 서비스를 관리하기 위해 Google Cloud NetApp Volumes 시스템을 NetApp Console에 추가합니다.</block>
+  <block id="7d6959b89f1b504bb8feffa93dff49d7" category="doc">NetApp Console에서 Google Cloud NetApp Volumes 시스템을 추가합니다.</block>
+  <block id="90b218b74f4eb42f58f0cf2011b356c5" category="paragraph">Google Cloud NetApp Volumes 시스템을 추가하여 NetApp Console에서 스토리지 풀과 볼륨을 관리할 수 있습니다.</block>
+  <block id="b8bd5dd6c6cb9c8f4b2f1917925ab04e" category="paragraph">Workload Factory가 모든 지역의 스토리지 풀을 포함하도록 관리하려는 프로젝트를 등록하십시오.</block>
+  <block id="544654a10596f8a1a75cb081d4b60b46" category="inline-link-macro">자격 증명을 추가하는 방법을 알아보세요</block>
+  <block id="92143231ffb5666fffaac5dee5d91ab7" category="paragraph">Workload Factory에서 Google Cloud NetApp Volumes 프로젝트에 대한 자격 증명을 추가합니다. <block ref="02f2c5c794dcb1bc0222a011490fa860" category="inline-link-macro-rx"></block>.</block>
+  <block id="737d29543235a85b94d028ef2fe47af0" category="list-text">NetApp Console 메뉴에서 *스토리지* &gt; *관리* &gt; 시스템을 선택한 다음 *시스템 추가* &gt; *Google Cloud Platform*을 선택합니다.</block>
+  <block id="45cc41325177f091be5fe2c08b4283d6" category="list-text">*Google Cloud NetApp Volumes*에서 *검색*을 선택합니다.</block>
+  <block id="d80e79c3d96dec3b7d4daf9305412777" category="list-text">시스템 이름을 입력합니다.</block>
+  <block id="3b96f7be18015d6eb28b81a5e4fe3011" category="list-text">시스템에 사용할 자격 증명을 선택하십시오.</block>
+  <block id="9ff38a3896cd59c63238d6ebad0fbdf4" category="list-text">지역을 선택할 수도 있습니다. 지역을 선택하지 않으면 시스템에서 모든 지역을 지원합니다.</block>
+  <block id="283089d8b3fbe7d80fa3658cf708a1b1" category="admonition">지역은 검색 범위를 제한하지 않습니다. Workload Factory는 자격 증명에 대해 모든 지역의 스토리지 풀을 검색합니다. 선택한 지역은 시스템이 캔버스에 표시하는 내용과 규정 준수 및 DRaaS가 사용하는 내용을 설정합니다.</block>
+  <block id="6c2553b6253cdbd6f6d77a23211e2497" category="list-text">*탐색하기*를 클릭합니다.</block>
+  <block id="54cb892471079a0559f5197cecb21d04" category="paragraph">NetApp Console의 시스템 페이지에 해당 시스템이 표시됩니다. 동일한 자격 증명으로 원하는 만큼 시스템을 추가할 수 있습니다.</block>
+  <block id="a820d58512782f28ed155fb55f65456f" category="summary">NetApp Workload Factory에서 볼륨이 없는 Google Cloud NetApp Volumes 스토리지 풀을 삭제합니다.</block>
+  <block id="29161ad1721b01c469fab0acbc5ac9e9" category="doc">Google Cloud NetApp Volumes 스토리지 풀을 NetApp Workload Factory에서 삭제합니다.</block>
+  <block id="be50237e09ecde3d0293f8e6677f9bb0" category="paragraph">Google Cloud 콘솔을 사용하지 않고 더 이상 볼륨이 포함되지 않은 스토리지 풀을 삭제합니다.</block>
+  <block id="9398d57b13ebdc353024e43464ac9694" category="paragraph">필요할 때 삭제 옵션을 사용할 수 있도록 스토리지 풀과 사용자 역할에 삭제 권한이 있는지 확인하십시오.</block>
+  <block id="1b9c9bf8c217196cbf0fe2b8745c540d" category="list-text">스토리지 풀에 볼륨이 없어야 합니다.</block>
+  <block id="bb1364c0adb1d0f5e8918749a5ecbffa" category="list-text">스토리지 풀은 준비(Ready) 또는 오류(Error) 상태여야 합니다.</block>
+  <block id="af88331e9964964dbe442b366d1ac6df" category="list-text">Google Cloud NetApp Volumes 관리자 역할이 있어야 합니다.</block>
+  <block id="bed2ca610fb69910bb8ef4c1b5a550f4" category="paragraph">이 작업은 되돌릴 수 없으므로, 스토리지 풀에 의존하는 항목이 없다고 확신할 때만 스토리지 풀을 삭제하십시오.</block>
+  <block id="ac2979c112aec90afc57be9ad357080d" category="list-text">메뉴 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>, *워크로드* &gt; *스토리지* &gt; *Google Cloud NetApp Volumes*를 선택합니다.</block>
+  <block id="0be02c4c2c6d230d37294eca91cac32d" category="list-text">스토리지 풀 테이블에서 해당 스토리지 풀에 대해 <block ref="8891ca04a345a35bd7da25d57718d9b7" category="inline-image-macro-rx" type="image"></block>을(를) 선택한 다음 *삭제*를 선택합니다.</block>
+  <block id="bdc007d762f0dce7de79c538c125f8c0" category="list-text">확인 대화 상자에서 *delete*를 입력하여 확인한 다음 *삭제*를 선택합니다.</block>
+  <block id="26b8a5f8cbb692e906c8eed4b88cc0bd" category="inline-link-macro">트래커</block>
+  <block id="aa4403b6cc8cfa5753950f959d4825e3" category="paragraph">스토리지 풀 상태가 '삭제 중'으로 변경됩니다. 삭제가 완료되면 Workload Factory는 테이블에서 스토리지 풀을 제거합니다. 삭제에 실패하면 스토리지 풀이 테이블에 남아 있고 <block ref="16f5b5bf9289e709fc587a71b063a7a8" category="inline-link-macro-rx"></block>에 오류 메시지가 표시됩니다.</block>
+  <block id="56d12594a8f59f797fe17a169b45a221" category="list-text">선택 사항: *프로젝트*, *자격 증명* 및 *지역* 필터를 사용하여 대시보드의 범위를 지정합니다.</block>
+  <block id="e601170e9f18e3a7a1c1539a873f8c52" category="summary">NetApp Console 역할을 할당하고, 자격 증명을 추가하고, 시스템을 추가하여 Google Cloud NetApp Volumes를 시작하십시오.</block>
+  <block id="21872b477ae43407e3cd40c0caefeb02" category="paragraph">Google Cloud NetApp Volumes를 시작하려면 NetApp Console 역할을 할당하고 자격 증명을 추가한 다음 시스템을 추가하십시오.</block>
+  <block id="8246a129fc774e2bd3e763ef58d63658" category="paragraph">NetApp Console에서 자격 증명을 사용하여 시스템을 추가합니다. 필요에 따라 지역을 선택할 수 있습니다.</block>
+  <block id="a9a45188b1b57b3832dc903c15823c34" category="paragraph">Google Cloud NetApp Volumes 시스템에서 *시스템 입력*을 선택하여 이 페이지를 열면 필터에 해당 시스템의 프로젝트, 자격 증명 및 지역이 이미 표시됩니다. 모든 지역을 지원하는 시스템은 모든 지역이 선택된 상태로 열립니다.</block>
+  <block id="4545f3dbdf2159a2d30925d5ee8a966f" category="inline-link-macro">Google Cloud NetApp Volumes 스토리지 풀 삭제</block>
+  <block id="18a7028c6cbce600b01de653195a4e1f" category="list-text"><block ref="18a7028c6cbce600b01de653195a4e1f" category="inline-link-macro-rx"></block></block>
+  <block id="764f20ec2dd6a78505eaec1ab08fa0fb" category="section-title">DP 볼륨에 대한 지연 시간 분석</block>
+  <block id="45d5d8eb50bda01c3e493da6cbdf9431" category="paragraph">데이터 보호(DP) 볼륨의 경우 기본 지연 시간 분석에서 구성 요소별 분석 결과를 확인할 수 없습니다.</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026년 11월 26일</block>
 </blocks>
