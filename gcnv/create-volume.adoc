@@ -1,0 +1,51 @@
+---
+sidebar: sidebar 
+permalink: gcnv/create-volume.html 
+keywords: create volume, volume, file access, block access, host group, export rule, Flex Unified, ONTAP-mode 
+summary: NetApp Workload Factory에서 Google Cloud NetApp Volumes용 Flex Unified ONTAP 모드 스토리지 풀에 볼륨을 생성합니다. 
+---
+= NetApp Workload Factory의 Flex Unified 스토리지 풀에 볼륨을 생성합니다.
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+ONTAP CLI 또는 REST API가 필요하지 않도록 Flex Unified ONTAP 모드 스토리지 풀에 볼륨을 프로비저닝합니다.
+
+
+
+[[before-you-begin]]
+== 시작하기 전에
+
+* 볼륨을 생성하기 전에 적절한 스토리지 풀과 올바른 역할이 있는지 확인하십시오.
+* 준비 상태인 Flex Unified ONTAP 모드 스토리지 풀이 필요합니다.
+* Google Cloud NetApp Volumes 관리자 역할이 있어야 합니다.
+
+
+
+
+[[create-a-volume]]
+== 볼륨 생성
+
+클라이언트 또는 호스트가 볼륨을 사용하는 방식에 따라 액세스 유형을 선택하십시오. 액세스 유형에 따라 구성해야 하는 설정이 결정됩니다.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *Google Cloud NetApp Volumes*를 선택합니다.
+. *볼륨 생성*을 선택합니다.
+. *스토리지 풀*에서 프로젝트, 자격 증명 및 지역을 선택한 다음 스토리지 풀을 선택합니다. Ready Flex Unified ONTAP 모드 스토리지 풀만 사용할 수 있습니다.
+. *볼륨 이름*에 볼륨 이름을 입력하십시오. 볼륨을 생성한 후에는 이름을 변경할 수 없습니다. 선택적으로 설명을 입력하십시오.
+. *볼륨 크기*에 크기를 입력하고 단위를 선택하십시오. 허용되는 범위는 스토리지 풀에 대용량 볼륨이 활성화되어 있는지 여부에 따라 달라집니다.
+. *액세스*에서 액세스 유형을 선택합니다.
++
+** *파일 액세스*: 프로토콜을 선택하고 하나 이상의 공유 이름을 입력한 다음 볼륨에 액세스할 수 있는 클라이언트에 대한 엑스포트 규칙을 설정합니다.
+** *블록 액세스*: 호스트의 운영 체제를 선택한 다음 호스트 그룹을 선택하거나 추가합니다. Workload Factory가 LUN을 자동으로 생성합니다. 스토리지 풀에 대용량 볼륨이 활성화된 경우 블록 액세스를 사용할 수 없습니다.
+
+
+. 선택 사항: *레이블*에 키-값 쌍으로 레이블을 추가합니다.
+. *생성*을 선택합니다.
+
+
+.결과
+Workload Factory에서 볼륨 탐색기로 돌아갑니다. 프로세스가 완료될 때까지 볼륨 상태는 생성 중으로 표시됩니다. 페이지를 벗어나더라도 생성은 계속됩니다. 생성에 실패하면 볼륨이 테이블에서 제거되고 link:../admin/monitor-operations.html["트래커"]에 오류가 표시됩니다.

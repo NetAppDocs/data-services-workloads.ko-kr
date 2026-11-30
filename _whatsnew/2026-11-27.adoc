@@ -1,0 +1,22 @@
+= Google Cloud NetApp Volumes 기능 향상
+:allow-uri-read: 
+
+
+
+
+[[google-cloud-netapp-volumes-enhancements]]
+=== Google Cloud NetApp Volumes 기능 향상
+
+이러한 개선 사항은 볼륨 생성을 지원합니다.
+
+
+
+==== Flex Unified 스토리지 풀에서 볼륨 생성
+
+볼륨 탐색기에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다. 이를 통해 ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정할 수 있습니다.
+
+파일 액세스 또는 블록 액세스 중 하나를 선택하십시오. 스토리지 풀에 대용량 볼륨이 활성화된 경우 블록 액세스를 사용할 수 없습니다.
+
+볼륨 생성은 페이지를 떠난 후에도 계속 진행됩니다. 생성에 실패하면 Tracker에 실패 내용이 표시됩니다.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html["볼륨을 만드는 방법을 알아보세요"]

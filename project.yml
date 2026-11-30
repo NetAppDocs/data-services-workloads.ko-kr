@@ -323,6 +323,8 @@ sidebar:
       url: "/gcnv/view-storage-pools.html"
     - title: Google Cloud NetApp Volumes 스토리지 풀 삭제
       url: "/gcnv/delete-storage-pool.html"
+    - title: Flex Unified 스토리지 풀에서 볼륨 생성
+      url: "/gcnv/create-volume.html"
     - title: Google Cloud NetApp Volumes에 대한 구성 분석
       url: "/gcnv/configuration-analysis.html"
     - title: 스토리지 풀 구성 개선
