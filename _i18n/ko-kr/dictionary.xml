@@ -256,12 +256,6 @@
   <block id="e298f728c751f07eb265d52e8b508cc2" category="cell">비용 보고서</block>
   <block id="5038f398ec0b8521dc65bd49c565199c" category="cell">복제 지연</block>
   <block id="7e3ba9b3dfe6a66c23b3a8d2e106e2dc" category="cell">복제에 예상보다 시간이 오래 걸리고 있습니다.</block>
-  <block id="30c96c6f4cd1002d6f485ca940c9a6e7" category="cell">사용자 지정 대시보드 생성이 완료되었습니다.</block>
-  <block id="0791611e19f18138ef88e9ec3b961a87" category="cell">사용자 지정 대시보드가 성공적으로 생성되었으며, 이제 확인하실 수 있습니다.</block>
-  <block id="8fef7542994100e60e95202e22600bf2" category="cell">맞춤형 대시보드</block>
-  <block id="c76cdbadf0535a7304cb2044c4133a18" category="cell">워크로드 팩토리 계정</block>
-  <block id="b6330ae88e7fb12d91890500943ac6ca" category="cell">사용자 지정 대시보드 생성 실패</block>
-  <block id="9f6b01ed8eaa27184b62fa8349a3da2f" category="cell">Workload Factory에서 사용자 지정 대시보드를 생성할 수 없습니다. 대시보드를 다시 생성해 보세요.</block>
   <block id="b8aad264abc6ada71a68a9b5a701a58b" category="summary">AI 기반 프롬프트를 활용하여 맞춤형 대시보드를 생성하고, 워크로드와 운영 우선순위에 가장 중요한 요소를 모니터링하세요.</block>
   <block id="78a68b00b0b76cc261abe8e56546683d" category="doc">NetApp Workload Factory에서 사용자 정의 대시보드 만들기</block>
   <block id="43d2bb31c641fd8b871b835572bc7441" category="paragraph">모니터링하고 싶은 항목을 쉬운 언어로 설명하여 맞춤형 대시보드를 생성하세요. AI가 설정 과정을 안내하여 사용자의 업무량과 우선순위에 맞는 대시보드를 만들 수 있도록 도와드립니다.</block>
@@ -2723,7 +2717,6 @@
   <block id="aae272278ce139a51849ab88adc7d597" category="paragraph">운영 우수성은 최적의 아키텍처와 비즈니스 가치 제공에 중점을 둡니다.</block>
   <block id="ac6bba07ba0bbbb40281e6088f214af7" category="list-text">*자동 용량 관리*</block>
   <block id="bca05dfe73df2536775bb543bb367fb6" category="list-text">*볼륨 용량 여유 공간*</block>
-  <block id="790f3394151f1512273bc61b08727dec" category="paragraph">잠재적인 애플리케이션 읽기/쓰기 성능 저하를 방지하려면 볼륨 사용률을 80% 미만으로 유지하십시오. 용량을 수동으로 또는 볼륨 자동 확장을 사용하여 늘릴 수 있습니다.</block>
   <block id="cb24245fc7fbb951739f0e037e8ed58f" category="list-text">*FlexCache 쓰기 모드*</block>
   <block id="8c4934da22211f5267b48cfff0082296" category="paragraph">최적의 성능을 위해서는 워크로드에 가장 적합한 캐시 관계 쓰기 모드를 설정하십시오. 쓰기 우회 모드는 작은 파일에 대한 읽기 작업이 많은 워크로드에서 더 나은 성능을 제공하며, 쓰기 백 모드는 큰 파일에 대한 쓰기 작업이 많은 워크로드에서 더 나은 성능을 제공합니다.</block>
   <block id="199b5a17e840b5e8165065942a5aba7f" category="list-text">*FlexCache 복제본 크기*</block>
@@ -2746,7 +2739,6 @@
   <block id="1404f94ec501f39118a91965272f695e" category="list-text">*스냅샷 만료*</block>
   <block id="b5ad1c06d1e3c827001a5d86081f1bdb" category="paragraph">더 이상 필요하지 않은 오래된 스냅샷이나 수동으로 생성한 스냅샷을 삭제하십시오. 특히 SLA 또는 복구 요구 사항에 필요하지 않은 스냅샷은 삭제하면 비용을 절감하고 불필요한 항목을 줄일 수 있습니다.</block>
   <block id="c359614024935abd3712075452782fa3" category="list-text">*비활성 블록 디바이스*</block>
-  <block id="0be251ac51e901583999154779926c3b" category="paragraph">블록 장치가 7일 동안 사용되지 않으면 블록 장치 데이터를 보관하거나 사용하지 않는 블록 장치를 삭제하여 비용을 절감하십시오.</block>
   <block id="8611faa768b220ecb3795c6fda54fdaa" category="list-text">*SSD 용량 과잉 프로비저닝*</block>
   <block id="934fd3399568391e103ee0d773bf954d" category="list-text">*비활성 NAS 볼륨*</block>
   <block id="8722112d28d6eea0aff9478fb61c5de7" category="section-title">성능 효율성</block>
@@ -6273,7 +6265,6 @@
   <block id="686258893afc7cbc33af9d0c32b54312" category="paragraph">Workload Factory는 지원되는 클라우드 스토리지 배포 환경에서 매일 워크로드를 분석합니다. 이 분석을 통해 아키텍처가 잘 설계된 상태, 인사이트 및 권장 사항을 제공합니다.</block>
   <block id="d7ee1f6067100032c0f40e0241fe9a6e" category="paragraph">일일 분석이 완료되면 배포의 Well-architected 대시보드에 구성 상태가 "최적화됨" 또는 "최적화되지 않음"으로 표시됩니다. 구성 문제는 범주별로 정리되어 있으며 권장 사항도 함께 제공됩니다. Workload Factory는 일부 문제를 자동으로 해결할 수 있으며, 수동 수정이 필요한 문제의 경우 Workload Factory는 권장 변경 사항을 구현하는 데 도움이 되는 자세한 지침을 제공합니다.</block>
   <block id="f967a65feeea9a5eb224969af17f10c0" category="admonition">현재 Workload Factory는 모든 구성에 대해 워크로드별 권장 사항을 제공하지 않습니다. 특정 워크로드 요구 사항에 맞게 구성을 조정하십시오.</block>
-  <block id="b5ca8aeb1728c55a82632de4d573b0d2" category="paragraph">데이터베이스 환경에서는 NetApp SnapCenter의 애플리케이션 정합성 보장 스냅샷을 사용하여 특정 시점의 볼륨 데이터 스냅샷을 정확하고 안정적으로 생성할 수 있습니다. 이를 통해 애플리케이션을 원활하게 실행하고 데이터를 안전하게 보호할 수 있습니다. SnapCenter는 백업을 간소화하고 데이터를 신속하고 정확하게 복원하여 다운타임을 줄이고 가장 중요한 워크로드를 보호합니다.</block>
   <block id="e2119ef621c437914ee4e29d6fb63c5a" category="list-text">*AWS MGN 구성*</block>
   <block id="21f27afbe2e059e4ff2e37035ed04387" category="paragraph">AWS MGN과 함께 사용하기 전에 필요한 AWS Transform MGN(MGN) 연결 및 API 인증 설정으로 FSx for ONTAP 파일 시스템을 구성하십시오.</block>
   <block id="bed459e6df93ff6f9fe5d1a77eb803e3" category="paragraph">SSD 용량이 과도하면 불필요한 비용이 발생합니다. 20%의 여유 공간 버퍼를 유지하면서 SSD 계층을 줄이십시오. 이 작업은 몇 시간에서 며칠까지 소요될 수 있으며, 작업 중에는 다른 파일 시스템 작업이 지원되지 않습니다.</block>
@@ -7124,8 +7115,6 @@
   <block id="024fa8efda81fb5efac8ac629e905d49" category="paragraph">또한 일반 언어로 사용자 지정 규칙을 만들어 조직 표준 및 NetApp 모범 사례에 따라 환경의 유효성을 검사할 수 있습니다. 지원되는 잘 설계된 구성에서 규칙을 시작하거나 자체 프롬프트를 작성할 수 있습니다. 모의 실행으로 규칙을 테스트한 다음 환경 전체에서 실행되도록 예약할 수 있습니다. <block ref="02fcf2ffb8ce0690b17b03c9491ef999" category="inline-link-macro-rx"></block>.</block>
   <block id="d53c6928d91e05727a68237a23178943" category="list-text">*데이터베이스 스냅샷 정책*</block>
   <block id="258c750e44ac929e2d433849160bcaa4" category="paragraph">활성 데이터베이스 데이터의 스토리지 비용을 절감하고 성능을 향상시키려면 SAP HANA, MySQL 및 PostgreSQL 볼륨에 대한 스냅샷 정책을 "없음"으로 설정하십시오.</block>
-  <block id="6eff047f2b112eb2738cd183d41bd8cb" category="paragraph">콜드 데이터 티어링을 활성화하여 SSD 스토리지 티어 사용률을 줄이십시오. 일반 데이터 스토리지를 중심으로 모든 볼륨에 티어링 정책을 적용하십시오. SAP HANA 기본 볼륨 이외의 데이터베이스 볼륨의 경우, 적절한 경우 콜드 데이터 티어링을 활성화하십시오. FSx for ONTAP은 콜드 데이터를 지속적으로 스캔하여 중단 없이 용량 풀 티어로 이동합니다.</block>
-  <block id="e3cbbd9e3a19a7a63306cf078173c55e" category="paragraph">NAS 볼륨이 31일 동안 사용되지 않으면 데이터를 용량 풀 계층으로 아카이빙하거나 사용하지 않는 NAS 볼륨을 삭제하여 비용을 절감하십시오.</block>
   <block id="acbf2aa964e3e50f3723295891ba8528" category="paragraph">Workload Factory에서 FSx for ONTAP 리소스를 확인하는 사용자 지정 규칙을 생성하십시오. 규칙을 일반 언어로 설명하면 Workload Factory에서 요청을 검증된 규칙으로 변환합니다.</block>
   <block id="3b428fb12c8fcf790f776e900ea4e763" category="paragraph">리소스에서 실행되기 전에 규칙을 검토할 수 있도록 원하는 검사 내용을 설명하십시오.</block>
   <block id="72293eecdb4ed34791f93e4595a99b82" category="list-text">메뉴 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 워크로드 &gt; 잘 설계된 아키텍처 &gt; 사용자 지정 규칙을 선택합니다.</block>
@@ -7246,4 +7235,59 @@
   <block id="b19a5b3c12a628f122b97f205012f4a5" category="list-text">선택 사항: *레이블*에 키-값 쌍으로 레이블을 추가합니다.</block>
   <block id="d27b21b8135c8e8c1ad0c61a1654fd6f" category="paragraph">Workload Factory에서 볼륨 탐색기로 돌아갑니다. 프로세스가 완료될 때까지 볼륨 상태는 생성 중으로 표시됩니다. 페이지를 벗어나더라도 생성은 계속됩니다. 생성에 실패하면 볼륨이 테이블에서 제거되고 <block ref="16f5b5bf9289e709fc587a71b063a7a8" category="inline-link-macro-rx"></block>에 오류가 표시됩니다.</block>
   <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026년 11월 27일</block>
+  <block id="04556c74f7c9223762decef63608883b" category="paragraph">Workload Factory는 이제 잘 설계된 대시보드에 다음과 같은 개선 사항을 포함합니다.</block>
+  <block id="5f925015e75fbb7dfa6778590f6c2651" category="section-title">잘 설계된 아키텍처 분석에서 SAP HANA 워크로드에 대한 새로운 권장 사항</block>
+  <block id="b66bbfdd4fd7623cce53abe60540ab2d" category="paragraph">Workload Factory는 이제 FSx for ONTAP 파일 시스템에 대한 well-architected 분석에 다음과 같은 SAP HANA 구성을 포함합니다:</block>
+  <block id="a9dadee45008213cf46f2ae95986bc53" category="list-text">*SAP HANA용 랜섬웨어 보호*: SAP HANA 데이터 및 로그 볼륨에서 NetApp AI 기반 자율형 랜섬웨어 보호(ARP/AI)를 비활성화하고 SnapCenter 변조 방지 스냅샷으로 보호하는 것이 좋습니다.</block>
+  <block id="6ce582d8626348b1afa470ace6bc913e" category="list-text">*단일 가용 영역 배포*: SAP HANA 데이터 및 로그 볼륨을 단일 가용 영역 파일 시스템에 배치하는 것이 좋습니다.</block>
+  <block id="ca2a819177ef3610833633b5c443a33b" category="list-text">*SAP HANA 전용 스토리지 VM*: SAP HANA 전용 스토리지 VM 사용을 권장합니다.</block>
+  <block id="192cf1f946aed764b0857ea164462db6" category="list-text">*데이터 및 로그 볼륨용 별도의 스토리지 VM 사용*: SAP HANA 데이터 및 로그 볼륨을 별도의 스토리지 VM에서 제공하는 것이 좋습니다.</block>
+  <block id="6942f5deb33a61e29122849499927a3d" category="list-text">*전용 볼륨*: SAP HANA 데이터, 로그 및 공유 볼륨을 분리하여 사용하는 것을 권장합니다.</block>
+  <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*볼륨 스타일*: SAP HANA 데이터, 로그 및 공유 볼륨에는 FlexVol 볼륨을 권장합니다.</block>
+  <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 최대 전송 크기*: SAP HANA를 서비스하는 스토리지 VM의 경우 NFS TCP 최대 전송 크기를 262144로 설정하는 것이 좋습니다.</block>
+  <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*서브넷 배치*: SAP HANA를 실행하는 EC2 인스턴스를 SAP HANA 볼륨이 저장된 파일 시스템과 동일한 서브넷에 배포하는 것이 좋습니다.</block>
+  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*애플리케이션 일관성 스냅샷*: SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 SAP HANA 데이터 볼륨을 보호하는 것이 좋습니다.</block>
+  <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*콜드 데이터 티어링*: 활성 데이터베이스 데이터가 고성능 스토리지에 유지되도록 SAP HANA 데이터, 로그 및 공유 볼륨에 대해 "없음" 티어링 정책을 권장합니다.</block>
+  <block id="ca101be566f8341257f265f448aad86e" category="section-title">잘 설계된 아키텍처 분석에서 Kubernetes 워크로드에 대한 새로운 권장 사항</block>
+  <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory는 이제 FSx for ONTAP 파일 시스템에 대한 Well-Architected 분석에 다음 Kubernetes 구성을 포함합니다:</block>
+  <block id="47d669050bd59ccea09fc812a18f329c" category="list-text">*스냅샷 만료*: Kubernetes와 스토리지의 동기화를 유지하기 위해 Kubernetes에서 VolumeSnapshot을 삭제하는 것이 좋습니다.</block>
+  <block id="2c5a57c478ee9a3897628f46d27e8a50" category="list-text">*비활성 NAS 볼륨* 및 *비활성 블록 장치*: 데이터를 용량 풀 계층으로 아카이빙하거나 Kubernetes에서 영구 볼륨을 제거하는 것이 좋습니다.</block>
+  <block id="c2723574b7b24efce94ae55a9ff04b0b" category="list-text">*Kubernetes 영구 볼륨에 Trident 사용*: Kubernetes가 전체 볼륨 수명 주기를 관리할 수 있도록 NetApp Trident를 사용하여 Kubernetes 영구 볼륨을 프로비저닝하는 것을 권장합니다.</block>
+  <block id="73d86c57454e8b8e4b09057f5ad3e330" category="list-text">*Trident 프로비저닝 모델*: 대규모 Kubernetes 환경에는 Trident NAS Economy 프로비저닝을 사용하는 것이 좋습니다.</block>
+  <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*볼륨 개수*: 파일 시스템의 볼륨 제한에 도달하기 전에 볼륨 수를 줄이는 것이 좋습니다. 이렇게 하면 Kubernetes가 제한에 도달한 후 새 영구 볼륨을 생성할 수 있습니다.</block>
+  <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*볼륨 용량 여유 공간*: Kubernetes 영구 볼륨을 지원하는 볼륨의 경우, 볼륨 크기를 조정하는 대신 영구 볼륨 클레임을 확장하거나 Trident _자동 증가 정책_을 사용하는 것이 좋습니다. 80% 임계값은 변경되지 않았습니다.</block>
+  <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">FSx for ONTAP 파일 시스템에 대한 모범 사례 권장 사항을 자세히 알아보십시오.</block>
+  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumes 개선 사항</block>
+  <block id="fe76b84307ab401a94c085daf29d2b48" category="paragraph">데이터베이스 환경에서는 NetApp SnapCenter와 함께 애플리케이션 정합성 보장 스냅샷을 사용하여 특정 시점의 볼륨 데이터에 대한 정확하고 안정적인 스냅샷을 생성하십시오. 이를 통해 애플리케이션을 원활하게 실행하고 데이터를 안전하게 보호할 수 있습니다. SnapCenter는 백업을 간소화하고 데이터를 신속하고 정확하게 복원하도록 지원하여 다운타임을 줄이고 가장 중요한 워크로드를 보호합니다. SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 애플리케이션 정합성 보장 스냅샷으로 SAP HANA 데이터 볼륨을 보호하십시오.</block>
+  <block id="71221204af18fb469d7174f96adb6d13" category="list-text">*단일 가용 영역 배포*</block>
+  <block id="887a8f9cf3ffb3653885eda92ecd40ac" category="paragraph">SAP HANA 데이터 및 로그 볼륨은 단일 가용 영역(Single-AZ) 파일 시스템에 배치합니다. 가용 영역 배포는 볼륨이 저장된 파일 시스템에 따라 설정됩니다.</block>
+  <block id="aa29a11fabd29f2d8895ee0a7237c73d" category="list-text">*볼륨 개수*</block>
+  <block id="38f4da416d8f8c37502c225e70313371" category="paragraph">파일 시스템의 볼륨 개수를 줄이거나, 파일 시스템이 볼륨 제한에 도달하기 전에 더 이상 볼륨을 추가하지 마십시오. Kubernetes는 볼륨 제한에 도달하면 더 이상 새로운 영구 볼륨을 생성할 수 없습니다.</block>
+  <block id="540103a10a3fce4c520c5e9970c8a9c4" category="list-text">*SAP HANA용 랜섬웨어 보호*</block>
+  <block id="0be765a8a4c30d85165b5da6a1a9286e" category="paragraph">SAP HANA 데이터 및 로그 볼륨에서 ARP/AI를 비활성화하고 SnapCenter 변조 방지 스냅샷으로 보호하십시오. ARP/AI는 활성화된 상태로 유지할 수 있습니다<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block>.</block>
+  <block id="074ce34f8784833eb1e01d98e7de1c2b" category="paragraph">잠재적인 애플리케이션 읽기/쓰기 영향을 방지하려면 볼륨 사용률을 80% 미만으로 유지하십시오. 수동으로 또는 볼륨 자동 확장을 사용하여 용량을 늘릴 수 있습니다. Kubernetes 영구 볼륨을 지원하는 볼륨의 경우 스토리지에서 볼륨 크기를 조정하는 대신 PVC를 확장하거나 Trident 자동 확장 정책을 사용하십시오.</block>
+  <block id="17a183ee5c2a455937989091c69ca48d" category="list-text">*전용 쿠버네티스 스토리지 VM*</block>
+  <block id="aeb9ac6a931deb0972004e13a0b50cbd" category="paragraph">Kubernetes 워크로드에는 전용 스토리지 VM을 사용하십시오. Kubernetes 스토리지를 분리하면 관리가 쉬워지고 정책 설정이 간소화되며 스토리지 설정의 일관성을 유지하는 데 도움이 됩니다.</block>
+  <block id="cda666ef2738f6e75ec1b0e964091188" category="list-text">*Kubernetes 영구 볼륨에 Trident를 사용하십시오*</block>
+  <block id="debd05973f44f19e6ad84f55058a3e18" category="paragraph">NetApp Trident로 Kubernetes 영구 볼륨을 프로비저닝하여 Kubernetes가 전체 볼륨 수명 주기를 관리하도록 합니다.</block>
+  <block id="59fd0586032d5d68046bcd8d7caa7feb" category="list-text">*SAP HANA 전용 스토리지 VM*</block>
+  <block id="9d1397f303ac3d515c34009b1796e078" category="paragraph">SAP HANA 전용 스토리지 VM을 사용하여 HANA I/O가 다른 워크로드와 분리되도록 하십시오.</block>
+  <block id="6b3b85bac79cd3ffd392164ad22c434d" category="paragraph">콜드 데이터 티어링을 활성화하여 SSD 스토리지 티어 사용률을 줄이십시오. 일반 데이터 스토리지에 중점을 둔 모든 볼륨에 티어링 정책을 적용하십시오. SAP HANA 기본 볼륨을 제외한 데이터베이스 볼륨의 경우, 적절한 곳에 콜드 데이터 티어링을 활성화하십시오. 활성 데이터베이스 데이터가 고성능 스토리지에 유지되도록 SAP HANA 데이터, 로그 및 공유 볼륨에는 "None" 티어링 정책을 사용하십시오. FSx for ONTAP은 콜드 데이터를 지속적으로 스캔하여 중단 없이 용량 풀 티어로 이동시킵니다.</block>
+  <block id="0c5ec324f5cb864697701416eb2c1e54" category="paragraph">더 이상 필요하지 않은 오래된 스냅샷이나 수동으로 생성된 스냅샷을 삭제하십시오. 이를 제거하면 비용을 절감하고 복잡성을 줄일 수 있으며, 특히 SLA나 복구 요구 사항에 필요하지 않은 경우에 유용합니다. Kubernetes 볼륨 스냅샷의 경우, Kubernetes와 스토리지가 동기화 상태를 유지하도록 Kubernetes에서 VolumeSnapshot을 삭제하십시오.</block>
+  <block id="eebc1729fbb98d9c9f1d92150d015486" category="paragraph">블록 장치가 7일 동안 사용되지 않으면 블록 장치 데이터를 아카이빙하거나 사용하지 않는 블록 장치를 삭제하여 비용을 절감하십시오. Kubernetes 영구 볼륨을 지원하는 블록 장치의 경우 데이터를 아카이빙하거나 Kubernetes에서 영구 볼륨을 제거하십시오.</block>
+  <block id="e4a168105f8ff7efd6344ffb2a77c8a2" category="paragraph">NAS 볼륨이 31일 동안 사용되지 않으면 데이터를 용량 풀 계층으로 아카이빙하거나 사용하지 않는 NAS 볼륨을 삭제하여 비용을 절감하십시오. Kubernetes 영구 볼륨을 지원하는 볼륨의 경우 데이터를 아카이빙하거나 Kubernetes에서 영구 볼륨을 제거하십시오.</block>
+  <block id="83cbcf4b80e044aa5f2a8c6b4a5b812f" category="list-text">*Trident 프로비저닝 모델*</block>
+  <block id="b5f2a23fcf195059c5ea19f95799b169" category="paragraph">대규모 Kubernetes 환경에서 Trident NAS Economy 프로비저닝을 사용하여 스토리지 효율성을 향상하고 볼륨 관리 오버헤드를 줄이십시오.</block>
+  <block id="8610132d5e8d6249e21706d2115a1923" category="list-text">*Kubernetes 영구 볼륨용 QoS 정책*</block>
+  <block id="b00f41a69bca5004a73630e9fd4100c3" category="paragraph">Kubernetes 영구 볼륨에 QoS 정책을 사용하여 특정 워크로드가 과도한 스토리지를 소비하지 않도록 하고 애플리케이션 성능이 일관되게 유지되도록 하십시오.</block>
+  <block id="10a144e6ea158b01230784c745de1800" category="list-text">*NFS TCP 최대 전송 크기*</block>
+  <block id="f9215a79b921b60e4a32253c45b4a3b4" category="paragraph">SAP HANA를 제공하는 스토리지 VM에서 NFS TCP 최대 전송 크기를 <block ref="4a1d32eb84d870d67d7c850ddfb7beb8" prefix=" " category="inline-code"></block>로 설정하십시오.</block>
+  <block id="b721e046da11b1a5f243add548f9dd16" category="list-text">*데이터 볼륨과 로그 볼륨에 대해 별도의 스토리지 VM 사용*</block>
+  <block id="57da2fd0ea18d53ccff86181aae0b1a7" category="paragraph">SAP HANA 데이터 및 로그 볼륨을 별도의 스토리지 VM에서 제공합니다. 추가 비용은 없습니다.</block>
+  <block id="0edf3007cdeace1ff1ce09f736b1fe97" category="list-text">*볼륨 스타일*</block>
+  <block id="cc88c67b0d189586eeedd9d720602be2" category="paragraph">SAP HANA 데이터, 로그 및 공유에 FlexVol 볼륨을 사용하십시오.</block>
+  <block id="008318c562613ec9cb726f8a329c3188" category="list-text">*전용 볼륨*</block>
+  <block id="e189c333962545340642fba6bd3149c2" category="paragraph">SAP HANA 데이터, 로그 및 공유를 위해 별도의 볼륨을 생성합니다. <block ref="07f171ac303b8ba0315395f16787cbcd" prefix=" " category="inline-code"></block> 및 <block ref="e0f3b24325a23b181dd85df97e9bff05" prefix=" " category="inline-code"></block>에는 각각 자체 볼륨이 필요합니다. <block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block> 및 <block ref="ff0c9bc404603e49b1b7a997946668c1" prefix=" " category="inline-code"></block>는 볼륨을 공유할 수 있습니다.</block>
+  <block id="5dfa35dc1dc2cbd9769017d0250a31d9" category="list-text">*서브넷 배치*</block>
+  <block id="cbb311b75b82ef4c8b96d795258fbed1" category="paragraph">SAP HANA를 실행하는 EC2 인스턴스를 볼륨이 저장된 파일 시스템과 동일한 서브넷(파일 시스템의 기본 서브넷)에 배포하십시오.</block>
 </blocks>
