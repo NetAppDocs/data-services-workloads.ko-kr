@@ -1,0 +1,57 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-snapshot-policy.html 
+keywords: assign snapshot policy, change snapshot policy, remove snapshot policy, snapshot policies, snapshot schedule, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨에 스냅샷 정책을 할당하거나 제거하여 시스템이 해당 볼륨의 예약된 스냅샷을 생성하도록 할 수 있습니다. 
+---
+= OCI NetApp 스토리지 서비스 볼륨에 대한 스냅샷 정책을 관리합니다
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨에 스냅샷 정책을 할당하여 해당 볼륨의 예약된 스냅샷을 생성합니다. 스냅샷 정책은 시스템이 볼륨에 대한 스냅샷을 생성하는 방법을 정의합니다.
+
+OCI NSS 스토리지 풀의 볼륨에 대한 스냅샷 정책은 스토리지 VM 수준에서 관리됩니다.
+
+
+
+[[assign-a-snapshot-policy-to-a-volume]]
+== 볼륨에 스냅샷 정책을 할당합니다
+
+단일 볼륨에 스냅샷 정책을 할당하여 해당 볼륨에 대한 예약된 스냅샷을 생성할 수 있습니다.
+
+.시작하기 전에
+* Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^] 해야 합니다.
+* 스냅샷 정책을 할당하려면 링크를 연결해야 합니다. link:create-link.html["기존 링크를 연결하는 방법 또는 새 링크를 생성하고 연결하는 방법을 알아보십시오"^]. 링크를 연결한 후 이 작업으로 돌아오십시오.
+
+
+[[assign-snapshot-policy]]
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 스냅샷 정책을 할당할 볼륨의 작업 메뉴를 선택합니다.
+. *고급 작업*을 선택한 다음 *스냅샷 정책 할당*을 선택합니다.
+. 스냅샷 정책 할당 대화 상자에서 볼륨에 할당할 스냅샷 정책을 선택하고 정책 일정을 검토합니다.
+. *할당*을 선택합니다.
+
+
+.결과
+스냅샷 정책이 볼륨에 할당됩니다.
+
+
+
+[[remove-a-snapshot-policy-from-a-volume]]
+== 볼륨에서 스냅샷 정책 제거
+
+볼륨의 예약된 스냅샷 생성을 더 이상 원하지 않는 경우 해당 볼륨에서 스냅샷 정책을 제거하십시오.
+
+.단계
+. 스냅샷 정책 할당 대화 상자가 열릴 때까지 <<assign-snapshot-policy,볼륨에 스냅샷 정책을 할당합니다>> 단계를 따르십시오.
+. 스냅샷 정책 할당 대화 상자에서 *없음*을 선택하여 스냅샷 정책을 제거합니다.
+. *할당*을 선택합니다.
+
+
+.결과
+볼륨에서 스냅샷 정책이 제거되었습니다.

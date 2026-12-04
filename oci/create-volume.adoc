@@ -1,0 +1,101 @@
+---
+sidebar: sidebar 
+permalink: oci/create-volume.html 
+keywords: create volume, oci nss volume, flexvol, flexgroup, nfs, smb, cifs, iscsi, oci nss, oracle cloud infrastructure 
+summary: OCI NetApp Storage Service 스토리지 풀을 탐색한 후, NetApp Workload Factory에서 볼륨을 생성하여 데이터를 그룹화하고 클라이언트가 데이터에 액세스하는 방식을 제어하십시오. 
+---
+= NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨을 생성합니다.
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀을 탐색한 후, 데이터를 그룹화하기 위한 가상 리소스로 NetApp Workload Factory에서 볼륨을 생성하십시오.
+
+
+
+[[about-this-task]]
+== 이 작업 정보
+
+OCI NSS 볼륨은 데이터를 가상으로 그룹화하고, 데이터 저장 방식과 데이터 액세스 유형을 결정합니다. 볼륨에 저장되는 데이터는 주로 SSD 스토리지를 사용합니다. 볼륨의 계층화 정책에 따라 데이터는 용량 풀 스토리지도 사용할 수 있습니다. 볼륨 크기는 생성 시 설정하며, 나중에 변경할 수 있습니다.
+
+볼륨에 다음 프로토콜을 사용할 수 있습니다:
+
+* SMB/CIFS: Windows 운영 체제용 파일 스토리지 프로토콜
+* NFS: Unix 운영 체제용 파일 스토리지 프로토콜
+* iSCSI: 블록 스토리지 프로토콜
+
+
+
+
+[[before-you-begin]]
+== 시작하기 전에
+
+볼륨을 생성하기 전에 다음 필수 조건을 검토하십시오.
+
+* Workload Factory 콘솔에 OCI NSS 스토리지 풀이 있어야 합니다. link:create-discover-systems.html["OCI NSS 스토리지 시스템을 검색하는 방법을 알아보십시오"].
+* 스토리지 VM이 있어야 합니다. link:create-storage-vm.html["스토리지 VM을 생성하는 방법을 알아보세요"].
+* Workload Factory에서 link:add-credentials-oci.html["_생성 및 삭제_ 권한 정책을 사용하여 자격 증명을 부여합니다"^]해야 합니다.
+* 프로토콜 액세스를 위해 다음을 완료하십시오:
++
+** 볼륨에 대한 액세스를 구성하려면 링크를 연결해야 합니다. link:create-link.html["기존 링크를 연결하는 방법 또는 새 링크를 생성하고 연결하는 방법을 알아보십시오"]. 링크를 연결한 후 이 작업으로 돌아오십시오.
+** 선택한 프로토콜(SMB/CIFS, NFS 또는 iSCSI)에 대한 액세스 권한을 구성해야 합니다.
+
+
+
+
+
+
+[[create-a-volume]]
+== 볼륨 생성
+
+Workload Factory 콘솔에서 볼륨을 생성할 수 있습니다. 또한 Codebox에서 REST API를 사용하여 볼륨 생성을 자동화할 수 있습니다. link:../admin/use-codebox.html#how-to-use-codebox["Codebox를 활용한 자동화 방법을 알아보세요"].
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. *볼륨 생성*을 선택합니다.
+. 볼륨 생성 페이지의 일반 세부 정보에서 다음을 제공하십시오:
++
+** *스토리지 풀 세부 정보*:
++
+*** *테넌시*: 볼륨을 생성할 테넌시를 선택하십시오.
+*** *지역*: 볼륨을 생성할 지역을 선택하십시오.
+*** *스토리지 풀 이름*: 볼륨을 생성할 스토리지 풀을 선택하십시오.
+
+
+** *볼륨 상세 정보*:
+** *볼륨 이름*: 볼륨의 이름을 입력하십시오.
+** *스토리지 VM 이름*: 볼륨을 호스팅할 스토리지 VM을 선택하십시오.
+** *볼륨 스타일*: *FlexVol* 또는 *FlexGroup* 볼륨을 선택합니다.
++
+*** _FlexVol 볼륨_은 ONTAP에서 데이터를 관리할 수 있는 논리적 스토리지 유형입니다. FlexVol 볼륨 스타일은 기본적으로 선택되어 있습니다.
+*** _FlexGroup 볼륨_은 고성능과 자동 로드 분산 및 확장성을 제공하는 스케일아웃 NAS 컨테이너입니다. 여러 멤버 볼륨(구성 요소)으로 이루어져 있으며, 이 멤버들은 트래픽을 투명하게 공유합니다.
+
+
+** *볼륨 크기*: 볼륨 크기와 단위를 입력하십시오.
+
+
+. 효율성 및 보호 항목에 다음 세부 정보를 제공하십시오.
++
+** *스냅샷 정책*: 스냅샷 정책을 선택하여 스냅샷의 빈도와 보존 기간을 지정합니다. 기존 스냅샷 정책을 표시하려면 link:create-link.html["링크 연결"]해야 합니다.
+
+
+. 고급 구성에서 다음 세부 정보를 입력하십시오. 이 섹션의 필드는 선택한 볼륨 스타일에 따라 다릅니다.
++
+** *접합 경로*: 스토리지 VM의 네임스페이스에서 볼륨이 마운트된 위치를 입력합니다. 기본 접합 경로는  `/<volume-name>`입니다.
+** *애그리게이트 이름*: FlexVol 볼륨에만 해당됩니다. 새 볼륨을 호스팅할 애그리게이트를 선택하십시오.
+** *애그리게이트 목록*: FlexGroup 볼륨에만 해당됩니다. 애그리게이트를 추가하거나 제거합니다. 최소 애그리게이트 개수는 하나입니다.
+** *구성 요소 수*: FlexGroup 볼륨에만 해당됩니다. 애그리게이트당 구성 요소 수를 입력하십시오.
+
+
+. *생성*을 선택합니다.
+
+
+.관련 정보
+* link:view-volume-details.html["OCI NSS 볼륨 세부 정보 보기"]
+* link:manage-volume-capacity.html["OCI NSS 볼륨 용량 관리"]
+* link:manage-volume-settings.html["OCI NSS 볼륨 설정 관리"]
+* link:delete-volume.html["OCI NSS 볼륨 삭제"]
+

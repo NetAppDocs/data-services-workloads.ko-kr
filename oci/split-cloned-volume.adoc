@@ -1,0 +1,46 @@
+---
+sidebar: sidebar 
+permalink: oci/split-cloned-volume.html 
+keywords: split clone volume, split cloned volume, flexclone, flexvol volume, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 복제된 OCI NetApp Storage Service FlexVol 볼륨을 NetApp Workload Factory의 상위 볼륨에서 분리하여 복제본을 일반 읽기/쓰기 FlexVol 볼륨으로 만듭니다. 
+---
+= NetApp Workload Factory에서 복제된 OCI NetApp Storage Service 볼륨을 분할합니다
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+클론을 일반 읽기/쓰기 FlexVol 볼륨으로 만들기 위해 복제된 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) FlexVol 볼륨을 NetApp Workload Factory의 상위 볼륨에서 분할합니다.
+
+분할 중에는 클론과 상위에서 데이터에 액세스할 수 있습니다. 분할 프로세스는 메타데이터만 업데이트하며 최소한의 I/O를 필요로 합니다. 데이터 블록은 복사되지 않습니다.
+
+.이 작업 정보
+다음 조건은 클론 분할 작업에 적용됩니다:
+
+* 분할 작업 중에는 FlexClone 볼륨의 새 스냅샷을 생성할 수 없습니다.
+* FlexClone 볼륨이 데이터 보호 관계에 속해 있는 경우 FlexClone 볼륨을 상위 볼륨에서 분리할 수 없습니다.
+* 분할 중에 FlexClone 볼륨을 오프라인으로 전환하면 분할 작업이 일시 중단됩니다. FlexClone 볼륨을 다시 온라인 상태로 전환하면 분할 작업이 재개됩니다.
+* 분할 후에는 상위 FlexVol 볼륨과 클론 모두 볼륨 보장에 따라 결정된 전체 공간 할당이 필요합니다.
+* FlexClone 볼륨을 상위 볼륨에서 분리한 후에는 다시 결합할 수 없습니다.
+
+
+.시작하기 전에
+복제된 볼륨을 분할하기 전에 다음 요구 사항을 충족하십시오:
+
+* Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^] 해야 합니다.
+* 복제된 볼륨을 분할하려면 링크를 연결해야 합니다. link:create-link.html["기존 링크를 연결하는 방법 또는 새 링크를 생성하고 연결하는 방법을 알아보십시오"^]. 링크를 연결한 후 이 작업으로 돌아오십시오.
+* 분할 작업이 시작될 때 FlexClone 볼륨은 온라인 상태여야 합니다.
+* 분할이 성공하려면 상위 볼륨이 온라인 상태여야 합니다.
+
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 분할할 복제된 볼륨의 작업 메뉴를 선택합니다.
+. *데이터 보호 작업*을 선택한 다음 *복제된 볼륨 분할*을 선택합니다.
+. 볼륨 분할 대화 상자에서 분할을 확인합니다.
+
+
+.결과
+복제된 볼륨은 상위 볼륨에서 분리되어 볼륨 탐색기에 일반 FlexVol 볼륨으로 나타납니다.

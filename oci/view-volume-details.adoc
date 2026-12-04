@@ -1,0 +1,40 @@
+---
+sidebar: sidebar 
+permalink: oci/view-volume-details.html 
+keywords: view volumes, volume details, volumes explorer, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: OCI NetApp Storage Service 스토리지 풀의 볼륨과 해당 세부 정보를 NetApp Workload Factory Volumes 탐색기에서 확인하십시오. 
+---
+= OCI NetApp 스토리지 서비스 볼륨 세부 정보를 NetApp Workload Factory에서 보기
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 스토리지 풀의 볼륨과 해당 세부 정보를 NetApp Workload Factory에서 확인하여 각 볼륨이 어떻게 구성되어 있는지 확인할 수 있습니다.
+
+.시작하기 전에
+Workload Factory에서 link:add-credentials-oci.html["_보기, 계획 및 분석_ 권한 정책으로 자격 증명을 부여합니다."^] 해야 합니다.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기*를 선택합니다.
+. 볼륨 이름, 스토리지 풀, 스토리지 VM, 프로토콜 및 용량 등 세부 정보가 표시되는 볼륨 테이블을 검토하십시오.
+. 볼륨의 동작 메뉴를 선택한 다음 *기본 동작*을 선택하고 *볼륨 세부 정보 보기*를 선택합니다.
++
+볼륨 세부 정보는 다음 섹션을 포함합니다:
+
++
+** 일반 정보
+** 배포
+** 소비
+** 액세스
+** 보호
+
+
+
+
+.관련 정보
+* link:manage-volume-capacity.html["볼륨 용량 관리"]
+* link:manage-volume-settings.html["OCI NSS 볼륨 설정 관리"]
+

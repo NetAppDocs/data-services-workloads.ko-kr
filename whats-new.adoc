@@ -61,7 +61,7 @@ Workload Factory는 이제 FSx for ONTAP 파일 시스템에 대한 Well-Archite
 * *볼륨 용량 여유 공간*: Kubernetes 영구 볼륨을 지원하는 볼륨의 경우, 볼륨 크기를 조정하는 대신 영구 볼륨 클레임을 확장하거나 Trident _자동 증가 정책_을 사용하는 것이 좋습니다. 80% 임계값은 변경되지 않았습니다.
 
 
-link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html["FSx for ONTAP 파일 시스템에 대한 모범 사례 권장 사항을 자세히 알아보십시오."]=== Google Cloud NetApp Volumes 개선 사항
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html["FSx for ONTAP 파일 시스템에 대한 모범 사례 권장 사항을 자세히 알아보십시오."]
 
 
 
@@ -74,13 +74,96 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 ==== Flex Unified 스토리지 풀에서 볼륨 생성
 
-볼륨 탐색기에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다. 이를 통해 ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정할 수 있습니다.
+ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정하려면 Volumes Explorer에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다.
 
 파일 액세스 또는 블록 액세스 중 하나를 선택하십시오. 스토리지 풀에 대용량 볼륨이 활성화된 경우 블록 액세스를 사용할 수 없습니다.
 
 볼륨 생성은 페이지를 떠난 후에도 계속 진행됩니다. 생성에 실패하면 Tracker에 실패 내용이 표시됩니다.
 
 link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html["볼륨을 만드는 방법을 알아보세요"]
+
+
+
+[[oci-netapp-storage-service-enhancements]]
+=== OCI NetApp 스토리지 서비스 개선 사항
+
+OCI NetApp 스토리지 서비스에 다음과 같은 개선 사항이 제공됩니다.
+
+
+
+==== OCI NSS 스토리지 풀을 위한 스토리지 VM 생성
+
+이제 Workload Factory의 리소스 페이지에서 OCI NSS 스토리지 풀용 스토리지 VM을 생성할 수 있습니다. 이름,  `vsadmin` 사용자의 암호, 루트 볼륨 보안 스타일을 입력하고, 선택적으로 태그를 추가합니다. Workload Factory가 스토리지 풀에 대해 읽기 전용 ONTAP 사용자를 생성한 경우, 새 스토리지 VM에 대한 읽기 전용 사용자도 생성합니다. 이 작업에는 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["스토리지 VM을 생성하는 방법을 알아보세요"]
+
+
+
+==== OCI NSS 스토리지 풀 태그 관리
+
+이제 인벤토리에서 OCI NSS 스토리지 풀에 태그를 추가, 편집 및 제거하여 리소스를 분류할 수 있습니다. 이 작업을 수행하려면 _운영 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["스토리지 풀 태그를 관리하는 방법을 알아보십시오"]
+
+
+
+==== OCI NSS 스토리지 풀에 대한 SSD 용량 조정
+
+이제 사용량이 임계값을 초과할 때 OCI NSS 스토리지 풀의 SSD 스토리지 용량을 수동으로 늘리거나, 더 이상 용량이 필요하지 않을 때 줄여서 비용을 절감할 수 있습니다. 이 작업에는 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["스토리지 풀 용량을 조정하는 방법을 알아보세요"]
+
+
+
+==== OCI NSS 스토리지 풀을 위한 자동 inode 관리
+
+이제 Workload Factory에서 볼륨의 inode를 자동으로 관리할 수 있으므로 수동으로 모니터링할 필요가 없습니다. Workload Factory는 30분마다 스토리지 풀을 스캔합니다. 자동 inode 관리는 사용자가 설정한 경고 임계값, 임계값 증가 및 증분 증가 값을 기반으로 볼륨당 inode(파일) 수를 허용 한도까지 늘립니다.
+
+이 기능을 사용하려면 _운영 및 복구_ 권한 정책이 있는 링크와 자격 증명이 필요합니다.
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["자동 inode 관리를 활성화하는 방법을 알아보세요"]
+
+
+
+==== OCI NSS 볼륨 생성, 보기 및 삭제
+
+이제 Workload Factory의 볼륨 탐색기에서 OCI NSS 볼륨을 생성, 조회 및 삭제할 수 있습니다. 볼륨을 생성할 때 스토리지 VM, 볼륨 스타일, 크기, 파일 액세스(NFS, SMB/CIFS 또는 둘 다) 또는 블록 액세스(iSCSI)를 선택하고 스토리지 효율성, 스냅샷 정책 및 계층화 정책을 설정합니다. 볼륨을 열어 세부 정보를 확인하고 마운트 명령을 복사하여 NFS 클라이언트 또는 SMB/CIFS 공유로 볼륨을 마운트할 수 있습니다. 볼륨을 생성하고 삭제하려면 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.
+
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html["볼륨을 만드는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html["볼륨 상세 정보를 확인하는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["마운트 명령어를 보는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html["볼륨을 삭제하는 방법을 알아보세요"]
+
+
+
+
+==== OCI NSS 볼륨 설정 및 용량 관리
+
+이제 볼륨 탐색기에서 OCI NSS 볼륨에 대한 다음 설정을 관리할 수 있습니다. 이러한 작업을 수행하려면 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.
+
+* *볼륨 설정*: 워크로드 변경, 마운트 지점(접합 경로) 관리, 볼륨 태그 편집, 스토리지 효율성 켜기/끄기 등을 할 수 있습니다.
+* *볼륨 용량*: 볼륨의 프로비저닝된 크기를 늘리거나 줄이거나, 볼륨 자동 확장을 켜서 볼륨을 최대 크기까지 자동으로 확장합니다.
+* *스냅샷 정책*: 볼륨에 스냅샷 정책을 할당하거나 제거합니다.
+* *티어링 정책*: SSD 스토리지 티어와 용량 풀 스토리지 티어 간에 데이터를 이동하는 티어링 정책을 변경합니다.
+* *NFS 엑스포트 정책*: 어떤 NFS 클라이언트가 볼륨에 액세스할 수 있는지, 그리고 어떤 액세스 권한을 갖는지 제어합니다.
+* *SMB/CIFS 공유*: SMB/CIFS 공유를 생성, 변경 및 삭제하고, 어떤 사용자 및 그룹이 액세스할 수 있는지 제어합니다.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html["볼륨 설정을 관리하는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html["볼륨 용량 관리 방법을 알아보십시오"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["스냅샷 정책을 할당하는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html["티어링 정책을 변경하는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html["NFS 내보내기 정책을 관리하는 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html["SMB/CIFS 공유를 관리하는 방법을 알아보세요"]
+
+
+
+
+==== OCI NSS 볼륨을 복제하고 클론을 분할합니다
+
+이제 OCI NSS 볼륨을 복제하여 사용자에게 운영 데이터에 대한 액세스 권한을 부여하지 않고도 테스트용 읽기/쓰기 복사본을 만들 수 있습니다. 복제본을 독립적인 볼륨으로 만들려면 상위 볼륨에서 분할하십시오. 복제에는 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.
+
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["볼륨 복제 방법을 알아보세요"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["복제된 볼륨을 분할하는 방법을 알아보세요"]
+
 
 
 

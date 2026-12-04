@@ -5797,15 +5797,6 @@
   <block id="b0a258495ff7914159ee31c5bc308ce5" category="summary">Workload Factory가 OCI 계정의 클라우드 리소스를 배포하고 관리하는 데 필요한 권한을 갖도록 Oracle Cloud Infrastructure(OCI) 자격 증명을 추가하십시오.</block>
   <block id="31a458e3ebcad8e83df396cb94b7e137" category="doc">NetApp Workload Factory에 Oracle Cloud Infrastructure 자격 증명을 추가합니다.</block>
   <block id="e7b94797ac71ef44aef1582145e285b0" category="inline-link-macro">OCI NetApp 스토리지 서비스에 대한 권한</block>
-  <block id="2ac5e27aa659e4bf9a1caa592caf72df" category="paragraph"><block ref="2ac5e27aa659e4bf9a1caa592caf72df" category="inline-link-macro-rx"></block></block>
-  <block id="fb482696563c35334245d920f1b1c76b" category="paragraph">자격 증명 페이지에서 기존 Workload Factory 계정에 자격 증명을 추가할 수 있습니다. 이는 Workload Factory에 클라우드 환경 내의 리소스 및 프로세스를 관리하는 데 필요한 권한을 제공합니다.</block>
-  <block id="9dc13218df3cac1aff8552e9b4c051ed" category="paragraph">Oracle Cloud Infrastructure 계정에 로그인하려면 자격 증명이 필요합니다.</block>
-  <block id="9d9d9dc7d502134500ba6efdf77757ab" category="list-text">Oracle Cloud Infrastructure NetApp 스토리지 서비스 자격 증명 추가 페이지에서 다음을 수행하십시오:</block>
-  <block id="154220d11fd66b2592d7fb4c49df9839" category="list-text">_권한 구성_에서 Oracle Cloud Infrastructure NetApp Storage Service 자격 증명에 적합한 권한을 선택하십시오. *보기, 계획 및 분석* 권한이 기본값입니다. 이 권한 정책을 사용하면 OCI NSS 스토리지 풀을 보고, 시스템 상태를 확인하고, 시스템에 대한 아키텍처 분석을 수행하고, 비용 절감 방안을 살펴볼 수 있습니다.</block>
-  <block id="2ec7c2575beed1a67cf642a7c24870cf" category="list-text">Oracle Cloud Console을 사용하여 제공된 수동 단계를 따라 OCI NSS 자격 증명에 대한 권한 구성을 완료하십시오.</block>
-  <block id="0a6de9bf31358fdbcf705a45e96ae224" category="list-text">_자격 증명 이름_ 아래에 이 자격 증명에 사용할 이름을 입력하고 테넌시 OCID를 입력합니다.</block>
-  <block id="972a4029114d68490913b274f8c460d5" category="inline-link-macro">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp 스토리지 서비스를 빠르게 시작하는 방법입니다.</block>
-  <block id="ed071a2a6bb30f3fd333150f6dbfd208" category="paragraph"><block ref="ed071a2a6bb30f3fd333150f6dbfd208" category="inline-link-macro-rx"></block></block>
   <block id="7bbace75db44b717b0ce9f5f916ea177" category="doc">NetApp Console에서 Oracle Cloud Infrastructure NetApp 스토리지 서비스 시스템을 생성하거나 검색합니다</block>
   <block id="8080238bef7e394ebde429d0b0350f39" category="paragraph">NetApp 콘솔에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 시스템을 검색하고 볼륨 및 추가 데이터 서비스를 관리하십시오.</block>
   <block id="426e924adb2bfc6580aff49868fd2947" category="paragraph">Workload Factory에서 OCI NSS 환경에 대한 자격 증명을 제공하십시오.</block>
@@ -5910,36 +5901,25 @@
   <block id="060a6c935387a5244206b2aca9540019" category="inline-link-macro">Workload Factory용 OCI NSS 지원 받기</block>
   <block id="c77109f36057da14691d73bb00700a9f" category="paragraph">Workload Factory 또는 Workload Factory 애플리케이션 및 서비스에 대한 일반적인 질문은 <block ref="982c40246f3e2a64d985c0989e01ce4c" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
   <block id="00a742d7710bd99f985ff51bd5422d29" category="doc">NetApp Workload Factory용 OCI NetApp 스토리지 서비스 권한</block>
-  <block id="ab89fa5d95ec9e98e1b3ddd7508350bb" category="paragraph">NetApp Workload Factory를 사용하여 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 리소스를 관리하는 데 필요한 권한을 검토하십시오.</block>
   <block id="f131485bbd792d42b78dbe86e4dcb3b9" category="section-title">Workload Factory가 OCI NetApp 스토리지 서비스 권한을 사용하는 방법</block>
-  <block id="52faafb6f135df7f5949c2310a2248a4" category="paragraph">테넌트 간 정책을 생성하여 Workload Factory ID를 테넌트에 허용하면 Workload Factory는 해당 NetApp ID로 OCI API를 호출하고 OCI는 사용자가 부여한 권한에 대해 각 요청을 확인합니다.</block>
   <block id="2c69f5ac12d6b3540f4b24adcb2d9f64" category="paragraph">사용자 비밀번호나 API 키를 공유하지 않습니다. 액세스는 정책이 유효한 동안에만 유지됩니다.</block>
   <block id="c149d01ce32f7700a9007390460f7136" category="section-title">교차 테넌시 신뢰</block>
-  <block id="9e4c70f5ee944fa757cdabd88ee54368" category="paragraph">NetApp은(는) NetApp 소유의 OCI 테넌시에서 <block ref="f63a6c03aa486b2bcf7020e121191309" prefix=" " category="inline-code"></block> 그룹을 운영합니다. 사용자는 테넌시 루트 구획에 교차 테넌시 정책을 설정하여 해당 그룹에 사용자의 테넌시 내에서 제한적이고 명확한 권한 집합을 부여합니다. 모든 OCI API 호출은 요청별로 이 계약에 따라 평가되며, 사용자는 언제든지 이를 감사하고 취소할 수 있습니다.</block>
   <block id="9f1bb665162d1ac47439a073242e87ca" category="section-title">OCI NetApp 스토리지 서비스 테넌시</block>
   <block id="b7c8db3c1f60fd0774858394d52c037b" category="paragraph">OCI NSS의 기본 테넌시는 OCI 테넌시의 테넌시 루트 구획입니다.</block>
-  <block id="01178c486e98991e9df217b213ed7721" category="paragraph">선택적으로, 최소 권한이 필요한 경우 각 줄에서 in tenancy를 in compartment &lt;name&gt;(으)로 바꿀 수 있습니다.</block>
   <block id="61e42791721725c6e13fd64dedf2ad87" category="section-title">OCI NSS용 IAM 정책</block>
   <block id="213eaa02929f208b73900695b654219e" category="paragraph">Workload Factory는 Workload Factory 서비스를 허용하는 교차 테넌트 정책을 추가한 후에만 Oracle Cloud Infrastructure(OCI) 테넌트에 액세스합니다.</block>
-  <block id="ece4fafc75ea75910b5407986e50c348" category="paragraph">테넌시의 루트 구획에 해당 정책을 생성합니다. 정책에는 Workload Factory가 사용할 수 있는 정확한 권한이 나열됩니다. 각 API 요청은 이 정책에 따라 검사됩니다. OCI 콘솔에서 정책을 검토하고 언제든지 취소하여 액세스를 중지할 수 있습니다.</block>
-  <block id="64f17942cb23b1510ac99c4142cc9fae" category="paragraph">다음 권한 정책을 사용할 수 있습니다.</block>
   <block id="489ede7575f6c80f3e425ffe64965d18" category="list-text">*보기, 계획 및 분석*: OCI NetApp 스토리지 서비스 리소스를 보고, 시스템 상태를 파악하고, 시스템에 최적화된 분석을 받고, 비용 절감 방안을 모색하세요.</block>
   <block id="30e6fb36b1d97dc198b1ca8cb6e1cbab" category="paragraph">필수 정책을 확인하세요:</block>
   <block id="c982909176b868920ed1a1175d54dd9d" category="example-title">OCI NetApp 스토리지 서비스에 대한 권한 정책</block>
   <block id="56131bea98479c82718c6993319a2a3c" category="open-title">보기, 계획 및 분석</block>
-  <block id="725c8e070733286a961496456a1e7e7a" category="summary">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service를 몇 단계만으로 시작할 수 있습니다.</block>
-  <block id="e7eedef49aec1304d7b6e635357cf103" category="doc">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp 스토리지 서비스 빠른 시작</block>
-  <block id="4921b955e2ee790fb36dea7d888abc3d" category="paragraph">자격 증명 및 권한을 추가하고, 필요한 경우 링크를 생성하고, 스토리지 시스템을 생성하거나 검색하여 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS)를 시작하십시오.</block>
   <block id="51e2ade1c8d95d7f0f67d863179b93df" category="inline-link-macro">계정에 자격 증명 추가</block>
   <block id="290a812b6a2763487fb9805ae3edcc9f" category="inline-link-macro">보기, 계획 및 분석</block>
   <block id="728a221143ba043fd0f57efb7223a156" category="paragraph">기본 <block ref="5ac42561767f3951cc6f464c1ccfc0f3" category="inline-link-macro-rx"></block> 권한 정책을 선택하십시오.</block>
   <block id="34fa64212b217b9064088a993c30cfe4" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> 링크 생성</block>
-  <block id="d84904d78ae424f99e87f871ad0cd2e5" category="paragraph">이 단계는 선택 사항입니다. NetApp Console에서 일부 관리 작업을 수행하려면 NetApp Workload Factory 링크가 필요합니다. _링크_는 OCI Functions를 활용하여 OCI NSS 시스템과의 신뢰 관계 및 연결을 생성합니다.</block>
   <block id="9c9615ca6e0af9502cc98059b81bef58" category="inline-link-macro">OCI NSS 관리에 콘솔 에이전트 또는 링크가 필요한 시점을 알아보십시오.</block>
   <block id="dd8cbb1778b58968648f91f77dd40363" category="list-text"><block ref="dd8cbb1778b58968648f91f77dd40363" category="inline-link-macro-rx"></block></block>
   <block id="3e4d9afeda63d9c23b77fdd72a5bbbc8" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block> OCI NetApp 스토리지 서비스 시스템 검색 또는 추가</block>
   <block id="004e66ed3b49ff2f32e5be45bdea53ba" category="inline-link-macro">OCI NSS 스토리지 시스템을 검색하는 방법을 알아보십시오</block>
-  <block id="0803d39cc5426db4ef3948a0fa42d6a0" category="paragraph">Workload Factory에서 OCI NSS 리소스 관리를 시작하기 위해 스토리지 풀을 검색합니다. <block ref="7532dfde8c533672ea63a5b546224a97" category="inline-link-macro-rx"></block>에서 *Storage*, *Management*, *Discoverable systems*를 차례로 선택합니다. <block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>.</block>
   <block id="f1c17e494ae8da9060768e6d7c375371" category="paragraph">스토리지 인벤토리에 스토리지 풀이 있으면 OCI NSS 리소스 관리를 시작할 수 있습니다.</block>
   <block id="df3d826b639dd614f0fae940d9ebee78" category="summary">NetApp 기술 지원으로 지원 케이스를 열기 전에 NetApp Console에 NetApp Support Site 계정을 추가하고 지원을 등록해야 합니다.</block>
   <block id="277894237bef57e14299dc8b3b8b5f13" category="doc">NetApp Console을 통해 지원을 등록합니다.</block>
@@ -6239,8 +6219,6 @@
   <block id="ba1aed8913644f1ebd2b60ecd5599879" category="sidebar">스토리지 풀 구성 개선</block>
   <block id="4303f753570e8fba32aea57b86a4b9f9" category="sidebar">OCI NetApp 스토리지 서비스에 대해 알아보십시오</block>
   <block id="bb370c709a02cc6f44a0d37080532202" category="sidebar">OCI 자격 증명 추가</block>
-  <block id="ccdeac304ef31fcb495610251fd74313" category="sidebar">OCI 스토리지 시스템 검색</block>
-  <block id="46ecf5db136059b8b4861ab4f9d3fa2c" category="sidebar">OCI 스토리지 시스템에 연결합니다</block>
   <block id="86068ac7e84ebb6bfbc5a670487b48ed" category="sidebar">OCI NetApp 스토리지 서비스에 대한 권한 참조</block>
   <block id="32b4eab38fa52d3797017237d916e169" category="sidebar">잘 설계된 워크로드를 구축하고 운영합니다</block>
   <block id="2e0c4c64c2671f5575eb184e577dcdae" category="sidebar">Tracker를 사용하여 운영 상황을 모니터링하세요</block>
@@ -6255,7 +6233,6 @@
   <block id="733ae60890dc5503303e1f5780ac5c9b" category="sidebar">Codebox를 사용하여 코드를 생성하세요</block>
   <block id="4ab00ae468588a563b956d814954695d" category="sidebar">CloudShell 사용</block>
   <block id="25f033e226552b2f5ae002edb8e5fd2f" category="sidebar">자격 증명 제거</block>
-  <block id="24974380365a2e3e3af1d901b4f56526" category="paragraph"><block ref="8e78b98d3ec3e8310cb1961b36d417e0" category="inline-link-macro-rx"></block>. 여기에는 워크로드 기능 선택 및 필요한 권한에 대한 IAM 정책 생성이 포함됩니다.</block>
   <block id="309e95695e9929bae28088a2259c1445" category="paragraph">NetApp Console을 사용하여 Workload Factory 알림을 구성할 수 있습니다.</block>
   <block id="4ecef83a6c0c3ac1ae349c42700f3f4d" category="paragraph">사용 가능한 알림 옵션은 다음과 같습니다. * *알림*: NetApp Console의 종 모양 아이콘 아래에 표시되는 알림을 보내도록 Workload Factory를 구성합니다. * *이메일*: Amazon SNS 구성 없이 계정과 연결된 모든 이메일 주소로 알림을 수신하도록 NetApp Console에서 이메일 알림을 활성화합니다. * *Amazon SNS*: Workload Factory가 Amazon SNS 주제로 알림을 보내도록 구성합니다.</block>
   <block id="3dba14348891216cbb525a2715282a3a" category="paragraph">NetApp Console에서 토픽으로 알림을 보내도록 구성한 후, Amazon SNS 설명서의 <block ref="88c7b6108316e02c36e39863bedc2019" category="inline-link-rx"></block>를 따라 해당 토픽을 구독하여 Workload Factory에서 알림을 수신할 수 있도록 하십시오.</block>
@@ -6967,7 +6944,6 @@
   <block id="ed39d7e152de2ada740ccd3a78afc0bb" category="list-text">OCI NSS 시스템의 잘 설계된 대시보드의 구성에서 환경에 적용되지 않는 구성을 선택하십시오.</block>
   <block id="8b253c1d4259c21c8314fc85adcb31d6" category="section-title">2026년 11월 1일</block>
   <block id="b6109a32079ec6b1674d08deef3b061a" category="sidebar">OCI NetApp 스토리지 서비스에 대한 구성 분석</block>
-  <block id="ccffb8af48fec4f0b06bcd53e8686fea" category="sidebar">OCI NetApp 스토리지 서비스 구성을 개선하십시오</block>
   <block id="a2e83c1dd25f125287b17739cb38fd88" category="paragraph">SSD 스토리지 계층의 사용률은 80%를 초과해서는 안 됩니다. 이 임계값을 초과하면 용량 풀 스토리지 계층의 데이터 읽기 및 쓰기에 영향을 미치고 파일 시스템의 처리량 용량이 감소할 수 있습니다. 용량이 부족해지면 데이터 볼륨은 읽기 전용이 됩니다. 새 데이터를 쓰려는 서비스도 실패합니다.</block>
   <block id="1e1ba6e3e89c5c46a8b08f6bb7ca5b1e" category="paragraph">시작하려면 ng-CyberVault@netapp.com으로 이메일을 보내십시오.</block>
   <block id="377ba154ccba26a0c8629b61ddb6ed8e" category="doc">사이버 볼트를 사용하여 OCI NetApp 스토리지 서비스 데이터를 보호하십시오.</block>
@@ -6975,7 +6951,6 @@
   <block id="1d36752b389e26db7ea175cfa8c55520" category="paragraph">OCI NetApp 스토리지 서비스는 사이버 금고의 소스 및 대상으로 지원됩니다.</block>
   <block id="aef8b94004154212084538bcd066fcd4" category="sidebar">FSx for ONTAP 권한</block>
   <block id="84dd6c967c118d2d788a5e553796a8d0" category="sidebar">Workload Factory에서 OCI NetApp 스토리지 서비스를 사용하십시오</block>
-  <block id="ce58205871372f591193549c18437f34" category="sidebar">OCI NetApp 스토리지 서비스 리소스를 관리합니다.</block>
   <block id="07cf94dbd86831dbe155ce2ae452142d" category="paragraph"><block ref="07cf94dbd86831dbe155ce2ae452142d" category="inline-link-macro-rx"></block></block>
   <block id="9f67b96a0ca41faa533cd001e1dfb1b1" category="paragraph"><block ref="9f67b96a0ca41faa533cd001e1dfb1b1" category="inline-link-macro-rx"></block></block>
   <block id="4581a492524b9d4a93455495044ffad0" category="paragraph"><block ref="4581a492524b9d4a93455495044ffad0" category="inline-link-macro-rx"></block></block>
@@ -7215,7 +7190,6 @@
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">로그인 자격 증명 토큰을 갱신해야 하는 경우 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에 *자격 증명 업데이트* 옵션이 있습니다.</block>
   <block id="07c9285469e0d412a015459c6b074028" category="paragraph">이러한 개선 사항은 볼륨 생성을 지원합니다.</block>
   <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Flex Unified 스토리지 풀에서 볼륨 생성</block>
-  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">볼륨 탐색기에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다. 이를 통해 ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정할 수 있습니다.</block>
   <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">파일 액세스 또는 블록 액세스 중 하나를 선택하십시오. 스토리지 풀에 대용량 볼륨이 활성화된 경우 블록 액세스를 사용할 수 없습니다.</block>
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">볼륨 생성은 페이지를 떠난 후에도 계속 진행됩니다. 생성에 실패하면 Tracker에 실패 내용이 표시됩니다.</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
@@ -7246,7 +7220,6 @@
   <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*볼륨 스타일*: SAP HANA 데이터, 로그 및 공유 볼륨에는 FlexVol 볼륨을 권장합니다.</block>
   <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 최대 전송 크기*: SAP HANA를 서비스하는 스토리지 VM의 경우 NFS TCP 최대 전송 크기를 262144로 설정하는 것이 좋습니다.</block>
   <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*서브넷 배치*: SAP HANA를 실행하는 EC2 인스턴스를 SAP HANA 볼륨이 저장된 파일 시스템과 동일한 서브넷에 배포하는 것이 좋습니다.</block>
-  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*애플리케이션 일관성 스냅샷*: SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 SAP HANA 데이터 볼륨을 보호하는 것이 좋습니다.</block>
   <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*콜드 데이터 티어링*: 활성 데이터베이스 데이터가 고성능 스토리지에 유지되도록 SAP HANA 데이터, 로그 및 공유 볼륨에 대해 "없음" 티어링 정책을 권장합니다.</block>
   <block id="ca101be566f8341257f265f448aad86e" category="section-title">잘 설계된 아키텍처 분석에서 Kubernetes 워크로드에 대한 새로운 권장 사항</block>
   <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory는 이제 FSx for ONTAP 파일 시스템에 대한 Well-Architected 분석에 다음 Kubernetes 구성을 포함합니다:</block>
@@ -7257,7 +7230,6 @@
   <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*볼륨 개수*: 파일 시스템의 볼륨 제한에 도달하기 전에 볼륨 수를 줄이는 것이 좋습니다. 이렇게 하면 Kubernetes가 제한에 도달한 후 새 영구 볼륨을 생성할 수 있습니다.</block>
   <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*볼륨 용량 여유 공간*: Kubernetes 영구 볼륨을 지원하는 볼륨의 경우, 볼륨 크기를 조정하는 대신 영구 볼륨 클레임을 확장하거나 Trident _자동 증가 정책_을 사용하는 것이 좋습니다. 80% 임계값은 변경되지 않았습니다.</block>
   <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">FSx for ONTAP 파일 시스템에 대한 모범 사례 권장 사항을 자세히 알아보십시오.</block>
-  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumes 개선 사항</block>
   <block id="fe76b84307ab401a94c085daf29d2b48" category="paragraph">데이터베이스 환경에서는 NetApp SnapCenter와 함께 애플리케이션 정합성 보장 스냅샷을 사용하여 특정 시점의 볼륨 데이터에 대한 정확하고 안정적인 스냅샷을 생성하십시오. 이를 통해 애플리케이션을 원활하게 실행하고 데이터를 안전하게 보호할 수 있습니다. SnapCenter는 백업을 간소화하고 데이터를 신속하고 정확하게 복원하도록 지원하여 다운타임을 줄이고 가장 중요한 워크로드를 보호합니다. SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 애플리케이션 정합성 보장 스냅샷으로 SAP HANA 데이터 볼륨을 보호하십시오.</block>
   <block id="71221204af18fb469d7174f96adb6d13" category="list-text">*단일 가용 영역 배포*</block>
   <block id="887a8f9cf3ffb3653885eda92ecd40ac" category="paragraph">SAP HANA 데이터 및 로그 볼륨은 단일 가용 영역(Single-AZ) 파일 시스템에 배치합니다. 가용 영역 배포는 볼륨이 저장된 파일 시스템에 따라 설정됩니다.</block>
@@ -7290,4 +7262,341 @@
   <block id="e189c333962545340642fba6bd3149c2" category="paragraph">SAP HANA 데이터, 로그 및 공유를 위해 별도의 볼륨을 생성합니다. <block ref="07f171ac303b8ba0315395f16787cbcd" prefix=" " category="inline-code"></block> 및 <block ref="e0f3b24325a23b181dd85df97e9bff05" prefix=" " category="inline-code"></block>에는 각각 자체 볼륨이 필요합니다. <block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block> 및 <block ref="ff0c9bc404603e49b1b7a997946668c1" prefix=" " category="inline-code"></block>는 볼륨을 공유할 수 있습니다.</block>
   <block id="5dfa35dc1dc2cbd9769017d0250a31d9" category="list-text">*서브넷 배치*</block>
   <block id="cbb311b75b82ef4c8b96d795258fbed1" category="paragraph">SAP HANA를 실행하는 EC2 인스턴스를 볼륨이 저장된 파일 시스템과 동일한 서브넷(파일 시스템의 기본 서브넷)에 배포하십시오.</block>
+  <block id="8b61aefca4adb19728c3941192fc8751" category="list-text">*애플리케이션 일관성 스냅샷*: SAP HANA용 SnapCenter 플러그인 또는 SAP HANA 데이터 스냅샷을 사용하여 SAP HANA 데이터 볼륨을 보호하는 것이 좋습니다.</block>
+  <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
+  <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">ONTAP CLI 또는 REST API를 사용하지 않고 스토리지를 설정하려면 Volumes Explorer에서 Ready Flex Unified ONTAP 스토리지 풀에 볼륨을 생성할 수 있습니다.</block>
+  <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">OCI NetApp 스토리지 서비스에 다음과 같은 개선 사항이 제공됩니다.</block>
+  <block id="c6878699c99ea623e1ac0c9f1cccccb1" category="section-title">OCI NSS 스토리지 풀을 위한 스토리지 VM 생성</block>
+  <block id="b5a2ba70fec927d41da504c1a1b94fa2" category="paragraph">이제 Workload Factory의 리소스 페이지에서 OCI NSS 스토리지 풀용 스토리지 VM을 생성할 수 있습니다. 이름, <block ref="6173aa5206484b5224450952747c7148" prefix=" " category="inline-code"></block> 사용자의 암호, 루트 볼륨 보안 스타일을 입력하고, 선택적으로 태그를 추가합니다. Workload Factory가 스토리지 풀에 대해 읽기 전용 ONTAP 사용자를 생성한 경우, 새 스토리지 VM에 대한 읽기 전용 사용자도 생성합니다. 이 작업에는 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">스토리지 VM을 생성하는 방법을 알아보세요</block>
+  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
+  <block id="d1b7b3559a87769b452b33f8081d1d48" category="section-title">OCI NSS 스토리지 풀 태그 관리</block>
+  <block id="1a0b3a7cd5fe5690d41ef9ddb3e30f0d" category="paragraph">이제 인벤토리에서 OCI NSS 스토리지 풀에 태그를 추가, 편집 및 제거하여 리소스를 분류할 수 있습니다. 이 작업을 수행하려면 _운영 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">스토리지 풀 태그를 관리하는 방법을 알아보십시오</block>
+  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
+  <block id="285aa347cdfcfef9fbe6a32ea31dc8a0" category="section-title">OCI NSS 스토리지 풀에 대한 SSD 용량 조정</block>
+  <block id="3229385b5b16476d500d55bb3f1faa29" category="paragraph">이제 사용량이 임계값을 초과할 때 OCI NSS 스토리지 풀의 SSD 스토리지 용량을 수동으로 늘리거나, 더 이상 용량이 필요하지 않을 때 줄여서 비용을 절감할 수 있습니다. 이 작업에는 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="dcbb4ab71981bd3d5731bf28b78aef20" category="inline-link-macro">스토리지 풀 용량을 조정하는 방법을 알아보세요</block>
+  <block id="8f109fb033a4cee81f43fd01b0632aad" category="paragraph"><block ref="8f109fb033a4cee81f43fd01b0632aad" category="inline-link-macro-rx"></block></block>
+  <block id="6e8ef2300071dcb26790eb7a0a5b34e0" category="section-title">OCI NSS 스토리지 풀을 위한 자동 inode 관리</block>
+  <block id="e4749fd037f25272125ed70aa49f986f" category="paragraph">이제 Workload Factory에서 볼륨의 inode를 자동으로 관리할 수 있으므로 수동으로 모니터링할 필요가 없습니다. Workload Factory는 30분마다 스토리지 풀을 스캔합니다. 자동 inode 관리는 사용자가 설정한 경고 임계값, 임계값 증가 및 증분 증가 값을 기반으로 볼륨당 inode(파일) 수를 허용 한도까지 늘립니다.</block>
+  <block id="2237c48bb016f9ba75d5770e91ec6c4e" category="paragraph">이 기능을 사용하려면 _운영 및 복구_ 권한 정책이 있는 링크와 자격 증명이 필요합니다.</block>
+  <block id="93c331f8f93d3d1cbb29d68c56226852" category="inline-link-macro">자동 inode 관리를 활성화하는 방법을 알아보세요</block>
+  <block id="d98bd023d542c45e8f32da54e35be53c" category="paragraph"><block ref="d98bd023d542c45e8f32da54e35be53c" category="inline-link-macro-rx"></block></block>
+  <block id="120337e726f740d154cd27ef461cb86d" category="section-title">OCI NSS 볼륨 생성, 보기 및 삭제</block>
+  <block id="6afe7dde9c88adcd029c2beb46f9c463" category="paragraph">이제 Workload Factory의 볼륨 탐색기에서 OCI NSS 볼륨을 생성, 조회 및 삭제할 수 있습니다. 볼륨을 생성할 때 스토리지 VM, 볼륨 스타일, 크기, 파일 액세스(NFS, SMB/CIFS 또는 둘 다) 또는 블록 액세스(iSCSI)를 선택하고 스토리지 효율성, 스냅샷 정책 및 계층화 정책을 설정합니다. 볼륨을 열어 세부 정보를 확인하고 마운트 명령을 복사하여 NFS 클라이언트 또는 SMB/CIFS 공유로 볼륨을 마운트할 수 있습니다. 볼륨을 생성하고 삭제하려면 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
+  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">볼륨 상세 정보를 확인하는 방법을 알아보세요</block>
+  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
+  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">마운트 명령어를 보는 방법을 알아보세요</block>
+  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
+  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">볼륨을 삭제하는 방법을 알아보세요</block>
+  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
+  <block id="62057409a56a93a8da19607fa9b0cf4f" category="section-title">OCI NSS 볼륨 설정 및 용량 관리</block>
+  <block id="96e2eb3b4b5377a35140d78085fd028a" category="paragraph">이제 볼륨 탐색기에서 OCI NSS 볼륨에 대한 다음 설정을 관리할 수 있습니다. 이러한 작업을 수행하려면 _작업 및 복구_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*볼륨 설정*: 워크로드 변경, 마운트 지점(접합 경로) 관리, 볼륨 태그 편집, 스토리지 효율성 켜기/끄기 등을 할 수 있습니다.</block>
+  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*볼륨 용량*: 볼륨의 프로비저닝된 크기를 늘리거나 줄이거나, 볼륨 자동 확장을 켜서 볼륨을 최대 크기까지 자동으로 확장합니다.</block>
+  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*스냅샷 정책*: 볼륨에 스냅샷 정책을 할당하거나 제거합니다.</block>
+  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*티어링 정책*: SSD 스토리지 티어와 용량 풀 스토리지 티어 간에 데이터를 이동하는 티어링 정책을 변경합니다.</block>
+  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*NFS 엑스포트 정책*: 어떤 NFS 클라이언트가 볼륨에 액세스할 수 있는지, 그리고 어떤 액세스 권한을 갖는지 제어합니다.</block>
+  <block id="d44f340d404def9855371ff243666f02" category="list-text">*SMB/CIFS 공유*: SMB/CIFS 공유를 생성, 변경 및 삭제하고, 어떤 사용자 및 그룹이 액세스할 수 있는지 제어합니다.</block>
+  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">볼륨 설정을 관리하는 방법을 알아보세요</block>
+  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
+  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">볼륨 용량 관리 방법을 알아보십시오</block>
+  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
+  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">스냅샷 정책을 할당하는 방법을 알아보세요</block>
+  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
+  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">티어링 정책을 변경하는 방법을 알아보세요</block>
+  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
+  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">NFS 내보내기 정책을 관리하는 방법을 알아보세요</block>
+  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
+  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">SMB/CIFS 공유를 관리하는 방법을 알아보세요</block>
+  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
+  <block id="595240e9f1d5741613bd8960c3c06ef8" category="section-title">OCI NSS 볼륨을 복제하고 클론을 분할합니다</block>
+  <block id="0537da1ebe0bdd6ef2203a0072f6e2b6" category="paragraph">이제 OCI NSS 볼륨을 복제하여 사용자에게 운영 데이터에 대한 액세스 권한을 부여하지 않고도 테스트용 읽기/쓰기 복사본을 만들 수 있습니다. 복제본을 독립적인 볼륨으로 만들려면 상위 볼륨에서 분할하십시오. 복제에는 _생성 및 삭제_ 권한 정책이 있는 자격 증명이 필요합니다.</block>
+  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">볼륨 복제 방법을 알아보세요</block>
+  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
+  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">복제된 볼륨을 분할하는 방법을 알아보세요</block>
+  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
+  <block id="de09c1cb76147b9489ad4fcc5c3c964a" category="summary">NFS 및 SMB/CIFS 클라이언트에 볼륨을 마운트할 수 있도록 NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨에 대한 마운트 명령을 가져옵니다.</block>
+  <block id="aaa707fde627f462b7a6d08d09edaea2" category="doc">OCI NetApp 스토리지 서비스 볼륨 데이터에 액세스하십시오</block>
+  <block id="77b6fc7b15c832c2a4c2259a3e3bd7f8" category="paragraph">Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨에 대한 마운트 명령을 NetApp Workload Factory에서 가져와 NFS 클라이언트 또는 SMB/CIFS 공유로 볼륨을 마운트할 수 있습니다.</block>
+  <block id="fcb3a8089b81806388b6a4564a866c34" category="section-title">볼륨에 대한 마운트 명령어를 가져옵니다</block>
+  <block id="af3da03db123af865db7405c9c657651" category="paragraph">볼륨을 SMB/CIFS 공유로 마운트하거나 NFS 클라이언트에 마운트하기 위한 볼륨의 마운트 명령을 가져옵니다.</block>
+  <block id="b1626e3d7aff34a980be4d322cd0c823" category="list-text">마운트 명령 대화 상자에서 *복사*를 선택하여 NFS 마운트 지점 또는 SMB/CIFS 공유에 대한 명령을 복사합니다. 복사한 명령을 터미널에 입력합니다.</block>
+  <block id="51cd519191d7fe0106ba20845d088bcc" category="paragraph">NetApp Workload Factory가 테넌시 내에서 OCI NetApp 스토리지 서비스 리소스를 배포하고 관리하는 데 필요한 권한을 갖도록 Oracle Cloud Infrastructure(OCI) 자격 증명을 추가하십시오.</block>
+  <block id="1b060de08ac18ffb7f70e07726cb7e69" category="paragraph">각 권한 정책에 필요한 권한에 대한 자세한 내용은 <block ref="38a945c438be68ca941a3b99c3bfafc5" category="inline-link-macro-rx"></block>에서 확인하십시오.</block>
+  <block id="9cdef767143181de6a0e7d935b04d958" category="paragraph">자격 증명 페이지에서 기존 Workload Factory 계정에 OCI 자격 증명을 추가할 수 있습니다. 이 자격 증명을 통해 Workload Factory는 Oracle Cloud Infrastructure 환경에서 리소스 및 프로세스를 관리하는 데 필요한 권한을 얻습니다.</block>
+  <block id="aa07b7a378791d43f5cd3146c5037692" category="paragraph">자격 증명은 수동으로 추가합니다. Workload Factory에 여러 OCI 자격 증명 세트를 추가할 수 있습니다. 예를 들어, 하나는 읽기 전용 권한이 있는 세트이고 다른 하나는 운영 권한이 있는 세트입니다. 각 자격 증명 세트에는 OCI 테넌트 내의 권한 정책과 테넌트 간 정책이 포함됩니다.</block>
+  <block id="ea0a3c488aeb838d78bf3836c5d0734f" category="paragraph">자격 증명을 추가하는 과정은 세 부분으로 구성됩니다:</block>
+  <block id="bf8587453c6a712653d6d1b0a93954ff" category="list-text">1단계: 권한 정책을 선택하고 Workload Factory에서 OCI IAM 정책 문을 복사합니다.</block>
+  <block id="e9845d46c57d273f236cbef22f34aa14" category="list-text">2단계: Oracle Cloud 콘솔에서 테넌트 간 정책을 생성합니다.</block>
+  <block id="b0fb1e2f3c387f36b09d6b33e1ce723d" category="list-text">3단계: Workload Factory에서 이름과 테넌시 OCID를 입력하고 자격 증명을 추가합니다.</block>
+  <block id="8c3b123ebdd2ccc0f68805a64cd95e64" category="paragraph">테넌시 루트 구획에 정책을 생성할 수 있는 권한이 있는 Oracle Cloud Infrastructure 계정에 로그인하려면 자격 증명이 필요합니다.</block>
+  <block id="b403ab283f4df05608d6f869b5289e09" category="paragraph">Workload Factory가 테넌시의 OCI NSS 리소스에 액세스할 수 있도록 OCI 자격 증명을 추가하십시오. 각 자격 증명 세트에는 OCI 테넌시의 권한 정책과 테넌시 간 정책이 포함됩니다.</block>
+  <block id="85c06e5735df58ffa6169e6eaf3b2557" category="section-title">1단계: 권한 정책을 선택하고 정책 문을 복사합니다</block>
+  <block id="bc39b52328a5417729d46a4f31562567" category="paragraph">해당 자격 증명에 대한 권한 정책을 선택한 다음 Workload Factory에서 생성하는 OCI IAM 정책 문을 복사합니다.</block>
+  <block id="7add2c6575785225d27520ac8261bfbe" category="list-text">메뉴 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>, *워크로드* &gt; *관리* &gt; *자격 증명*을 선택하십시오.</block>
+  <block id="03728d2741f9d2350c9c88a1e86c3af5" category="list-text">Oracle Cloud Infrastructure NetApp 스토리지 서비스 자격 증명 추가 페이지에서 _권한 구성_ 아래의 각 섹션을 완료하십시오.</block>
+  <block id="b54501752a49082d312a8493035d343c" category="list-text">_권한 구성_에서 자격 증명에 대한 권한 정책을 선택합니다. *보기, 계획 및 분석*이 기본값입니다.</block>
+  <block id="2003f91bfb502ae1e437a9610fb98e7d" category="list-text">*보기, 계획 및 분석*: OCI NSS 스토리지 풀을 보고, 시스템 상태를 확인하고, 시스템에 최적화된 분석을 받고, 비용 절감 효과를 살펴보십시오.</block>
+  <block id="445b93ca15a53480dcb1a88907d1bf9c" category="list-text">*운영 및 문제 해결*: 볼륨, 스토리지 풀 및 백업을 업데이트하고, SSD 용량 및 inode 등 리소스 크기를 조정하고, 태그를 관리하고, 스토리지 시스템 구성 문제를 해결합니다.</block>
+  <block id="4506d42fd8b0bb9d02c0a2b46412780c" category="paragraph">권한 정책은 나중에 변경할 수 있으므로 현재 수행하려는 작업에 필요한 정책을 선택하십시오.</block>
+  <block id="b4254c2937f424ce5c714fc62cf69fc5" category="list-text">선택한 정책에 대해 Workload Factory가 생성하는 OCI IAM 정책 문을 복사합니다.</block>
+  <block id="8f283542fc4f9b42d4c05011ade10896" category="section-title">2단계: 테넌트 간 정책 생성</block>
+  <block id="5ef2a1c48370ea4a5d33f5407e5b16fb" category="paragraph">Oracle Cloud 콘솔에서 선택한 권한으로 Workload Factory ID를 테넌트에 허용하는 교차 테넌시 정책을 생성합니다.</block>
+  <block id="d9eed6967090b2dbc7df148e7f735acd" category="list-text">다른 브라우저 창을 열고 Oracle Cloud 콘솔에 로그인하십시오.</block>
+  <block id="b0a4ff3543af6d91f52c09dddf01a35c" category="list-text">메뉴에서 *ID 및 보안* &gt; *정책* &gt; *정책 생성*을 선택합니다.</block>
+  <block id="bfcdaa71e1acd22402e1d2fef4730b4a" category="list-text">정책의 이름과 설명을 입력하십시오.</block>
+  <block id="eb993f1296c31458ed85f0920eea32f8" category="list-text">*수동 편집기 표시*를 선택하세요.</block>
+  <block id="4746d0a38f7d706bd0d119df772c523f" category="list-text">1단계에서 복사한 정책 문구를 붙여넣은 다음 *생성*을 선택합니다.</block>
+  <block id="5dd5dda5f5cd045103fc00ebcc1e28d8" category="inline-link-macro">교차 테넌시 트러스트에 대해 알아보기</block>
+  <block id="b1d36b9b8f511c878a15990c8739ec8c" category="paragraph">선택적으로, 최소 권한을 위해 각 줄의 <block ref="d594bbd8d6f5c737783a8e2ad4df564c" prefix=" " category="inline-code"></block>을(를) <block ref="bdafaa95e53e38f5df7312e48cbf46a9" prefix=" " category="inline-code"></block>(으)로 대체합니다. <block ref="19cf9aece85ec2a6a2137bc767eb6587" category="inline-link-macro-rx"></block>.</block>
+  <block id="66f093aaaea4528fee3e11a8709bee3c" category="paragraph">Workload Factory에서 자격 증명 이름과 테넌시 OCID를 입력하십시오.</block>
+  <block id="999b5b88850a7940f598408962bf97cd" category="list-text">Workload Factory의 자격 증명 추가 페이지에서 *자격 증명 이름* 아래에 사용할 자격 증명 이름을 입력합니다.</block>
+  <block id="614e88b981ec313be84f5e041dee53fe" category="list-text">테넌시 OCID를 입력하십시오.</block>
+  <block id="e1eb383782f3dd5d89ec0df4a20935d4" category="paragraph">자격 증명은 해당 자격 증명이 부여하는 권한 정책과 함께 자격 증명 페이지에 표시됩니다.</block>
+  <block id="5e76525d21217472a1f4e088849712be" category="paragraph">자격 증명은 나중에 이름을 바꾸거나 삭제할 수 있습니다.</block>
+  <block id="2a939e914d8ec7fb7112ca774d1b906c" category="summary">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨의 계층화 정책을 변경하여 고성능 SSD 스토리지 계층과 용량 풀 스토리지 계층 간에 데이터를 이동합니다.</block>
+  <block id="4ec52d2a228297b4a5b42ba633c4a3df" category="doc">Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨 계층화 정책 변경</block>
+  <block id="f799e75359ca8a336f1059bcc86c5644" category="paragraph">NetApp Workload Factory에서는 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨의 계층화 정책을 변경하여 고성능 기본 스토리지 계층에서 보조 용량 풀 스토리지 계층으로 데이터를 자동으로 이동할 수 있습니다.</block>
+  <block id="c86bd0fa2ec1aeb4c67dd53f4d345c26" category="paragraph">OCI NSS에는 볼륨 데이터 저장을 위한 두 가지 계층이 있습니다:</block>
+  <block id="ba90e9845463a0b9302fe17d5ffd8815" category="list-text">Workload Factory에서 <block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block> 해야 합니다.</block>
+  <block id="0e66b58ce70099a05df3eef3947bd33a" category="list-text">*균형(자동)*: 사용자 인터페이스에서 볼륨을 생성할 때의 기본 계층화 정책입니다. 자주 액세스하는 데이터는 SSD 스토리지 티어에 유지하고, 자주 액세스하지 않는 데이터와 스냅샷은 쿨링 기간이 종료된 후 용량 풀 스토리지 티어로 계층화합니다. 일반적인 기본 워크로드에 권장됩니다.</block>
+  <block id="e170c8ba62fe4158b0178d35f9f30670" category="list-text">메뉴 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>, *워크로드* &gt; *볼륨 탐색기* &gt; *OCI NetApp 스토리지 서비스*를 선택합니다.</block>
+  <block id="f9dfd6d3f276f90429f70ecfd37c194f" category="list-text">티어링 정책을 변경하려는 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="8b518898ab654494806b2656471d1899" category="list-text">계층화 정책 변경 페이지에서 소스 볼륨의 계층화 정책을 복사하거나 다음 계층화 정책 중 하나를 선택합니다:</block>
+  <block id="b889aacf851262893eae70af2226513e" category="summary">OCI NetApp 스토리지 서비스 볼륨을 NetApp Workload Factory에서 복제하여 테스트를 위해 원본 볼륨의 읽기/쓰기 복사본을 만듭니다.</block>
+  <block id="e76127b35d0d5e8737707e8fc0e3df9d" category="doc">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨을 복제합니다</block>
+  <block id="03b1df378ee7ead7c6a5bccf09a67787" category="paragraph">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨을 복제하여 테스트를 위해 원본 볼륨의 읽기/쓰기 복사본을 생성합니다.</block>
+  <block id="e2e42508b67b16064c8e27ecc20a05a5" category="paragraph">볼륨 클로닝은 FlexClone 기술을 사용합니다.</block>
+  <block id="e8b6ba352fc3c7d592b7261b7cb4e574" category="paragraph">볼륨을 클론하면 상위 볼륨의 스냅샷을 참조하는 쓰기 가능한 볼륨이 생성됩니다. 클론 생성은 몇 초 만에 완료됩니다. 클론된 데이터는 볼륨 클론에 상주하지 않고 상위 볼륨에 상주합니다. 클론 생성 후 볼륨에 새로 기록되는 모든 데이터는 클론에 저장됩니다.</block>
+  <block id="df4d2e22431911548ef1445502787071" category="paragraph">복제된 볼륨에 상위 볼륨의 모든 데이터와 생성 후 클론에 추가된 새 데이터가 모두 포함되도록 하려면 상위 볼륨에서 <block ref="ffcd2dc25b4c2d14b4a79b6644efc1a6" category="inline-link-macro-rx"></block>해야 합니다. 또한 클론이 있는 경우 상위 볼륨을 삭제할 수 없습니다. 상위 볼륨을 삭제하기 전에 클론을 분할하십시오.</block>
+  <block id="060ea884b67ce9bf97100338044f049e" category="inline-link-macro">_생성 및 삭제_ 권한 정책을 사용하여 자격 증명을 부여합니다</block>
+  <block id="c2afb58242a2208b149d20f9550e87ba" category="paragraph">Workload Factory에서 <block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block>해야 합니다.</block>
+  <block id="8eebc9149994b9e6051df444322602d4" category="paragraph">볼륨 클론이 볼륨 탐색기에 나타납니다.</block>
+  <block id="6d9ad4dfd44a9001027774d6259b4dbd" category="summary">NetApp Workload Factory의 워크로드에 스토리지 및 데이터 서비스를 제공하기 위해 Oracle Cloud Infrastructure NetApp Storage Service 스토리지 풀용 스토리지 VM(SVM)을 생성합니다.</block>
+  <block id="bf13b2c521672de4ae7dbb18eb794a06" category="doc">OCI NetApp 스토리지 서비스 스토리지 풀용 스토리지 VM 생성</block>
+  <block id="014e86313031db2cc00541fcb9bd07d3" category="paragraph">NetApp Workload Factory에서 워크로드가 스토리지 및 데이터 서비스에 가상으로 액세스할 수 있도록 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀용 스토리지 VM(SVM)을 생성합니다.</block>
+  <block id="81d9771d675ebdeaab662046692be657" category="paragraph">스토리지 VM은 Workload Factory Storage의 각 워크로드에서 데이터에 액세스하는 데 사용할 수 있는 격리된 파일 서버입니다. 각 스토리지 VM에는 데이터 관리 및 액세스를 위한 고유한 관리자 자격 증명과 엔드포인트가 있습니다.</block>
+  <block id="ece44b8c1518386557df711d789ea373" category="paragraph">클라이언트와 워크스테이션은 스토리지 VM 엔드포인트(IP 주소)를 통해 스토리지 VM에서 호스팅되는 볼륨, CIFS/SMB 공유 또는 iSCSI LUN을 마운트하여 OCI NSS의 데이터에 액세스합니다.</block>
+  <block id="44c3010f3b9332a95ba0168d1fd88fb2" category="list-text">이 작업을 완료하려면 Workload Factory에서 <block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block>해야 합니다.</block>
+  <block id="6796916110b9b7405b7b1d46bd6f9ac0" category="paragraph">Workload Factory 콘솔에서 스토리지 VM을 생성할 수 있습니다. 또한 Codebox에서 제공되는 REST API를 사용하여 스토리지 VM 생성을 자동화할 수도 있습니다. <block ref="44329893349c078b002a9faaed1054b8" category="inline-link-macro-rx"></block>.</block>
+  <block id="869a6ec50315a0c790cd05b475b1fa2f" category="list-text">스토리지 VM을 생성할 스토리지 풀의 작업 메뉴를 선택한 다음 *관리*를 선택합니다.</block>
+  <block id="6f44b2ccbbe7f032a6c22dcaf6d1a8fa" category="list-text">스토리지 VM에서 *스토리지 VM 생성*을 선택합니다.</block>
+  <block id="614209067716f6f08a27168a0d1ed745" category="list-text">*구획*: 스토리지 VM을 생성할 구획 ID를 선택하십시오.</block>
+  <block id="1184cfc0754650be934cbf59b5f86c74" category="list-text">*태그*: 선택적으로 스토리지 VM에 최대 10개의 태그를 추가할 수 있습니다.</block>
+  <block id="758927799d1226878931978b5201bdde" category="inline-link-macro">OCI NetApp 스토리지 서비스 시스템 설정을 관리합니다</block>
+  <block id="2e16348fb03c62bacc45337c9281bc36" category="list-text"><block ref="2e16348fb03c62bacc45337c9281bc36" category="inline-link-macro-rx"></block></block>
+  <block id="38a945c438be68ca941a3b99c3bfafc5" category="list-text"><block ref="38a945c438be68ca941a3b99c3bfafc5" category="inline-link-macro-rx"></block></block>
+  <block id="a3f03db4e6f345bd9de8f17bf80b4be1" category="summary">OCI NetApp Storage Service 스토리지 풀을 탐색한 후, NetApp Workload Factory에서 볼륨을 생성하여 데이터를 그룹화하고 클라이언트가 데이터에 액세스하는 방식을 제어하십시오.</block>
+  <block id="915d8183ae23811435ef596129f39f47" category="doc">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨을 생성합니다.</block>
+  <block id="c4d76b44ee588d830e6d73296c4777a0" category="paragraph">Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀을 탐색한 후, 데이터를 그룹화하기 위한 가상 리소스로 NetApp Workload Factory에서 볼륨을 생성하십시오.</block>
+  <block id="f33b13b1a65357fd0512dfce254e0332" category="paragraph">OCI NSS 볼륨은 데이터를 가상으로 그룹화하고, 데이터 저장 방식과 데이터 액세스 유형을 결정합니다. 볼륨에 저장되는 데이터는 주로 SSD 스토리지를 사용합니다. 볼륨의 계층화 정책에 따라 데이터는 용량 풀 스토리지도 사용할 수 있습니다. 볼륨 크기는 생성 시 설정하며, 나중에 변경할 수 있습니다.</block>
+  <block id="ef73cdb46c5b7b96368c2e7e2dbe28d9" category="list-text">Workload Factory 콘솔에 OCI NSS 스토리지 풀이 있어야 합니다. <block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>.</block>
+  <block id="ac8cf31165901c8d0ac10e195a672560" category="list-text">스토리지 VM이 있어야 합니다. <block ref="5a964b6115e60ca235986a7da9720422" category="inline-link-macro-rx"></block>.</block>
+  <block id="52f45c885acab56803914b3cbf381b44" category="list-text">볼륨에 대한 액세스를 구성하려면 링크를 연결해야 합니다. <block ref="e9af2ce98076e9a8dd007f2845e4e70f" category="inline-link-macro-rx"></block>. 링크를 연결한 후 이 작업으로 돌아오십시오.</block>
+  <block id="3e033fe41cd2e71e1e69fae456a2f4b6" category="list-text">선택한 프로토콜(SMB/CIFS, NFS 또는 iSCSI)에 대한 액세스 권한을 구성해야 합니다.</block>
+  <block id="68f249297861f44282060c3ecadc3f17" category="paragraph">Workload Factory 콘솔에서 볼륨을 생성할 수 있습니다. 또한 Codebox에서 REST API를 사용하여 볼륨 생성을 자동화할 수 있습니다. <block ref="9fabe4d5b0b8fefd83053a64bf35fe66" category="inline-link-macro-rx"></block>.</block>
+  <block id="64dd60718532de67079010caf6362765" category="list-text">볼륨 생성 페이지의 일반 세부 정보에서 다음을 제공하십시오:</block>
+  <block id="8bf6ca7d9de725072da67ede262a373d" category="list-text">*스토리지 풀 세부 정보*:</block>
+  <block id="05e6b7f4766595e7b9a6f29e47b0ca61" category="list-text">*테넌시*: 볼륨을 생성할 테넌시를 선택하십시오.</block>
+  <block id="7ecaead340d3951cbf9ceb3c9ddfa519" category="list-text">*지역*: 볼륨을 생성할 지역을 선택하십시오.</block>
+  <block id="b476f733cb40dfec6bc5599c2d843edc" category="list-text">*스토리지 풀 이름*: 볼륨을 생성할 스토리지 풀을 선택하십시오.</block>
+  <block id="053bff57e71d1bbf4a209e16c908e61a" category="list-text">*볼륨 상세 정보*:</block>
+  <block id="3cbf64febffc002b1d6fab389a8e5800" category="list-text">*스토리지 VM 이름*: 볼륨을 호스팅할 스토리지 VM을 선택하십시오.</block>
+  <block id="3ee7e2c4fda466978939543cab722eb7" category="list-text">_FlexVol 볼륨_은 ONTAP에서 데이터를 관리할 수 있는 논리적 스토리지 유형입니다. FlexVol 볼륨 스타일은 기본적으로 선택되어 있습니다.</block>
+  <block id="e63fff31ce7eab0d38d55cc086e0cc0a" category="list-text">_FlexGroup 볼륨_은 고성능과 자동 로드 분산 및 확장성을 제공하는 스케일아웃 NAS 컨테이너입니다. 여러 멤버 볼륨(구성 요소)으로 이루어져 있으며, 이 멤버들은 트래픽을 투명하게 공유합니다.</block>
+  <block id="5049b0d26d6c5ad9069777818ed06a39" category="list-text">*스냅샷 정책*: 스냅샷 정책을 선택하여 스냅샷의 빈도와 보존 기간을 지정합니다. 기존 스냅샷 정책을 표시하려면 <block ref="c7c147db9eb1877617032fe940467990" category="inline-link-macro-rx"></block>해야 합니다.</block>
+  <block id="d994115f35dd63ead30c43812e715e49" category="list-text">고급 구성에서 다음 세부 정보를 입력하십시오. 이 섹션의 필드는 선택한 볼륨 스타일에 따라 다릅니다.</block>
+  <block id="77e995ea535ad78daca6508ac827effd" category="list-text">*접합 경로*: 스토리지 VM의 네임스페이스에서 볼륨이 마운트된 위치를 입력합니다. 기본 접합 경로는 <block ref="efef91582c9b0099c391a47d56e741d2" prefix=" " category="inline-code"></block>입니다.</block>
+  <block id="49b4b425304046b066c9b84e869cb440" category="list-text">*구성 요소 수*: FlexGroup 볼륨에만 해당됩니다. 애그리게이트당 구성 요소 수를 입력하십시오.</block>
+  <block id="71184afdb91b9a3bf6c922d2a8e20c56" category="inline-link-macro">OCI NSS 볼륨 세부 정보 보기</block>
+  <block id="e65ca8d2ed34c7da9367d270217241b6" category="list-text"><block ref="e65ca8d2ed34c7da9367d270217241b6" category="inline-link-macro-rx"></block></block>
+  <block id="bb5b05d46ead7ec3c8635e8940c54e2e" category="inline-link-macro">OCI NSS 볼륨 용량 관리</block>
+  <block id="7d5cc005f50a7ed233614b6a30c830ef" category="list-text"><block ref="7d5cc005f50a7ed233614b6a30c830ef" category="inline-link-macro-rx"></block></block>
+  <block id="7abb8d336e1a9bd2611b6e5b835777ab" category="inline-link-macro">OCI NSS 볼륨 설정 관리</block>
+  <block id="fd06bdc764d95b9c856ba7e4271ce749" category="list-text"><block ref="fd06bdc764d95b9c856ba7e4271ce749" category="inline-link-macro-rx"></block></block>
+  <block id="9dd96887cba0e3c4129daf59af09d638" category="inline-link-macro">OCI NSS 볼륨 삭제</block>
+  <block id="9abd60856080b616d0eecf66e764b6e5" category="list-text"><block ref="9abd60856080b616d0eecf66e764b6e5" category="inline-link-macro-rx"></block></block>
+  <block id="7e3e0e13d9a81ad02222e369dea832c8" category="summary">복제 관계를 제거하고 클론을 분할한 후 NetApp Workload Factory의 OCI NetApp Storage Service 스토리지 풀에서 필요 없는 볼륨을 삭제합니다.</block>
+  <block id="efb12f746d0306a35655ed6e7852b251" category="doc">NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨을 삭제합니다.</block>
+  <block id="df8ab6222e90009b03947945c8780fd0" category="paragraph">Workload Factory의 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀에서 더 이상 필요하지 않은 볼륨을 삭제하여 공간을 확보하십시오. 이 작업은 되돌릴 수 없습니다.</block>
+  <block id="aecfdbc3513eed9e37d7619797c0dc5a" category="paragraph">볼륨을 삭제하면 해당 볼륨의 모든 로컬 스냅샷이 영구적으로 삭제됩니다.</block>
+  <block id="7c01fa92dfc8af27b66b72aa398db76e" category="paragraph">기존 복제 관계가 손상되는 것을 방지하기 위해 볼륨을 삭제하기 전에 해당 볼륨에 대한 모든 기존 복제 관계를 삭제하는 것이 좋습니다.</block>
+  <block id="d0c80555ee1e4fc3e373b5b5cd70200b" category="paragraph">변경 불가능한 파일과 스냅샷이 포함된 볼륨은 보존 기간이 종료될 때까지 삭제할 수 없습니다.</block>
+  <block id="598ce47fade79ccefe9b88bdd25ae97a" category="paragraph">클론을 보유한 상위 볼륨은 모든 클론이 삭제될 때까지 삭제할 수 없습니다.</block>
+  <block id="cf8a7a3f854d69176b07df67911f266c" category="paragraph">볼륨을 삭제하기 전에 다음 작업을 완료하십시오:</block>
+  <block id="2be8f8ad4198de7f949f9c751ea74e57" category="list-text">자격 증명: Workload Factory에서 <block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block> 해야 합니다.</block>
+  <block id="f51096f5fc1278f9249e67147080924e" category="list-text">복제 관계: 볼륨을 삭제하기 전에 해당 볼륨에 대한 기존 복제 관계를 모두 삭제하여 손상된 관계가 남지 않도록 하십시오.</block>
+  <block id="5902c0b59b10e65acc6dfb627dde30fc" category="inline-link-macro">클론 분할</block>
+  <block id="e283d98e204e819578ce4f2b025d4222" category="list-text">클론: 클론이 있는 경우 상위 볼륨을 삭제할 수 없습니다. <block ref="8c68996d2cdd2a276bd1bb5efd0621bd" category="inline-link-macro-rx"></block> 먼저 상위 볼륨에서 삭제해야 합니다.</block>
+  <block id="d322353b2fa4b25bc3416cd2f9e6f335" category="list-text">*기본 작업*을 선택한 다음 *볼륨 삭제*를 선택합니다.</block>
+  <block id="2feaab6393c8223cab7182677c781be6" category="list-text">볼륨 삭제에 대한 정보를 검토하고 *계속*을 선택하십시오.</block>
+  <block id="8aff4bf38ea34d17aaf6d3f06dcd6d45" category="list-text">볼륨을 삭제하려면 "delete"를 입력하십시오.</block>
+  <block id="1cc691c1185f9926b87e8c3464505aba" category="paragraph">Workload Factory는 볼륨을 삭제하고 볼륨 탐색기에서 해당 볼륨을 제거합니다.</block>
+  <block id="846687e79cdfa39e01f28043eb641d67" category="summary">OCI NetApp 스토리지 서비스 볼륨에 대한 SMB/CIFS 공유를 NetApp Workload Factory에서 생성, 변경 또는 삭제하고, 액세스할 수 있는 사용자 및 그룹을 제어합니다.</block>
+  <block id="6a82a686c802e1236d9061d415676be7" category="doc">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨에 대한 SMB/CIFS 공유를 관리합니다.</block>
+  <block id="21f62d2c54c1efff9983a5f5f5f735cc" category="paragraph">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨에 대한 SMB/CIFS 공유를 생성, 변경 또는 삭제할 수 있습니다. 공유에 액세스할 수 있는 사용자 및 그룹과 해당 사용자의 권한 수준을 제어할 수 있습니다.</block>
+  <block id="59e1624082494a885f361738505b1f3f" category="list-text">SMB/CIFS 공유를 관리하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크가 연결되면 이 작업으로 돌아오십시오.</block>
+  <block id="2493d3df23b2b79edf89ae713bc52d5c" category="admonition">SMB/CIFS 공유를 생성하려면 CIFS 서버가 필요합니다.</block>
+  <block id="c82ac0bfe649a06e82519fc1221347b2" category="list-text">SMB/CIFS 공유를 생성할 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="bd0bb9e1f27dd4b7307048bde2d94870" category="list-text">*권한*: 전체 제어, 읽기/쓰기, 읽기 또는 액세스 없음 중에서 선택한 다음 세미콜론( ; )으로 구분하여 사용자 또는 그룹을 입력합니다. 사용자 및 그룹은 대소문자를 구분합니다. 사용자의 도메인을 "domain\username" 형식으로 포함합니다.</block>
+  <block id="d85976ed2f1144dbbd2797382a0c3f5d" category="list-text">SMB/CIFS 공유를 변경할 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="95b77c63c8f4a77ea4b34d3539eabfc4" category="paragraph">사용자가 더 이상 필요로 하지 않을 때 볼륨에 대한 SMB/CIFS 공유를 삭제하십시오.</block>
+  <block id="b7b8cd67828406120b442f6cf75eb0f0" category="list-text">SMB/CIFS 공유를 삭제할 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="7ac482c51fb54ac73dd26abf9cd12b55" category="summary">NetApp Workload Factory에서 NFSv3 또는 NFSv4.1을 사용하는 OCI NetApp 스토리지 서비스 볼륨에 대한 NFS 내보내기 정책을 관리합니다.</block>
+  <block id="db40ab5dc1b6c383012a6254560a1944" category="doc">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨에 대한 NFS 내보내기 정책을 관리합니다</block>
+  <block id="a6e99fb99dca42b91522dbc06d048116" category="paragraph">Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨(NFSv3 또는 NFSv4.1 사용)에 대한 NFS 내보내기 정책을 NetApp Workload Factory에서 관리하여 어떤 클라이언트가 볼륨에 액세스할 수 있는지, 그리고 어떤 액세스 권한을 갖는지 제어하십시오.</block>
+  <block id="dbbcd7344c5daaecdd41a83363d9a42d" category="paragraph">볼륨의 내보내기 정책을 관리하려면 클라이언트 사양, 액세스 제어, 최고 관리자 액세스 및 NFS 버전을 자세히 지정하는 내보내기 정책 규칙을 추가해야 합니다. 여러 개의 내보내기 정책 규칙을 추가하고 우선순위를 지정할 수 있습니다.</block>
+  <block id="acb294f10d5087a552f833a5ffe0ad31" category="list-text">NFS 내보내기 정책을 관리하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크가 연결되면 이 작업으로 돌아오십시오.</block>
+  <block id="1fc3e502edc6924118e9d0f5d20f36ec" category="list-text">"@" 문자로 시작하는 넷그룹 이름</block>
+  <block id="ce552d0c5db014a81fe5afd4943c1556" category="list-text">마침표 "."가 앞에 오는 도메인 이름</block>
+  <block id="538676e8d2e5bb37cb96ff54e3212a69" category="list-text">*고급 작업*을 선택한 다음 *NFS 내보내기 정책 관리*를 선택합니다.</block>
+  <block id="59db2e7943b7e0bb339227b3bee9d0f2" category="list-text">NFS 내보내기 정책 관리 페이지에서 다음 정보를 제공하십시오.</block>
+  <block id="375652a20d71148119fd23326b50236f" category="list-text">*엑스포트 정책 규칙 추가*: 다음 세부 정보를 제공하고 #1을 가장 높은 우선순위 규칙으로 하여 규칙의 순위를 지정하십시오:</block>
+  <block id="1b2ac41424d2f64a7b85c4930f8a319b" category="summary">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨에 스냅샷 정책을 할당하거나 제거하여 시스템이 해당 볼륨의 예약된 스냅샷을 생성하도록 할 수 있습니다.</block>
+  <block id="cbdfe8749faf0491b68288a168abf5a1" category="doc">OCI NetApp 스토리지 서비스 볼륨에 대한 스냅샷 정책을 관리합니다</block>
+  <block id="623c815166d833f1efd06e10ac374e3b" category="paragraph">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨에 스냅샷 정책을 할당하여 해당 볼륨의 예약된 스냅샷을 생성합니다. 스냅샷 정책은 시스템이 볼륨에 대한 스냅샷을 생성하는 방법을 정의합니다.</block>
+  <block id="cd6dd23f824fe6aa9f51930662759302" category="paragraph">OCI NSS 스토리지 풀의 볼륨에 대한 스냅샷 정책은 스토리지 VM 수준에서 관리됩니다.</block>
+  <block id="2e4095effb9dde4a4c2801ec356eaff1" category="list-text">스냅샷 정책을 할당하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크를 연결한 후 이 작업으로 돌아오십시오.</block>
+  <block id="6b2d94a168929b0d4f1e4a77ed282bfc" category="list-text">스냅샷 정책을 할당할 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="f2efe5dd9c6402fd98f0c5e405332357" category="list-text">*고급 작업*을 선택한 다음 *스냅샷 정책 할당*을 선택합니다.</block>
+  <block id="4a08cdfe80a05cb4ee7123ca0975e48a" category="list-text">스냅샷 정책 할당 대화 상자에서 볼륨에 할당할 스냅샷 정책을 선택하고 정책 일정을 검토합니다.</block>
+  <block id="21cdcd0d506ae0a4417ffbb1325f31fd" category="paragraph">볼륨의 예약된 스냅샷 생성을 더 이상 원하지 않는 경우 해당 볼륨에서 스냅샷 정책을 제거하십시오.</block>
+  <block id="517fb040a13bb6533ffb0ec5779475b0" category="inline-xref">볼륨에 스냅샷 정책을 할당합니다</block>
+  <block id="de1bd687273d989a9d09aa11496b48f9" category="list-text">스냅샷 정책 할당 대화 상자가 열릴 때까지 <block ref="00ce37cf86423c18d08e09eefa746396" category="inline-xref-macro-rx"></block> 단계를 따르십시오.</block>
+  <block id="b10bbab1590e391289379b3fee8e1117" category="summary">Oracle Cloud Infrastructure NetApp Storage Service 스토리지 풀의 SSD 스토리지 용량을 조정하고 NetApp Workload Factory에서 자동 inode 관리를 활성화합니다.</block>
+  <block id="6a67677893969c69f33419557533e3df" category="doc">NetApp Workload Factory에서 OCI NSS 스토리지 풀 용량 및 inode를 관리합니다.</block>
+  <block id="0efe58a54599e81cd3be17095bc94b76" category="paragraph">다양한 활성 워킹 세트가 있는 워크로드의 요구 사항에 맞게 NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀의 솔리드 스테이트 드라이브(SSD) 스토리지 용량을 조정합니다. 사용량이 임계값을 초과하면 용량을 늘리고, 워킹 세트가 필요하지 않을 때는 용량을 줄여 비용을 절감합니다. 또한 자동 inode 관리를 활성화하여 볼륨당 inode 수를 허용된 한도까지 늘릴 수 있습니다.</block>
+  <block id="2a30d5e4df688ab1b2ca79de7f4b2c63" category="section-title">스토리지 풀 용량을 수동으로 조정합니다</block>
+  <block id="7fb44bd9d85bd346b8b5033258826b8a" category="paragraph">탄력적인 스토리지 풀 용량을 사용하면 워크로드 요구 사항에 맞춰 스토리지 풀의 용량을 동적으로 조정할 수 있습니다.</block>
+  <block id="d702af2e56b45147a7a420365e701dbc" category="list-text">이 작업을 완료하려면 Workload Factory에서 <block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block>해야 합니다.</block>
+  <block id="3e60d1f59d90064c4da7165a3dd50d6e" category="list-text">용량을 조정할 스토리지 풀의 작업 메뉴를 선택한 다음 *관리*를 선택합니다.</block>
+  <block id="f66d4b5864de40b0a351d8c03b5b846f" category="list-text">정보 및 구성에서 *용량 분배* 행 위로 마우스를 가져간 다음 연필 아이콘을 선택합니다.</block>
+  <block id="01323664da9bc85363cf1e5de4a0039e" category="list-text">*SSD 용량 조정* 대화 상자에서 *프로비저닝된 용량*에 숫자를 입력하십시오.</block>
+  <block id="b028d373c72d0a359440d48380a30b18" category="paragraph">스토리지 풀의 SSD 용량이 새 값으로 조정되었습니다.</block>
+  <block id="e894990c017f25cbd13c9cea53a4679e" category="section-title">inode 관리를 활성화합니다</block>
+  <block id="3e78db2a6f80b9e16d5bc8ba422e680a" category="paragraph">Workload Factory는 30분마다 OCI NSS 스토리지 풀을 스캔하여 사용 가능한 볼륨 inode를 확인하고 증분 inode를 추가해야 하는지 여부를 확인합니다. 이 카운트는 자동 inode 관리 임계값에 따라 증가합니다.</block>
+  <block id="046848bd3a652556bd1bf342823d8da0" category="list-text">볼륨 inode를 자동으로 관리하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크를 연결한 후 이 작업으로 돌아오십시오.</block>
+  <block id="44cb189ea526713d1f253146f68542f4" category="list-text">자동 inode 관리를 활성화할 스토리지 풀의 작업 메뉴를 선택한 다음 *관리*를 선택합니다.</block>
+  <block id="0d45afbbe3e25a6bb818001f5e863705" category="list-text">정보 및 구성에서 *자동 inode 관리* 행 위로 마우스를 가져간 다음 연필 아이콘을 선택합니다.</block>
+  <block id="5cc28083566121fcc008e3e0e244668a" category="list-text">*자동 inode 관리* 대화 상자에서 다음 정보를 입력하십시오.</block>
+  <block id="50025d40f971e81f20e7c9564c007942" category="list-text">*임계값 증가*: 볼륨당 inode(파일) 수의 최대 증가율을 입력하십시오.</block>
+  <block id="637eaabab847c27a5266da52c7e59aa5" category="list-text">*점진적 증가*: inode(파일) 수를 점진적으로 증가시킬 백분율을 입력하십시오.</block>
+  <block id="f3b143a9de0f13fef67e84a07c63991e" category="paragraph">스토리지 풀에 대해 자동 inode 관리가 활성화됩니다.</block>
+  <block id="bfe91df2f9625f40dd5cfee480e82027" category="list-text"><block ref="bfe91df2f9625f40dd5cfee480e82027" category="inline-link-macro-rx"></block></block>
+  <block id="bf7e7c666f3490d14d171c22baf48a8f" category="inline-link-macro">링크를 통해 OCI NSS 시스템에 연결하세요</block>
+  <block id="a3ae04c8d5cbd2e8034f9b80e566d7ae" category="list-text"><block ref="a3ae04c8d5cbd2e8034f9b80e566d7ae" category="inline-link-macro-rx"></block></block>
+  <block id="d7d71599e0f0b5edacb405e339b2c1b4" category="summary">NetApp Workload Factory에서 OCI NetApp Storage Service 시스템의 스토리지 풀 태그를 관리합니다.</block>
+  <block id="4efea3c5ca084c9b0cda15dc08ea8d6e" category="doc">NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 시스템 설정 관리</block>
+  <block id="c985fc16ecaecfbe3faafe26985328b0" category="paragraph">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 시스템의 설정을 관리하여 태그로 리소스를 체계적으로 관리하십시오.</block>
+  <block id="d330ecd0c0413efef0c8dc0e1e6295ed" category="paragraph">태그를 사용하면 리소스를 분류할 수 있습니다. NetApp Workload Factory에서는 언제든지 스토리지 풀에 태그를 추가, 편집 및 삭제할 수 있습니다.</block>
+  <block id="b5a19e1eca928ec2881117addf4e6af3" category="list-text">*인벤토리*에서 업데이트할 스토리지 풀의 옵션 메뉴를 선택한 다음 *스토리지 풀 태그 관리*를 선택합니다.</block>
+  <block id="11f977ed0c3c52f481cf992261eb1b08" category="list-text">*스토리지 풀 태그 관리* 대화 상자에서 필요에 따라 태그를 추가, 편집 또는 제거합니다.</block>
+  <block id="f19b2be68746ee4e7eff4ca687e9559e" category="inline-link-macro">Workload Factory의 AI 에이전트에 대해 알아보세요</block>
+  <block id="1f258c8561227fca4e401027d6141589" category="list-text"><block ref="1f258c8561227fca4e401027d6141589" category="inline-link-macro-rx"></block></block>
+  <block id="530d6dca6aee67b7402b0182042d46ef" category="summary">OCI NetApp 스토리지 서비스 볼륨 크기를 수동으로 조정하거나 NetApp Workload Factory에서 볼륨 자동 확장을 활성화하십시오.</block>
+  <block id="e11e212119e3ec9a011f764b0feab863" category="doc">NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨 용량 관리</block>
+  <block id="72b8b993fd2f58309e12229347549b3f" category="paragraph">필요에 따라 NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨 용량을 조정할 수 있습니다. 볼륨 크기를 수동으로 늘리거나 줄이거나, 볼륨 자동 확장을 활성화하여 Workload Factory가 용량을 관리하도록 할 수 있습니다.</block>
+  <block id="43019896dec21cf294f043869a0c33c3" category="section-title">볼륨 자동 확장 설정</block>
+  <block id="dc5adf31b8250058286956cc93478132" category="list-text">볼륨 자동 확장을 활성화하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크를 연결한 후 이 작업으로 돌아오십시오.</block>
+  <block id="b257106d0188d8bb262d3853a805ec0e" category="list-text">수정하려는 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="976cc2d757a2c71442007a161b30f5b8" category="paragraph">최대 볼륨 증가 크기와 단위를 지정하십시오. 최대 증가 크기는 현재 볼륨 크기보다 작을 수 없습니다.</block>
+  <block id="796d80c3f84af944fb931572d62289b9" category="paragraph">볼륨의 프로비저닝 크기를 늘리거나 줄여서 볼륨 용량을 조정할 수 있습니다.</block>
+  <block id="9f3b23b74391028d8baa89f340a7a030" category="list-text">볼륨 용량을 조정하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크를 연결한 후 이 작업으로 돌아오십시오.</block>
+  <block id="cf9e71a37f86278966c035df0f92fdfc" category="inline-link-macro">OCI NSS 스토리지 풀 용량 및 inode 관리</block>
+  <block id="b76391872b87be078b495b4e844ebd31" category="list-text"><block ref="b76391872b87be078b495b4e844ebd31" category="inline-link-macro-rx"></block></block>
+  <block id="17cc6750b1b7e8e8b266fada5d3cd08c" category="summary">NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨의 볼륨 태그를 편집하고 스토리지 효율성을 설정하십시오.</block>
+  <block id="e38701e5774683afcd370a1b119d8dd1" category="doc">NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨 설정을 관리합니다</block>
+  <block id="e054f2c1cae4ac7d5d0fe2add7fe03c4" category="paragraph">NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨 설정을 조직의 요구 사항에 맞게 사용자 지정할 수 있습니다. 볼륨 태그를 편집하여 리소스를 분류하고 스토리지 효율성을 설정하여 공간 및 비용 절감을 최적화할 수 있습니다.</block>
+  <block id="204c6a927fa2852aabef359725cf8b98" category="paragraph">이러한 작업을 완료하려면 Workload Factory에서 <block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block>해야 합니다.</block>
+  <block id="f734743605552a23e23b3472fe4f8c34" category="paragraph">태그를 사용하면 리소스를 분류할 수 있습니다. NetApp Workload Factory에서 OCI NSS 볼륨에 대한 볼륨 태그를 언제든지 추가, 편집 및 제거할 수 있습니다.</block>
+  <block id="178551700d779652373d8b092e4bcb28" category="list-text">태그를 수정하려는 볼륨의 작업 메뉴를 선택하세요.</block>
+  <block id="9cc99dadc14bc520a81b2a84e58d5f57" category="list-text">*기본 작업*을 선택한 다음 *볼륨 태그 관리*를 선택합니다.</block>
+  <block id="084556c41eec330b6dabefecd3cc0b4b" category="list-text">볼륨 태그 관리 페이지에서 태그를 추가, 편집 또는 삭제할 수 있습니다.</block>
+  <block id="6415db99e2c59503028b6b5bdd0e1e85" category="section-title">볼륨 스토리지 효율성 설정</block>
+  <block id="9cc7ccca0ff0a5fa68a113810ffcd2b5" category="paragraph">볼륨 생성 후 스토리지 효율성을 활성화 또는 비활성화할 수 있습니다.</block>
+  <block id="3af33771821ee804e8f7f72f35b5bb17" category="list-text">스토리지 효율성 설정을 업데이트하려는 볼륨의 작업 메뉴를 선택하십시오.</block>
+  <block id="1911fcb0706b78423d851ab6409b32f9" category="inline-link-macro">OCI NSS 볼륨 생성</block>
+  <block id="ab745f1633a3c7912ac1587d4443df48" category="list-text"><block ref="ab745f1633a3c7912ac1587d4443df48" category="inline-link-macro-rx"></block></block>
+  <block id="a4faca3319f85bae1eea41e243b35016" category="inline-link-macro">OCI NSS 볼륨의 티어링 정책을 변경합니다</block>
+  <block id="e066ab5934e481cff805e4f2def49504" category="list-text"><block ref="e066ab5934e481cff805e4f2def49504" category="inline-link-macro-rx"></block></block>
+  <block id="f4b95c7459b1aaf322847ebc326f7e99" category="summary">NetApp Workload Factory가 OCI 테넌시의 리소스에 액세스하는 데 필요한 Oracle Cloud Infrastructure NetApp 스토리지 서비스 권한 및 테넌시 간 IAM 정책을 검토하십시오.</block>
+  <block id="090e213a68e49d514e3072fdd132e6de" category="paragraph">NetApp Workload Factory가 테넌트 내 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 리소스를 관리하는 데 필요한 IAM 정책 및 권한을 검토하십시오. 이 정보를 사용하여 Workload Factory에 액세스 권한을 부여하는 테넌트 간 정책을 생성하십시오.</block>
+  <block id="1f9a9fba7a14cd11bad50120e99c1a42" category="paragraph">테넌트 간 정책을 생성하여 Workload Factory ID를 테넌트에 허용하면 Workload Factory는 해당 NetApp ID로 OCI API를 호출합니다. OCI는 각 요청에 대해 부여된 권한을 확인합니다.</block>
+  <block id="f6d7cd895a5b78b97bdb5df15707f57b" category="paragraph">NetApp은 NetApp 소유의 OCI 테넌시에서<block ref="f63a6c03aa486b2bcf7020e121191309" prefix=" " category="inline-code"></block> 그룹을 운영합니다. 사용자는 테넌시 루트 구획에 교차 테넌시 정책을 설정하여 해당 그룹에 사용자 테넌시 내에서 제한적이고 명확한 권한 집합을 부여할 수 있습니다. OCI는 모든 API 호출을 이 정책에 따라 평가합니다. 정책은 언제든지 감사하고 취소할 수 있습니다.</block>
+  <block id="f8cc427d88e70778f535e7416b2d1cc9" category="paragraph">선택적으로, 최소 권한 원칙에 따라 각 정책 라인에서 "in tenancy"를 "in compartment &lt;name&gt;"로 바꿀 수 있습니다.</block>
+  <block id="8d060a8c4d65e4c961e1476b22150678" category="paragraph">테넌시의 루트 컴파트먼트에 해당 정책을 생성합니다. 정책에는 Workload Factory가 사용할 수 있는 정확한 권한이 명시되어 있으며, OCI는 각 API 요청을 해당 정책과 비교하여 확인합니다. OCI 콘솔에서 정책을 검토하고 언제든지 권한을 취소하여 접근을 차단할 수 있습니다.</block>
+  <block id="e25af0480ccd675b6ee559cd052cb45b" category="paragraph">다음과 같은 권한 정책을 사용할 수 있습니다:</block>
+  <block id="44dfaa2bdc05adb2dba3889b32d498a1" category="list-text">*운영 및 문제 해결*: 스토리지 시스템 용량 조정 및 스토리지 시스템 구성 문제 해결과 같은 운영 작업을 수행합니다.</block>
+  <block id="cea44dd95c7e33349a07f5d1e7dd5c85" category="paragraph">각 권한, 해당 권한의 목적, 그리고 해당 권한이 포함된 권한 정책을 검토하십시오.</block>
+  <block id="2eab54df2de6a7a3bf5cb0032da8d282" category="example-title">OCI NetApp 스토리지 서비스에 대한 권한 표</block>
+  <block id="6a61982dbf896416e7b7857a31af860f" category="cell">테넌시 세부 정보 보기</block>
+  <block id="6e4e8c67855795063cfe2770b0bccead" category="cell">테넌시 점검</block>
+  <block id="d678e4aa669a01f41e3de2c08babbdb3" category="cell">구획 보기</block>
+  <block id="f5223171ad1bebe205bbe321bf082e21" category="cell">읽기 구획</block>
+  <block id="3fd991f28fcc6da1bf130df7e174d985" category="cell">컴퓨팅 인스턴스 보기</block>
+  <block id="b13cd8851256386695df49fd231f3e9f" category="cell">인스턴스 패밀리 읽기</block>
+  <block id="76ea5303135be1f4b86e337a62222958" category="cell">스토리지 리소스에 대한 메트릭 보기</block>
+  <block id="b7c87e4ceffc7b6aaa8a1cb21de07489" category="cell">읽기 메트릭</block>
+  <block id="c6dc4ea09946f07930549f038558a72f" category="cell">로그 내용 읽기</block>
+  <block id="9b740f32cddd63ed1a0a3a08f1b677cd" category="cell">로그 내용을 읽습니다</block>
+  <block id="a74f9f7b2e140b6baf7cd228f441b9dc" category="cell">네트워킹 리소스를 사용하십시오</block>
+  <block id="d1e1403a85fd4e3840ce0fb66afbf522" category="cell">virtual-network-family를 사용하십시오</block>
+  <block id="3a06450d0a86910398685911934c1528" category="cell">파일 스토리지 리소스 보기</block>
+  <block id="c735ade3b8f8671e6ab3e35a51a65a7b" category="cell">파일 패밀리 읽기</block>
+  <block id="5b1f76f034e59064c929ac9f7ce335aa" category="cell">링크 기능을 관리합니다</block>
+  <block id="7849724ba7592309e4fa55c4e45869bd" category="cell">기능-패밀리 관리</block>
+  <block id="3865b6d2774a813d2774351a0f6386e9" category="cell">로그 그룹 보기</block>
+  <block id="1598fb6041bd454dd927aefb62061188" category="cell">로그 그룹 읽기</block>
+  <block id="eedb432e7d8a7880eb942cc52ad3fb2d" category="cell">스토리지 풀 보기</block>
+  <block id="5c15edbae4d50e7b4a8ba145f006cdfb" category="cell">read netapp-storage-pool</block>
+  <block id="bf3886af02234648c23fa9704196434e" category="cell">스토리지 VM 보기</block>
+  <block id="06e65ae8acaaa16866e27c0c88fcb1d2" category="cell">netapp-svm 읽기</block>
+  <block id="73f9fbf8aa420f5beded3b1a5a23414b" category="cell">작업 요청 보기</block>
+  <block id="92bb572d5d1efbdbc041dda7b98da5a4" category="cell">netapp-work-request 읽기</block>
+  <block id="26b3f6e9e378099432f44afa38053350" category="summary">자격 증명을 추가하고, 링크를 생성하고, 스토리지 시스템을 검색하여 NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service를 시작하십시오.</block>
+  <block id="13176ff3af9d2635c1959124aab044e5" category="doc">NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 빠른 시작</block>
+  <block id="440bb38ff229adb1424ea08c669c0bc8" category="paragraph">Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS)를 NetApp Workload Factory에서 시작하려면 자격 증명 및 권한을 추가하고, 필요한 경우 링크를 생성하고, 스토리지 시스템을 생성하거나 검색하여 OCI NSS 리소스 관리를 시작하십시오.</block>
+  <block id="aff6fa6ed6f76e81ab57971c2e2ec90b" category="paragraph"><block ref="8e78b98d3ec3e8310cb1961b36d417e0" category="inline-link-macro-rx"></block>. 자격 증명을 추가하려면 워크로드 기능을 선택하고 필요한 권한에 대한 IAM 정책을 생성해야 합니다.</block>
+  <block id="2b913de0eb628919bdfdc9a941ae8854" category="paragraph">이 단계는 선택 사항입니다. NetApp Console에서 일부 관리 작업을 수행하려면 NetApp Workload Factory 링크가 필요합니다. _링크_는 OCI Functions를 사용하여 OCI NSS 시스템과의 신뢰 관계 및 연결을 생성합니다.</block>
+  <block id="6792209dab02bb0f6f32ae59b05d7913" category="paragraph">Workload Factory에서 OCI NSS 리소스를 관리하려면 스토리지 풀을 검색하십시오. <block ref="7532dfde8c533672ea63a5b546224a97" category="inline-link-macro-rx"></block>에서 *Storage*, *Management*, *Discoverable systems*를 차례로 선택합니다. <block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>.</block>
+  <block id="949ad27d95e4004c303e949b77be1710" category="summary">복제된 OCI NetApp Storage Service FlexVol 볼륨을 NetApp Workload Factory의 상위 볼륨에서 분리하여 복제본을 일반 읽기/쓰기 FlexVol 볼륨으로 만듭니다.</block>
+  <block id="bede7ee78ea1b1feefe5197389a75284" category="doc">NetApp Workload Factory에서 복제된 OCI NetApp Storage Service 볼륨을 분할합니다</block>
+  <block id="c004aa25a194618a82e47b511cc3bf6b" category="paragraph">클론을 일반 읽기/쓰기 FlexVol 볼륨으로 만들기 위해 복제된 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) FlexVol 볼륨을 NetApp Workload Factory의 상위 볼륨에서 분할합니다.</block>
+  <block id="888f7a1658a81737e337a260770c0275" category="paragraph">분할 중에는 클론과 상위에서 데이터에 액세스할 수 있습니다. 분할 프로세스는 메타데이터만 업데이트하며 최소한의 I/O를 필요로 합니다. 데이터 블록은 복사되지 않습니다.</block>
+  <block id="028c40c53509ac08f9f4b412c95c11fe" category="paragraph">다음 조건은 클론 분할 작업에 적용됩니다:</block>
+  <block id="cd40eb6eb4b7b333b64eda96179b9b6f" category="list-text">분할 작업 중에는 FlexClone 볼륨의 새 스냅샷을 생성할 수 없습니다.</block>
+  <block id="ea6a0197e9e592b98be457093a933a72" category="list-text">FlexClone 볼륨이 데이터 보호 관계에 속해 있는 경우 FlexClone 볼륨을 상위 볼륨에서 분리할 수 없습니다.</block>
+  <block id="c068147ac3e67fabd4de53ecea7fdcf4" category="paragraph">복제된 볼륨을 분할하기 전에 다음 요구 사항을 충족하십시오:</block>
+  <block id="c66533925504a221279c5747c41db8d5" category="list-text">복제된 볼륨을 분할하려면 링크를 연결해야 합니다. <block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>. 링크를 연결한 후 이 작업으로 돌아오십시오.</block>
+  <block id="345009f1c1c55222597a70e76e94a605" category="list-text">분할할 복제된 볼륨의 작업 메뉴를 선택합니다.</block>
+  <block id="941159f93a7ad3f349ec2dc3995575ce" category="list-text">볼륨 분할 대화 상자에서 분할을 확인합니다.</block>
+  <block id="14db6f1f3b6b0b74ee1ecc27ed648a51" category="paragraph">복제된 볼륨은 상위 볼륨에서 분리되어 볼륨 탐색기에 일반 FlexVol 볼륨으로 나타납니다.</block>
+  <block id="c0d6b469185342323390f979d0d2fc26" category="summary">OCI NetApp Storage Service 스토리지 풀의 볼륨과 해당 세부 정보를 NetApp Workload Factory Volumes 탐색기에서 확인하십시오.</block>
+  <block id="06ddfbb70560cc4669dbd368aa89d41a" category="doc">OCI NetApp 스토리지 서비스 볼륨 세부 정보를 NetApp Workload Factory에서 보기</block>
+  <block id="93f03b5dd162bed1243bedfb9f7c246e" category="paragraph">Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 스토리지 풀의 볼륨과 해당 세부 정보를 NetApp Workload Factory에서 확인하여 각 볼륨이 어떻게 구성되어 있는지 확인할 수 있습니다.</block>
+  <block id="c223b7ac4c24cf0e2b42d4f5c6be6441" category="inline-link-macro">_보기, 계획 및 분석_ 권한 정책으로 자격 증명을 부여합니다.</block>
+  <block id="34dee9fdfb94298cb03d1187763ac144" category="paragraph">Workload Factory에서 <block ref="a6d355901b639d229c6df0931246291b" category="inline-link-macro-rx"></block> 해야 합니다.</block>
+  <block id="cb387d873a4b1bd17e081c041bf4e99e" category="list-text">볼륨 이름, 스토리지 풀, 스토리지 VM, 프로토콜 및 용량 등 세부 정보가 표시되는 볼륨 테이블을 검토하십시오.</block>
+  <block id="ea6812e30cc45526436f048ccd5f572c" category="list-text">볼륨의 동작 메뉴를 선택한 다음 *기본 동작*을 선택하고 *볼륨 세부 정보 보기*를 선택합니다.</block>
+  <block id="b8d6ca04166532e7b59a1c6e87c30636" category="paragraph">볼륨 세부 정보는 다음 섹션을 포함합니다:</block>
+  <block id="2c7c359dfeeb0109ac63a831c72c76d1" category="list-text">일반 정보</block>
+  <block id="f0bac093bb884df2891d32385d053788" category="list-text">배포</block>
+  <block id="7746816aa0289a334a323076c8c2dda4" category="list-text">소비</block>
+  <block id="bf733d8a933c1601697f364223fc7ecb" category="list-text">액세스</block>
+  <block id="83f1d9ca1a0c4c2fc51a371c0d773f76" category="list-text">보호</block>
+  <block id="3416bbe611d61b114b397ac04a76f64b" category="list-text"><block ref="3416bbe611d61b114b397ac04a76f64b" category="inline-link-macro-rx"></block></block>
+  <block id="59bbca898c560d9c9e7282adcd7eb269" category="sidebar">FSx for ONTAP 빠른 시작</block>
+  <block id="ec9ebf08a35e7763ec42c9ca8bbe6636" category="sidebar">Workload Factory 계정에 AWS 자격 증명을 추가합니다</block>
+  <block id="7f0d95deca8d1d701f79603dcb5fa139" category="sidebar">Workload Factory 계정에 OCI 자격 증명 추가</block>
+  <block id="3009a9d05be0294d5b848644b06cd643" category="sidebar">OCI 스토리지 풀 검색</block>
+  <block id="9010d67253947576c69ded85d9f80973" category="sidebar">링크를 사용하여 스토리지 시스템에 연결</block>
+  <block id="891f5e381c1269a6cf8a1731c16049a3" category="sidebar">Workload Factory에서 OCI NetApp 스토리지 서비스 관리</block>
+  <block id="5bd7a1b91fdbb06862dd360b4536dbf4" category="sidebar">스토리지 풀 모범 사례를 구현하십시오</block>
+  <block id="98282fc52ae42c2fa4d8addf091470c2" category="sidebar">잘 설계된 스토리지 풀 구성을 구현하십시오.</block>
+  <block id="feb5b4eb2cc5b071950e00ce0dc0bf5b" category="sidebar">스토리지 풀 관리</block>
+  <block id="c1b2eeb6111a978d99988c8b40b18274" category="sidebar">스토리지 풀 용량 및 inode 관리</block>
+  <block id="bff38dcfa66c3d8d469fcf42b62b9ba1" category="sidebar">스토리지 풀 설정 관리</block>
 </blocks>

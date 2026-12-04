@@ -1,0 +1,29 @@
+---
+sidebar: sidebar 
+permalink: oci/access-data.html 
+keywords: access data, mount point, mount command, mount volumes, mount clients, nfs, smb, cifs, oci nss, oracle cloud infrastructure 
+summary: NFS 및 SMB/CIFS 클라이언트에 볼륨을 마운트할 수 있도록 NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨에 대한 마운트 명령을 가져옵니다. 
+---
+= OCI NetApp 스토리지 서비스 볼륨 데이터에 액세스하십시오
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨에 대한 마운트 명령을 NetApp Workload Factory에서 가져와 NFS 클라이언트 또는 SMB/CIFS 공유로 볼륨을 마운트할 수 있습니다.
+
+
+
+[[get-the-mount-command-for-a-volume]]
+== 볼륨에 대한 마운트 명령어를 가져옵니다
+
+볼륨을 SMB/CIFS 공유로 마운트하거나 NFS 클라이언트에 마운트하기 위한 볼륨의 마운트 명령을 가져옵니다.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기*를 선택합니다.
+. 해당 볼륨의 작업 메뉴를 선택한 다음 *기본 작업*을 선택하고 *마운트 명령 보기*를 선택합니다.
+. 마운트 명령 대화 상자에서 *복사*를 선택하여 NFS 마운트 지점 또는 SMB/CIFS 공유에 대한 명령을 복사합니다. 복사한 명령을 터미널에 입력합니다.
+. *닫기*를 선택합니다.
+

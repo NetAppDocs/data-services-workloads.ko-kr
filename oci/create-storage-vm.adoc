@@ -1,0 +1,50 @@
+---
+sidebar: sidebar 
+permalink: oci/create-storage-vm.html 
+keywords: create storage VM, create svm, storage vm, svm, oci nss, oracle cloud infrastructure, storage pool 
+summary: 'NetApp Workload Factory의 워크로드에 스토리지 및 데이터 서비스를 제공하기 위해 Oracle Cloud Infrastructure NetApp Storage Service 스토리지 풀용 스토리지 VM(SVM)을 생성합니다.' 
+---
+= OCI NetApp 스토리지 서비스 스토리지 풀용 스토리지 VM 생성
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+NetApp Workload Factory에서 워크로드가 스토리지 및 데이터 서비스에 가상으로 액세스할 수 있도록 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀용 스토리지 VM(SVM)을 생성합니다.
+
+.이 작업 정보
+스토리지 VM은 Workload Factory Storage의 각 워크로드에서 데이터에 액세스하는 데 사용할 수 있는 격리된 파일 서버입니다. 각 스토리지 VM에는 데이터 관리 및 액세스를 위한 고유한 관리자 자격 증명과 엔드포인트가 있습니다.
+
+클라이언트와 워크스테이션은 스토리지 VM 엔드포인트(IP 주소)를 통해 스토리지 VM에서 호스팅되는 볼륨, CIFS/SMB 공유 또는 iSCSI LUN을 마운트하여 OCI NSS의 데이터에 액세스합니다.
+
+.시작하기 전에
+* 이 작업을 완료하려면 Workload Factory에서 link:add-credentials-oci.html["_생성 및 삭제_ 권한 정책을 사용하여 자격 증명을 부여합니다"^]해야 합니다.
+
+
+
+
+[[create-a-storage-vm]]
+== 스토리지 VM 생성
+
+Workload Factory 콘솔에서 스토리지 VM을 생성할 수 있습니다. 또한 Codebox에서 제공되는 REST API를 사용하여 스토리지 VM 생성을 자동화할 수도 있습니다. link:../admin/use-codebox.html#how-to-use-codebox["Codebox를 활용한 자동화 방법을 알아보세요"^].
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *스토리지* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 스토리지 VM을 생성할 스토리지 풀의 작업 메뉴를 선택한 다음 *관리*를 선택합니다.
+. 스토리지 VM에서 *스토리지 VM 생성*을 선택합니다.
+. 스토리지 VM 생성 페이지의 스토리지 VM 구성에서 다음 정보를 제공하십시오:
++
+.. *이름*: 스토리지 VM의 이름을 입력하세요.
+.. *구획*: 스토리지 VM을 생성할 구획 ID를 선택하십시오.
+.. *태그*: 선택적으로 스토리지 VM에 최대 10개의 태그를 추가할 수 있습니다.
+
+
+. *생성*을 선택합니다.
+
+
+.관련 정보
+* link:manage-system-settings.html["OCI NetApp 스토리지 서비스 시스템 설정을 관리합니다"]
+* link:permissions-oci.html["OCI NetApp 스토리지 서비스에 대한 권한 참조"]
+

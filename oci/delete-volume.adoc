@@ -1,0 +1,48 @@
+---
+sidebar: sidebar 
+permalink: oci/delete-volume.html 
+keywords: delete volume, volume deletion, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 복제 관계를 제거하고 클론을 분할한 후 NetApp Workload Factory의 OCI NetApp Storage Service 스토리지 풀에서 필요 없는 볼륨을 삭제합니다. 
+---
+= NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨을 삭제합니다.
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+Workload Factory의 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀에서 더 이상 필요하지 않은 볼륨을 삭제하여 공간을 확보하십시오. 이 작업은 되돌릴 수 없습니다.
+
+.이 작업 정보
+볼륨을 삭제하면 해당 볼륨의 모든 로컬 스냅샷이 영구적으로 삭제됩니다.
+
+기존 복제 관계가 손상되는 것을 방지하기 위해 볼륨을 삭제하기 전에 해당 볼륨에 대한 모든 기존 복제 관계를 삭제하는 것이 좋습니다.
+
+변경 불가능한 파일과 스냅샷이 포함된 볼륨은 보존 기간이 종료될 때까지 삭제할 수 없습니다.
+
+클론을 보유한 상위 볼륨은 모든 클론이 삭제될 때까지 삭제할 수 없습니다.
+
+.시작하기 전에
+볼륨을 삭제하기 전에 다음 작업을 완료하십시오:
+
+* 자격 증명: Workload Factory에서 link:add-credentials-oci.html["_생성 및 삭제_ 권한 정책을 사용하여 자격 증명을 부여합니다"^] 해야 합니다.
+* 복제 관계: 볼륨을 삭제하기 전에 해당 볼륨에 대한 기존 복제 관계를 모두 삭제하여 손상된 관계가 남지 않도록 하십시오.
+* 클론: 클론이 있는 경우 상위 볼륨을 삭제할 수 없습니다. link:split-cloned-volume.html["클론 분할"] 먼저 상위 볼륨에서 삭제해야 합니다.
+
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 삭제할 볼륨의 작업 메뉴를 선택합니다.
+. *기본 작업*을 선택한 다음 *볼륨 삭제*를 선택합니다.
+. 볼륨 삭제 대화 상자에서 다음을 수행하십시오:
++
+.. 볼륨 삭제에 대한 정보를 검토하고 *계속*을 선택하십시오.
+.. 볼륨을 삭제하려면 "delete"를 입력하십시오.
+.. *삭제*를 선택하여 확인하십시오.
+
+
+
+
+.결과
+Workload Factory는 볼륨을 삭제하고 볼륨 탐색기에서 해당 볼륨을 제거합니다.

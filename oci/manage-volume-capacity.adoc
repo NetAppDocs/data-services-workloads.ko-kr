@@ -1,0 +1,71 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-volume-capacity.html 
+keywords: volume size, adjust volume capacity, volume autogrow, set volume autogrow, manage volume capacity, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: OCI NetApp 스토리지 서비스 볼륨 크기를 수동으로 조정하거나 NetApp Workload Factory에서 볼륨 자동 확장을 활성화하십시오. 
+---
+= NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨 용량 관리
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+필요에 따라 NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨 용량을 조정할 수 있습니다. 볼륨 크기를 수동으로 늘리거나 줄이거나, 볼륨 자동 확장을 활성화하여 Workload Factory가 용량을 관리하도록 할 수 있습니다.
+
+
+
+[[set-volume-autogrow]]
+== 볼륨 자동 확장 설정
+
+Workload Factory가 볼륨 용량을 자동으로 관리하도록 하려면 볼륨 자동 확장 기능을 켜십시오. 이 기능은 언제든지 끌 수 있습니다.
+
+
+NOTE: iSCSI 볼륨에서는 볼륨 자동 확장이 지원되지 않습니다.
+
+.시작하기 전에
+* Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^] 해야 합니다.
+* 볼륨 자동 확장을 활성화하려면 링크를 연결해야 합니다. link:create-link.html["기존 링크를 연결하는 방법 또는 새 링크를 생성하고 연결하는 방법을 알아보십시오"^]. 링크를 연결한 후 이 작업으로 돌아오십시오.
+
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기*를 선택합니다.
+. 수정하려는 볼륨의 작업 메뉴를 선택합니다.
+. *기본 작업*을 선택한 다음 *볼륨 자동 확장 설정*을 선택합니다.
+. 자동 확장 설정 대화 상자에서 볼륨 자동 확장을 활성화하여 볼륨이 최대 크기에 도달할 때까지 볼륨 용량을 자동으로 확장합니다. 이 기능은 데이터 사용량 증가에 대응하여 중단 없는 운영을 보장합니다.
++
+최대 볼륨 증가 크기와 단위를 지정하십시오. 최대 증가 크기는 현재 볼륨 크기보다 작을 수 없습니다.
+
+. *적용*을 선택합니다.
+
+
+
+
+[[adjust-volume-capacity-manually]]
+== 볼륨 용량을 수동으로 조정합니다
+
+볼륨의 프로비저닝 크기를 늘리거나 줄여서 볼륨 용량을 조정할 수 있습니다.
+
+iSCSI LUN의 경우 볼륨 크기를 늘리면 호스트 LUN의 크기도 함께 증가합니다. 볼륨 용량을 늘린 후에는 호스트 운영 체제에서 제공하는 절차에 따라 LUN의 새 크기를 확인하고 LUN의 파일 시스템을 확장하십시오.
+
+볼륨 크기 축소는 NFS 및 SMB/CIFS 볼륨에서만 지원됩니다.
+
+.시작하기 전에
+* Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^] 해야 합니다.
+* 볼륨 용량을 조정하려면 링크를 연결해야 합니다. link:create-link.html["기존 링크를 연결하는 방법 또는 새 링크를 생성하고 연결하는 방법을 알아보십시오"^]. 링크를 연결한 후 이 작업으로 돌아오십시오.
+
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기*를 선택합니다.
+. 수정하려는 볼륨의 작업 메뉴를 선택합니다.
+. *기본 작업*을 선택한 다음 *볼륨 용량 조정*을 선택하세요.
+. 볼륨 용량 조정 대화 상자에서 *프로비저닝된 용량*과 단위를 설정합니다.
+. 변경 사항을 적용하려면 *조정*을 선택합니다.
+
+
+.관련 정보
+* link:manage-storage-pool-capacity.html["OCI NSS 스토리지 풀 용량 및 inode 관리"]
+* link:manage-volume-settings.html["OCI NSS 볼륨 설정 관리"]
+

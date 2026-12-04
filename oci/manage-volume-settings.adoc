@@ -1,0 +1,64 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-volume-settings.html 
+keywords: volume tags, edit volume tags, storage efficiency, set storage efficiency, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: NetApp Workload Factory에서 OCI NetApp Storage Service 볼륨의 볼륨 태그를 편집하고 스토리지 효율성을 설정하십시오. 
+---
+= NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 볼륨 설정을 관리합니다
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 볼륨 설정을 조직의 요구 사항에 맞게 사용자 지정할 수 있습니다. 볼륨 태그를 편집하여 리소스를 분류하고 스토리지 효율성을 설정하여 공간 및 비용 절감을 최적화할 수 있습니다.
+
+이러한 작업을 완료하려면 Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^]해야 합니다.
+
+
+
+[[manage-volume-tags]]
+== 볼륨 태그 관리
+
+태그를 사용하면 리소스를 분류할 수 있습니다. NetApp Workload Factory에서 OCI NSS 볼륨에 대한 볼륨 태그를 언제든지 추가, 편집 및 제거할 수 있습니다.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 태그를 수정하려는 볼륨의 작업 메뉴를 선택하세요.
+. *기본 작업*을 선택한 다음 *볼륨 태그 관리*를 선택합니다.
+. 볼륨 태그 관리 페이지에서 태그를 추가, 편집 또는 삭제할 수 있습니다.
+. *적용*을 선택합니다.
+
+
+
+
+[[set-volume-storage-efficiency]]
+== 볼륨 스토리지 효율성 설정
+
+볼륨 생성 후 스토리지 효율성을 활성화 또는 비활성화할 수 있습니다.
+
+스토리지 효율성 기능에는 FlexVol 볼륨에서 최적의 공간 절약을 달성하기 위한 중복 제거, 데이터 압축 및 데이터 컴팩션이 포함됩니다. 중복 제거는 중복 데이터 블록을 제거합니다. 데이터 압축은 데이터 블록을 압축하여 필요한 물리적 스토리지의 양을 줄입니다. 데이터 컴팩션은 더 적은 공간에 더 많은 데이터를 저장하여 스토리지 효율성을 높입니다.
+
+볼륨을 생성할 때 스토리지 효율성 기능을 활성화하지 않도록 선택했더라도, 언제든지 해당 설정을 활성화하여 공간 및 비용을 절감할 수 있습니다.
+
+볼륨은 스토리지 효율성을 활성화 또는 비활성화하는지 여부와 관계없이 씬 프로비저닝을 사용합니다.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *볼륨 탐색기* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 스토리지 효율성 설정을 업데이트하려는 볼륨의 작업 메뉴를 선택하십시오.
+. *고급 작업*을 선택한 다음 *스토리지 효율성 설정*을 선택합니다.
+. 볼륨 스토리지 효율성을 활성화 또는 비활성화할지 선택하십시오.
+. 변경 사항을 저장하려면 *적용*을 선택하십시오.
+
+
+
+
+[[related-information]]
+== 관련 정보
+
+* link:create-volume.html["OCI NSS 볼륨 생성"]
+* link:manage-volume-capacity.html["OCI NSS 볼륨 용량 관리"]
+* link:change-tiering-policy.html["OCI NSS 볼륨의 티어링 정책을 변경합니다"]
+

@@ -1,0 +1,38 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-system-settings.html 
+keywords: manage tags, storage pool tags, create tags, edit tags, oci nss, oracle cloud infrastructure 
+summary: NetApp Workload Factory에서 OCI NetApp Storage Service 시스템의 스토리지 풀 태그를 관리합니다. 
+---
+= NetApp Workload Factory에서 OCI NetApp 스토리지 서비스 시스템 설정 관리
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 시스템의 설정을 관리하여 태그로 리소스를 체계적으로 관리하십시오.
+
+
+
+[[manage-oci-nss-storage-pool-tags]]
+== OCI NSS 스토리지 풀 태그 관리
+
+태그를 사용하면 리소스를 분류할 수 있습니다. NetApp Workload Factory에서는 언제든지 스토리지 풀에 태그를 추가, 편집 및 삭제할 수 있습니다.
+
+.시작하기 전에
+이 작업을 완료하려면 Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^]해야 합니다.
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *스토리지*를 선택합니다.
+. *OCI NetApp 스토리지 서비스* > *인벤토리*를 선택합니다.
+. *인벤토리*에서 업데이트할 스토리지 풀의 옵션 메뉴를 선택한 다음 *스토리지 풀 태그 관리*를 선택합니다.
+. *스토리지 풀 태그 관리* 대화 상자에서 필요에 따라 태그를 추가, 편집 또는 제거합니다.
+. *적용*을 선택합니다.
+
+
+.관련 정보
+* link:create-link.html["링크를 통해 OCI NSS 시스템에 연결하세요"]
+* link:../admin/learn-agent.html["Workload Factory의 AI 에이전트에 대해 알아보세요"]
+

@@ -1,0 +1,79 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-storage-pool-capacity.html 
+keywords: adjust capacity, adjust ssd capacity, increase storage pool capacity, decrease storage pool capacity, automatic capacity management, inodes, automatic inode management, oci nss, oracle cloud infrastructure 
+summary: Oracle Cloud Infrastructure NetApp Storage Service 스토리지 풀의 SSD 스토리지 용량을 조정하고 NetApp Workload Factory에서 자동 inode 관리를 활성화합니다. 
+---
+= NetApp Workload Factory에서 OCI NSS 스토리지 풀 용량 및 inode를 관리합니다.
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+다양한 활성 워킹 세트가 있는 워크로드의 요구 사항에 맞게 NetApp Workload Factory에서 Oracle Cloud Infrastructure NetApp Storage Service(OCI NSS) 스토리지 풀의 솔리드 스테이트 드라이브(SSD) 스토리지 용량을 조정합니다. 사용량이 임계값을 초과하면 용량을 늘리고, 워킹 세트가 필요하지 않을 때는 용량을 줄여 비용을 절감합니다. 또한 자동 inode 관리를 활성화하여 볼륨당 inode 수를 허용된 한도까지 늘릴 수 있습니다.
+
+
+
+[[adjust-storage-pool-capacity-manually]]
+== 스토리지 풀 용량을 수동으로 조정합니다
+
+탄력적인 스토리지 풀 용량을 사용하면 워크로드 요구 사항에 맞춰 스토리지 풀의 용량을 동적으로 조정할 수 있습니다.
+
+.시작하기 전에
+* 이 작업을 완료하려면 Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^]해야 합니다.
+
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *스토리지* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 용량을 조정할 스토리지 풀의 작업 메뉴를 선택한 다음 *관리*를 선택합니다.
+. 정보 및 구성에서 *용량 분배* 행 위로 마우스를 가져간 다음 연필 아이콘을 선택합니다.
+. *SSD 용량 조정* 대화 상자에서 *프로비저닝된 용량*에 숫자를 입력하십시오.
+. 프로비저닝된 용량의 단위를 선택하십시오.
+. *적용*을 선택합니다.
+
+
+.결과
+스토리지 풀의 SSD 용량이 새 값으로 조정되었습니다.
+
+
+
+[[enable-inode-management]]
+== inode 관리를 활성화합니다
+
+자동 inode 관리를 활성화하여 볼륨당 inode(파일) 수를 허용 한도까지 늘릴 수 있습니다.
+
+하나의 계정으로만 이러한 기능을 관리할 수 있습니다.
+
+.이 작업 정보
+Workload Factory는 30분마다 OCI NSS 스토리지 풀을 스캔하여 사용 가능한 볼륨 inode를 확인하고 증분 inode를 추가해야 하는지 여부를 확인합니다. 이 카운트는 자동 inode 관리 임계값에 따라 증가합니다.
+
+.시작하기 전에
+시작하기 전에 다음 사항을 고려하십시오:
+
+* 이 작업을 완료하려면 Workload Factory에서 link:add-credentials-oci.html["_operations and remediation_ 권한 정책을 사용하여 자격 증명을 부여하십시오."^]해야 합니다.
+* 볼륨 inode를 자동으로 관리하려면 링크를 연결해야 합니다. link:create-link.html["기존 링크를 연결하는 방법 또는 새 링크를 생성하고 연결하는 방법을 알아보십시오"^]. 링크를 연결한 후 이 작업으로 돌아오십시오.
+
+
+.단계
+. link:https://console.netapp.com["NetApp Console"^]에 로그인하십시오.
+. 메뉴 image:workloads-menu-icon.png["햄버거 메뉴 아이콘은 Workload Factory의 메뉴 항목인 Workloads로 이동하는 데 사용됩니다."], *워크로드* > *스토리지* > *OCI NetApp 스토리지 서비스*를 선택합니다.
+. 자동 inode 관리를 활성화할 스토리지 풀의 작업 메뉴를 선택한 다음 *관리*를 선택합니다.
+. 정보 및 구성에서 *자동 inode 관리* 행 위로 마우스를 가져간 다음 연필 아이콘을 선택합니다.
+. *자동 inode 관리* 대화 상자에서 다음 정보를 입력하십시오.
++
+.. *임계값 증가*: 볼륨당 inode(파일) 수의 최대 증가율을 입력하십시오.
+.. *점진적 증가*: inode(파일) 수를 점진적으로 증가시킬 백분율을 입력하십시오.
+
+
+. *적용*을 선택합니다.
+
+
+.결과
+스토리지 풀에 대해 자동 inode 관리가 활성화됩니다.
+
+.관련 정보
+* link:add-credentials-oci.html["OCI 자격 증명 추가"]
+* link:create-link.html["링크를 통해 OCI NSS 시스템에 연결하세요"]
+
